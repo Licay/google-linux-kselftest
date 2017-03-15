@@ -14,7 +14,6 @@
 # limitations under the License.
 #
 
-include $(CLEAR_VARS)
 
 module_name := kselftest_$(subst /,_,$(module_prebuilt))
 module_stem := $(notdir $(module_src_files))
@@ -24,6 +23,11 @@ prebuilt_src_file := $(kselftest_root)/$(kselftest_dir)/$(module_src_files)
 
 PRIVATE_CUSTOM_TOOL = $(ACP) -fp $< $@
 
+vts_src_file_32 :=
+ifdef TARGET_2ND_ARCH
+# If the TARGET_2ND_ARCH is not defined, TARGET_2ND_ARCH_VAR_PREFIX will be
+# empty and this module's path will collide with the one below.
+include $(CLEAR_VARS)
 LOCAL_MODULE := $(module_name)-32
 LOCAL_INSTALLED_MODULE_STEM := $(module_stem)
 LOCAL_MODULE_PATH := $($(TARGET_2ND_ARCH_VAR_PREFIX)TARGET_OUT_DATA_NATIVE_TESTS)/linux-kselftest/$(module_path)
@@ -35,6 +39,7 @@ include $(BUILD_SYSTEM)/base_rules.mk
 $(LOCAL_BUILT_MODULE): $(prebuilt_src_file) $(kselftest_root)/android/Android.prebuilt.mk
 	$(transform-generated-source)
 vts_src_file_32 := $(LOCAL_MODULE_PATH)/$(LOCAL_INSTALLED_MODULE_STEM)
+endif  # TARGET_2ND_ARCH
 
 include $(CLEAR_VARS)
 
