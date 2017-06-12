@@ -1,0 +1,11 @@
+<<<<<<< HEAD   (788076 Enable all test cases for seccomp. am: e53db3e576)
+=======
+menu "Kernel hacking"
+
+source "lib/Kconfig.debug"
+
+config TRACE_IRQFLAGS_SUPPORT
+	def_bool y
+
+endmenu
+>>>>>>> BRANCH (a351e9 Linux 4.11)

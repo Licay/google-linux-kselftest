@@ -1,0 +1,12 @@
+<<<<<<< HEAD   (788076 Enable all test cases for seccomp. am: e53db3e576)
+=======
+config MCE_AMD_INJ
+	tristate "Simple MCE injection interface for AMD processors"
+	depends on RAS && X86_MCE && DEBUG_FS && AMD_NB
+	default n
+	help
+	  This is a simple debugfs interface to inject MCEs and test different
+	  aspects of the MCE handling code.
+
+	  WARNING: Do not even assume this interface is staying stable!
+>>>>>>> BRANCH (a351e9 Linux 4.11)

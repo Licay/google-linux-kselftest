@@ -1,0 +1,7 @@
+<<<<<<< HEAD   (788076 Enable all test cases for seccomp. am: e53db3e576)
+=======
+include $(src)/nvkm/core/Kbuild
+include $(src)/nvkm/falcon/Kbuild
+include $(src)/nvkm/subdev/Kbuild
+include $(src)/nvkm/engine/Kbuild
+>>>>>>> BRANCH (a351e9 Linux 4.11)

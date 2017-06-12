@@ -1,0 +1,17 @@
+<<<<<<< HEAD   (788076 Enable all test cases for seccomp. am: e53db3e576)
+=======
+Oxford Semiconductor OXNAS SoCs Family device tree bindings
+-------------------------------------------
+
+Boards with the OX810SE SoC shall have the following properties:
+  Required root node property:
+    compatible: "oxsemi,ox810se"
+
+Boards with the OX820 SoC shall have the following properties:
+  Required root node property:
+    compatible: "oxsemi,ox820"
+
+Board compatible values:
+  - "wd,mbwe" (OX810SE)
+  - "cloudengines,pogoplugv3" (OX820)
+>>>>>>> BRANCH (a351e9 Linux 4.11)

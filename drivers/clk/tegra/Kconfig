@@ -1,0 +1,10 @@
+<<<<<<< HEAD   (788076 Enable all test cases for seccomp. am: e53db3e576)
+=======
+config TEGRA_CLK_EMC
+	def_bool y
+	depends on TEGRA124_EMC
+
+config CLK_TEGRA_BPMP
+	def_bool y
+	depends on TEGRA_BPMP
+>>>>>>> BRANCH (a351e9 Linux 4.11)

@@ -1,0 +1,9 @@
+<<<<<<< HEAD   (788076 Enable all test cases for seccomp. am: e53db3e576)
+=======
+config INFINIBAND_RDMAVT
+	tristate "RDMA verbs transport library"
+	depends on 64BIT
+	select DMA_VIRT_OPS
+	---help---
+	This is a common software verbs provider for RDMA networks.
+>>>>>>> BRANCH (a351e9 Linux 4.11)

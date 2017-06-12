@@ -1,0 +1,19 @@
+<<<<<<< HEAD   (788076 Enable all test cases for seccomp. am: e53db3e576)
+=======
+config SND_SIMPLE_CARD_UTILS
+       tristate
+
+config SND_SIMPLE_CARD
+	tristate "ASoC Simple sound card support"
+	select SND_SIMPLE_CARD_UTILS
+	help
+	  This option enables generic simple sound card support
+
+config SND_SIMPLE_SCU_CARD
+	tristate "ASoC Simple SCU sound card support"
+	depends on OF
+	select SND_SIMPLE_CARD_UTILS
+	help
+	  This option enables generic simple SCU sound card support.
+	  It supports DPCM of multi CPU single Codec system.
+>>>>>>> BRANCH (a351e9 Linux 4.11)

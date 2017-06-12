@@ -1,0 +1,16 @@
+<<<<<<< HEAD   (788076 Enable all test cases for seccomp. am: e53db3e576)
+=======
+config DRM_AST
+	tristate "AST server chips"
+	depends on DRM && PCI && MMU
+	select DRM_TTM
+	select DRM_KMS_HELPER
+	select DRM_TTM
+	help
+	 Say yes for experimental AST GPU driver. Do not enable
+	 this driver without having a working -modesetting,
+	 and a version of AST that knows to fail if KMS
+	 is bound to the driver. These GPUs are commonly found
+	 in server chipsets.
+
+>>>>>>> BRANCH (a351e9 Linux 4.11)

@@ -1,0 +1,10 @@
+<<<<<<< HEAD   (788076 Enable all test cases for seccomp. am: e53db3e576)
+=======
+obj-$(CONFIG_NET_DSA_MV88E6060) += mv88e6060.o
+obj-$(CONFIG_NET_DSA_BCM_SF2)	+= bcm-sf2.o
+bcm-sf2-objs			:= bcm_sf2.o bcm_sf2_cfp.o
+obj-$(CONFIG_NET_DSA_QCA8K)	+= qca8k.o
+
+obj-y				+= b53/
+obj-y				+= mv88e6xxx/
+>>>>>>> BRANCH (a351e9 Linux 4.11)

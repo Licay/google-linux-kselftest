@@ -1,0 +1,6 @@
+<<<<<<< HEAD   (788076 Enable all test cases for seccomp. am: e53db3e576)
+=======
+# UAPI Header export list
+header-y += hfi1_user.h
+header-y += hfi1_ioctl.h
+>>>>>>> BRANCH (a351e9 Linux 4.11)
