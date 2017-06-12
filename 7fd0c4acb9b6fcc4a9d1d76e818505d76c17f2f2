@@ -16,6 +16,24 @@
       "revId": "7fd0c4acb9b6fcc4a9d1d76e818505d76c17f2f2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ed97dd19_2f4e4741",
+        "filename": "/MERGE_LIST",
+        "patchSetId": 1
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1131915
+      },
+      "writtenOn": "2017-06-12T22:29:30Z",
+      "side": 1,
+      "message": "Getting the list of changes to kselftest is easy, but this merge list must contain all the commits to the tree, unless we want to somehow split kselftest out of the kernel tree but I don\u0027t think that is feasible.",
+      "parentUuid": "d347dbb5_bbbde279",
+      "revId": "7fd0c4acb9b6fcc4a9d1d76e818505d76c17f2f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
