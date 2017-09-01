@@ -1,0 +1,15 @@
+<<<<<<< HEAD   (990824 Remove useless open mode am: 0bba2e896d)
+=======
+#
+# IBM CXL-attached Flash Accelerator SCSI Driver
+#
+
+config CXLFLASH
+	tristate "Support for IBM CAPI Flash"
+	depends on PCI && SCSI && CXL && EEH
+	select IRQ_POLL
+	default m
+	help
+	  Allows CAPI Accelerated IO to Flash
+	  If unsure, say N.
+>>>>>>> BRANCH (6f7da2 Linux 4.12)

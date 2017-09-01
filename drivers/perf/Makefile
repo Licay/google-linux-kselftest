@@ -1,0 +1,8 @@
+<<<<<<< HEAD   (990824 Remove useless open mode am: 0bba2e896d)
+=======
+obj-$(CONFIG_ARM_PMU) += arm_pmu.o arm_pmu_platform.o
+obj-$(CONFIG_ARM_PMU_ACPI) += arm_pmu_acpi.o
+obj-$(CONFIG_QCOM_L2_PMU)	+= qcom_l2_pmu.o
+obj-$(CONFIG_QCOM_L3_PMU) += qcom_l3_pmu.o
+obj-$(CONFIG_XGENE_PMU) += xgene_pmu.o
+>>>>>>> BRANCH (6f7da2 Linux 4.12)

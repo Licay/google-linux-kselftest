@@ -1,0 +1,12 @@
+<<<<<<< HEAD   (990824 Remove useless open mode am: 0bba2e896d)
+=======
+obj-y				+= kernel/
+obj-y				+= mm/
+obj-$(CONFIG_KVM)		+= kvm/
+obj-y				+= crypto/
+obj-$(CONFIG_S390_HYPFS_FS)	+= hypfs/
+obj-$(CONFIG_APPLDATA_BASE)	+= appldata/
+obj-y				+= net/
+obj-$(CONFIG_PCI)		+= pci/
+obj-$(CONFIG_NUMA)		+= numa/
+>>>>>>> BRANCH (6f7da2 Linux 4.12)

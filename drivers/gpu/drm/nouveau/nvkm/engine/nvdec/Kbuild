@@ -1,0 +1,5 @@
+<<<<<<< HEAD   (990824 Remove useless open mode am: 0bba2e896d)
+=======
+nvkm-y += nvkm/engine/nvdec/base.o
+nvkm-y += nvkm/engine/nvdec/gp102.o
+>>>>>>> BRANCH (6f7da2 Linux 4.12)

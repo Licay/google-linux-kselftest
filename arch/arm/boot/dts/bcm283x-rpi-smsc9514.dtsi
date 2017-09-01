@@ -1,0 +1,22 @@
+<<<<<<< HEAD   (990824 Remove useless open mode am: 0bba2e896d)
+=======
+/ {
+	aliases {
+		ethernet0 = &ethernet;
+	};
+};
+
+&usb {
+	usb1@1 {
+		compatible = "usb424,9514";
+		reg = <1>;
+		#address-cells = <1>;
+		#size-cells = <0>;
+
+		ethernet: usbether@1 {
+			compatible = "usb424,ec00";
+			reg = <1>;
+		};
+	};
+};
+>>>>>>> BRANCH (6f7da2 Linux 4.12)

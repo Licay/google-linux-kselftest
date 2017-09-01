@@ -1,0 +1,11 @@
+<<<<<<< HEAD   (990824 Remove useless open mode am: 0bba2e896d)
+=======
+
+#ifdef CONFIG_ZORRO_NAMES
+extern void zorro_name_device(struct zorro_dev *z);
+#else
+static inline void zorro_name_device(struct zorro_dev *dev) { }
+#endif
+
+extern const struct attribute_group *zorro_device_attribute_groups[];
+>>>>>>> BRANCH (6f7da2 Linux 4.12)

@@ -1,0 +1,9 @@
+<<<<<<< HEAD   (990824 Remove useless open mode am: 0bba2e896d)
+=======
+# UAPI Header export list
+include include/uapi/asm-generic/Kbuild.asm
+
+generic-y += mman.h
+generic-y += resource.h
+generic-y += setup.h
+>>>>>>> BRANCH (6f7da2 Linux 4.12)
