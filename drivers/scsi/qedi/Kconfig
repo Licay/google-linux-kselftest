@@ -1,0 +1,14 @@
+<<<<<<< HEAD   (1584e4 Merge kselftest from Linux 4.12)
+=======
+config QEDI
+	tristate "QLogic QEDI 25/40/100Gb iSCSI Initiator Driver Support"
+	depends on PCI && SCSI && UIO
+	depends on QED
+	select SCSI_ISCSI_ATTRS
+	select QED_LL2
+	select QED_ISCSI
+	select ISCSI_BOOT_SYSFS
+	---help---
+	This driver supports iSCSI offload for the QLogic FastLinQ
+	41000 Series Converged Network Adapters.
+>>>>>>> BRANCH (569dbb Linux 4.13)
