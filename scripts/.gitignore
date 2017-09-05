@@ -1,0 +1,18 @@
+<<<<<<< HEAD   (1584e4 Merge kselftest from Linux 4.12)
+=======
+#
+# Generated files
+#
+conmakehash
+kallsyms
+pnmtologo
+unifdef
+ihex2fw
+recordmcount
+check-lc_ctype
+sortextable
+asn1_compiler
+extract-cert
+sign-file
+insert-sys-cert
+>>>>>>> BRANCH (569dbb Linux 4.13)

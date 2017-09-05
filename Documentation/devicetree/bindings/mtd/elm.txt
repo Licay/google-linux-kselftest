@@ -1,0 +1,19 @@
+<<<<<<< HEAD   (1584e4 Merge kselftest from Linux 4.12)
+=======
+Error location module
+
+Required properties:
+- compatible: Must be "ti,am3352-elm"
+- reg: physical base address and size of the registers map.
+- interrupts: Interrupt number for the elm.
+
+Optional properties:
+- ti,hwmods: Name of the hwmod associated to the elm
+
+Example:
+elm: elm@0 {
+	compatible = "ti,am3352-elm";
+	reg = <0x48080000 0x2000>;
+	interrupts = <4>;
+};
+>>>>>>> BRANCH (569dbb Linux 4.13)
