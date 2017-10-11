@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a455fee8_ffc29cc0",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 96,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2017-10-11T21:10:59Z",
+      "side": 1,
+      "message": "libcap-ng should be exporting this, you shouldn\u0027t need to reference an absolute path.",
+      "range": {
+        "startLine": 96,
+        "startChar": 0,
+        "endLine": 96,
+        "endChar": 59
+      },
+      "revId": "7429b9b71c46f8f08f2984148f633319ec89b48f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c2ec5c5d_d9969857",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 103,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2017-10-11T21:10:59Z",
+      "side": 1,
+      "message": "Enabled is the default",
+      "range": {
+        "startLine": 97,
+        "startChar": 0,
+        "endLine": 103,
+        "endChar": 10
+      },
+      "revId": "7429b9b71c46f8f08f2984148f633319ec89b48f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
