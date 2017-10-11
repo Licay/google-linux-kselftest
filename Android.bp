@@ -83,6 +83,27 @@ cc_test {
     },
 }
 
+// capabilities test
+cc_test {
+    name: "kselftest_capabilities_test",
+    relative_install_path: "linux-kselftest/capabilities",
+    srcs: [
+        "tools/testing/selftests/capabilities/test_execve.c",
+        "tools/testing/selftests/capabilities/validate_cap.c",
+    ],
+    defaults: ["kselftest_defaults"],
+    static_libs: ["libcap-ng"],
+    include_dirs: ["external/libcap-ng/libcap-ng-0.7/src"],
+    arch: {
+        arm: {
+            enabled: true,
+        },
+        arm64: {
+            enabled: true,
+        },
+    },
+}
+
 // Efivarfs test
 cc_test {
     name: "kselftest_efivarfs_tests",
