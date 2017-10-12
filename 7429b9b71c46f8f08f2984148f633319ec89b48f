@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "9a5c8e08_8b6aee0f",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 96,
+      "author": {
+        "id": 1131915
+      },
+      "writtenOn": "2017-10-12T18:48:45Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a455fee8_ffc29cc0",
+      "range": {
+        "startLine": 96,
+        "startChar": 0,
+        "endLine": 96,
+        "endChar": 59
+      },
+      "revId": "7429b9b71c46f8f08f2984148f633319ec89b48f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "c2ec5c5d_d9969857",
         "filename": "Android.bp",
         "patchSetId": 1
@@ -36,6 +60,30 @@
       "writtenOn": "2017-10-11T21:10:59Z",
       "side": 1,
       "message": "Enabled is the default",
+      "range": {
+        "startLine": 97,
+        "startChar": 0,
+        "endLine": 103,
+        "endChar": 10
+      },
+      "revId": "7429b9b71c46f8f08f2984148f633319ec89b48f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "212e4e7d_090f453e",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 103,
+      "author": {
+        "id": 1131915
+      },
+      "writtenOn": "2017-10-12T18:48:45Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c2ec5c5d_d9969857",
       "range": {
         "startLine": 97,
         "startChar": 0,
