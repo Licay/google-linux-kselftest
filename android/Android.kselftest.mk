@@ -100,24 +100,6 @@ module_prebuilt := net/test_bpf
 module_src_files := net/test_bpf.sh
 include $(build_kselftest_prebuilt)
 
-# Pstore test
-module_prebuilt := pstore/pstore_tests
-module_src_files := pstore/pstore_tests
-include $(build_kselftest_prebuilt)
-
-module_prebuilt := pstore/pstore_post_reboot_tests
-module_src_files := pstore/pstore_post_reboot_tests
-include $(build_kselftest_prebuilt)
-
-module_prebuilt := pstore/common_tests
-module_src_files := pstore/common_tests
-include $(build_kselftest_prebuilt)
-
-module_prebuilt := pstore/pstore_crash_test
-module_src_files := pstore/pstore_crash_test
-include $(build_kselftest_prebuilt)
-
-
 # Static keys test
 module_prebuilt := static_keys/test_static_keys
 module_src_files := static_keys/test_static_keys.sh
