@@ -22,6 +22,30 @@
       "revId": "5c0ff32dcba487cc1df457b58d3e82691b7ff2b1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "84dcd507_5277f0b4",
+        "filename": "tools/testing/selftests/seccomp/seccomp_bpf.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 1534,
+      "author": {
+        "id": 1131915
+      },
+      "writtenOn": "2017-10-31T14:03:13Z",
+      "side": 1,
+      "message": "We could theoretically detect the kernel version here and not run these tests, but it\u0027s actually rather difficult to do that because of the way these tests are structured. Perhaps I\u0027ll get that done at some point. For now I\u0027ve added the TODO as you requested in v3, I\u0027ll re-use the existing seccomp_bpf bug.",
+      "parentUuid": "b09e4b2d_c333ca8b",
+      "range": {
+        "startLine": 1534,
+        "startChar": 0,
+        "endLine": 1534,
+        "endChar": 5
+      },
+      "revId": "5c0ff32dcba487cc1df457b58d3e82691b7ff2b1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
