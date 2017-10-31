@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b09e4b2d_c333ca8b",
+        "filename": "tools/testing/selftests/seccomp/seccomp_bpf.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 1534,
+      "author": {
+        "id": 1124693
+      },
+      "writtenOn": "2017-10-31T00:00:25Z",
+      "side": 1,
+      "message": "Hmm.. i guess we can\u0027t do better than this since vts versions aren\u0027t associated with kernel versions. \nCan you put a TODO with a bug that documents/tracks that we\u0027ll re-enable this once all launching kernels must be at least 4.8?",
+      "range": {
+        "startLine": 1534,
+        "startChar": 0,
+        "endLine": 1534,
+        "endChar": 5
+      },
+      "revId": "5c0ff32dcba487cc1df457b58d3e82691b7ff2b1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
