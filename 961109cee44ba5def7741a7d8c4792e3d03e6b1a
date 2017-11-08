@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "cf6ded1c_aca90f20",
+        "filename": "android/README",
+        "patchSetId": 1
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1124693
+      },
+      "writtenOn": "2017-11-08T00:14:05Z",
+      "side": 1,
+      "message": "Can you list some of them?",
+      "range": {
+        "startLine": 42,
+        "startChar": 23,
+        "endLine": 42,
+        "endChar": 45
+      },
+      "revId": "961109cee44ba5def7741a7d8c4792e3d03e6b1a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
