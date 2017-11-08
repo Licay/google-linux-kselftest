@@ -22,6 +22,30 @@
       "revId": "5c9ad29f58246b95fd5f1940e6b03ac485cc5168",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a1ba9bd4_dde835b3",
+        "filename": "tools/testing/selftests/futex/functional/run.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1131915
+      },
+      "writtenOn": "2017-11-08T22:59:09Z",
+      "side": 1,
+      "message": "Kselftest is part of the kernel tree so patches to it should follow the kernel coding style, which mandates tabs for indentation. I\u0027d like to avoid making things worse in this file. The block below should be fixed - perhaps I\u0027ll submit a patch for that upstream as well along with this one.",
+      "parentUuid": "12038305_645d445b",
+      "range": {
+        "startLine": 27,
+        "startChar": 0,
+        "endLine": 27,
+        "endChar": 1
+      },
+      "revId": "5c9ad29f58246b95fd5f1940e6b03ac485cc5168",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
