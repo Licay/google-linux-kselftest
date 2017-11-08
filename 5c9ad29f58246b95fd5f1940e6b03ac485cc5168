@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "12038305_645d445b",
+        "filename": "tools/testing/selftests/futex/functional/run.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1124693
+      },
+      "writtenOn": "2017-11-08T22:52:28Z",
+      "side": 1,
+      "message": "use spaces for consistency",
+      "range": {
+        "startLine": 27,
+        "startChar": 0,
+        "endLine": 27,
+        "endChar": 1
+      },
+      "revId": "5c9ad29f58246b95fd5f1940e6b03ac485cc5168",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
