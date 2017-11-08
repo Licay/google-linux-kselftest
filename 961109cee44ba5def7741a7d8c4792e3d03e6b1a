@@ -22,6 +22,30 @@
       "revId": "961109cee44ba5def7741a7d8c4792e3d03e6b1a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "467dae95_c0a68a92",
+        "filename": "android/README",
+        "patchSetId": 1
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1131915
+      },
+      "writtenOn": "2017-11-08T00:18:48Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "cf6ded1c_aca90f20",
+      "range": {
+        "startLine": 42,
+        "startChar": 23,
+        "endLine": 42,
+        "endChar": 45
+      },
+      "revId": "961109cee44ba5def7741a7d8c4792e3d03e6b1a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
