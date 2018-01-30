@@ -1,0 +1,11 @@
+<<<<<<< HEAD   (cd7b2c ANDROID: update patch stack)
+=======
+[config]
+command = stat
+args    = -i -e cycles kill >/dev/null 2>&1
+ret     = 1
+
+[event:base-stat]
+inherit=0
+optional=1
+>>>>>>> BRANCH (d8a5b8 Linux 4.15)

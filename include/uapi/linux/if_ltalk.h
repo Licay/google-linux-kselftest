@@ -1,0 +1,13 @@
+<<<<<<< HEAD   (cd7b2c ANDROID: update patch stack)
+=======
+/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _UAPI__LINUX_LTALK_H
+#define _UAPI__LINUX_LTALK_H
+
+#define LTALK_HLEN		1
+#define LTALK_MTU		600
+#define LTALK_ALEN		1
+
+
+#endif /* _UAPI__LINUX_LTALK_H */
+>>>>>>> BRANCH (d8a5b8 Linux 4.15)

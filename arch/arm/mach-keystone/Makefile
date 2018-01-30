@@ -1,0 +1,13 @@
+<<<<<<< HEAD   (cd7b2c ANDROID: update patch stack)
+=======
+# SPDX-License-Identifier: GPL-2.0
+obj-y					:= keystone.o smc.o
+
+plus_sec := $(call as-instr,.arch_extension sec,+sec)
+AFLAGS_smc.o				:=-Wa,-march=armv7-a$(plus_sec)
+
+obj-$(CONFIG_SMP)			+= platsmp.o
+
+# PM domain driver for Keystone SOCs
+obj-$(CONFIG_ARCH_KEYSTONE)		+= pm_domain.o
+>>>>>>> BRANCH (d8a5b8 Linux 4.15)

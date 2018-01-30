@@ -1,0 +1,11 @@
+<<<<<<< HEAD   (cd7b2c ANDROID: update patch stack)
+=======
+#ifndef __ASMSPARC_AUXVEC_H
+#define __ASMSPARC_AUXVEC_H
+
+#define AT_SYSINFO_EHDR		33
+
+#define AT_VECTOR_SIZE_ARCH	1
+
+#endif /* !(__ASMSPARC_AUXVEC_H) */
+>>>>>>> BRANCH (d8a5b8 Linux 4.15)

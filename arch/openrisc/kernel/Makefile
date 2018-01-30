@@ -1,0 +1,20 @@
+<<<<<<< HEAD   (cd7b2c ANDROID: update patch stack)
+=======
+# SPDX-License-Identifier: GPL-2.0
+#
+# Makefile for the linux kernel.
+#
+
+extra-y	:= head.o vmlinux.lds
+
+obj-y	:= setup.o or32_ksyms.o process.o dma.o \
+	   traps.o time.o irq.o entry.o ptrace.o signal.o \
+	   sys_call_table.o unwinder.o
+
+obj-$(CONFIG_SMP)		+= smp.o sync-timer.o
+obj-$(CONFIG_STACKTRACE)	+= stacktrace.o
+obj-$(CONFIG_MODULES)		+= module.o
+obj-$(CONFIG_OF)		+= prom.o
+
+clean:
+>>>>>>> BRANCH (d8a5b8 Linux 4.15)

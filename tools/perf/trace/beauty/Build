@@ -1,0 +1,12 @@
+<<<<<<< HEAD   (cd7b2c ANDROID: update patch stack)
+=======
+libperf-y += clone.o
+libperf-y += fcntl.o
+ifeq ($(SRCARCH),$(filter $(SRCARCH),x86))
+libperf-y += ioctl.o
+endif
+libperf-y += kcmp.o
+libperf-y += pkey_alloc.o
+libperf-y += prctl.o
+libperf-y += statx.o
+>>>>>>> BRANCH (d8a5b8 Linux 4.15)

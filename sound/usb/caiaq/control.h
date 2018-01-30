@@ -1,0 +1,10 @@
+<<<<<<< HEAD   (cd7b2c ANDROID: update patch stack)
+=======
+/* SPDX-License-Identifier: GPL-2.0 */
+#ifndef CAIAQ_CONTROL_H
+#define CAIAQ_CONTROL_H
+
+int snd_usb_caiaq_control_init(struct snd_usb_caiaqdev *cdev);
+
+#endif /* CAIAQ_CONTROL_H */
+>>>>>>> BRANCH (d8a5b8 Linux 4.15)

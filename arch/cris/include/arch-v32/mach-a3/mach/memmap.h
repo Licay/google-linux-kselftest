@@ -1,0 +1,14 @@
+<<<<<<< HEAD   (cd7b2c ANDROID: update patch stack)
+=======
+/* SPDX-License-Identifier: GPL-2.0 */
+#ifndef _ASM_ARCH_MEMMAP_H
+#define _ASM_ARCH_MEMMAP_H
+
+#define MEM_INTMEM_START (0x38000000)
+#define MEM_INTMEM_SIZE (0x00018000)
+#define MEM_DRAM_START (0x40000000)
+
+#define MEM_NON_CACHEABLE (0x80000000)
+
+#endif
+>>>>>>> BRANCH (d8a5b8 Linux 4.15)

@@ -1,0 +1,10 @@
+<<<<<<< HEAD   (cd7b2c ANDROID: update patch stack)
+=======
+libperf-$(CONFIG_DWARF_UNWIND) += regs_load.o
+libperf-$(CONFIG_DWARF_UNWIND) += dwarf-unwind.o
+
+libperf-y += arch-tests.o
+libperf-y += rdpmc.o
+libperf-y += perf-time-to-tsc.o
+libperf-$(CONFIG_AUXTRACE) += insn-x86.o
+>>>>>>> BRANCH (d8a5b8 Linux 4.15)

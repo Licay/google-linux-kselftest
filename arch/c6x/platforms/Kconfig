@@ -1,0 +1,24 @@
+<<<<<<< HEAD   (cd7b2c ANDROID: update patch stack)
+=======
+# SPDX-License-Identifier: GPL-2.0
+
+config SOC_TMS320C6455
+	bool "TMS320C6455"
+	default n
+
+config SOC_TMS320C6457
+	bool "TMS320C6457"
+	default n
+
+config SOC_TMS320C6472
+	bool "TMS320C6472"
+	default n
+
+config SOC_TMS320C6474
+	bool "TMS320C6474"
+	default n
+
+config SOC_TMS320C6678
+	bool "TMS320C6678"
+	default n
+>>>>>>> BRANCH (d8a5b8 Linux 4.15)

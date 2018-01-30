@@ -1,0 +1,9 @@
+<<<<<<< HEAD   (cd7b2c ANDROID: update patch stack)
+=======
+menu "NVME Support"
+
+source "drivers/nvme/host/Kconfig"
+source "drivers/nvme/target/Kconfig"
+
+endmenu
+>>>>>>> BRANCH (d8a5b8 Linux 4.15)

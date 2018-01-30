@@ -1,0 +1,10 @@
+<<<<<<< HEAD   (cd7b2c ANDROID: update patch stack)
+=======
+nvkm-y += nvkm/subdev/bar/base.o
+nvkm-y += nvkm/subdev/bar/nv50.o
+nvkm-y += nvkm/subdev/bar/g84.o
+nvkm-y += nvkm/subdev/bar/gf100.o
+nvkm-y += nvkm/subdev/bar/gk20a.o
+nvkm-y += nvkm/subdev/bar/gm107.o
+nvkm-y += nvkm/subdev/bar/gm20b.o
+>>>>>>> BRANCH (d8a5b8 Linux 4.15)

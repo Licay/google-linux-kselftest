@@ -1,0 +1,8 @@
+<<<<<<< HEAD   (cd7b2c ANDROID: update patch stack)
+=======
+Unisys s-Par drivers
+M:	David Kershner <sparmaintainer@unisys.com>
+S:	Maintained
+F:	drivers/staging/unisys/Documentation/overview.txt
+F:	drivers/staging/unisys/
+>>>>>>> BRANCH (d8a5b8 Linux 4.15)

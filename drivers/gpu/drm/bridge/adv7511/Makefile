@@ -1,0 +1,8 @@
+<<<<<<< HEAD   (cd7b2c ANDROID: update patch stack)
+=======
+adv7511-y := adv7511_drv.o
+adv7511-$(CONFIG_DRM_I2C_ADV7511_AUDIO) += adv7511_audio.o
+adv7511-$(CONFIG_DRM_I2C_ADV7511_CEC) += adv7511_cec.o
+adv7511-$(CONFIG_DRM_I2C_ADV7533) += adv7533.o
+obj-$(CONFIG_DRM_I2C_ADV7511) += adv7511.o
+>>>>>>> BRANCH (d8a5b8 Linux 4.15)

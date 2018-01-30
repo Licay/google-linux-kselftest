@@ -1,0 +1,11 @@
+<<<<<<< HEAD   (cd7b2c ANDROID: update patch stack)
+=======
+[config]
+command = record
+args    = -i kill >/dev/null 2>&1
+ret     = 1
+
+[event:base-record]
+sample_type=263
+inherit=0
+>>>>>>> BRANCH (d8a5b8 Linux 4.15)

@@ -1,0 +1,13 @@
+<<<<<<< HEAD   (cd7b2c ANDROID: update patch stack)
+=======
+#
+# core part of the sparc kernel
+#
+
+obj-y += kernel/
+obj-y += mm/
+obj-y += math-emu/
+obj-y += net/
+obj-y += crypto/
+obj-$(CONFIG_SPARC64) += vdso/
+>>>>>>> BRANCH (d8a5b8 Linux 4.15)

@@ -1,0 +1,12 @@
+<<<<<<< HEAD   (cd7b2c ANDROID: update patch stack)
+=======
+[config]
+command = record
+args    = -c 123 kill >/dev/null 2>&1
+ret     = 1
+
+[event:base-record]
+sample_period=123
+sample_type=7
+freq=0
+>>>>>>> BRANCH (d8a5b8 Linux 4.15)

@@ -1,0 +1,7 @@
+<<<<<<< HEAD   (cd7b2c ANDROID: update patch stack)
+=======
+obj-$(CONFIG_FS_ENCRYPTION)	+= fscrypto.o
+
+fscrypto-y := crypto.o fname.o hooks.o keyinfo.o policy.o
+fscrypto-$(CONFIG_BLOCK) += bio.o
+>>>>>>> BRANCH (d8a5b8 Linux 4.15)

@@ -1,0 +1,15 @@
+<<<<<<< HEAD   (cd7b2c ANDROID: update patch stack)
+=======
+bootsect
+bzImage
+cpustr.h
+mkcpustr
+voffset.h
+zoffset.h
+setup
+setup.bin
+setup.elf
+fdimage
+mtools.conf
+image.iso
+>>>>>>> BRANCH (d8a5b8 Linux 4.15)

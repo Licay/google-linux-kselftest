@@ -1,0 +1,17 @@
+<<<<<<< HEAD   (cd7b2c ANDROID: update patch stack)
+=======
+menu "USB Power Delivery and Type-C drivers"
+
+if TYPEC_TCPM
+
+config TYPEC_TCPCI
+	tristate "Type-C Port Controller Interface driver"
+	depends on I2C
+	select REGMAP_I2C
+	help
+	  Type-C Port Controller driver for TCPCI-compliant controller.
+
+endif
+
+endmenu
+>>>>>>> BRANCH (d8a5b8 Linux 4.15)
