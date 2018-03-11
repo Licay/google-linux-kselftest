@@ -351,6 +351,7 @@ cc_test {
             ],
         },
     },
+    use_clang_lld: false,
     cflags: [
         "-O2",
         "-std=gnu99",
@@ -403,4 +404,5 @@ cc_test {
             enabled: true,
         },
     },
+    use_clang_lld: false,
 }
