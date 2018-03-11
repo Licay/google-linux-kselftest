@@ -351,6 +351,11 @@ cc_test {
             ],
         },
     },
+    // can't create dynamic relocation R_386_32 against symbol: res16 in
+    // readonly segment; recompile object files with -fPIC
+    // referenced by test_FISTTP.c:26
+    // referenced by test_FCOMI.c:40
+    use_clang_lld: false,
     cflags: [
         "-O2",
         "-std=gnu99",
@@ -403,4 +408,8 @@ cc_test {
             enabled: true,
         },
     },
+    // can't create dynamic relocation R_386_32 against symbol: regs64 in
+    // readonly segment; recompile object files with -fPIC
+    // referenced by test_syscall_vdso.c:72
+    use_clang_lld: false,
 }
