@@ -349,6 +349,11 @@ cc_test {
                 "tools/testing/selftests/x86/test_FISTTP.c",
                 "tools/testing/selftests/x86/vdso_restorer.c",
             ],
+            // Without -z,notext, clang lld says: can't create dynamic relocation
+            // R_386_32 against symbol: res16 in readonly segment ...
+            ldflags: [
+                "-Wl,-z,notext",
+            ],
         },
     },
     cflags: [
@@ -401,6 +406,11 @@ cc_test {
     arch: {
         x86: {
             enabled: true,
+            // Without -z,notext, clang lld says: can't create dynamic relocation
+            // R_386_32 against symbol: regs64 in readonly segment ...
+            ldflags: [
+                "-Wl,-z,notext", // allow relocation in read-only text section
+            ],
         },
     },
 }
