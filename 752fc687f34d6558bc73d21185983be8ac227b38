@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "442cbe53_99347036",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 352,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2018-03-29T06:05:22Z",
+      "side": 1,
+      "message": "These comments should explain why notext is needed rather than just saying what is broken. In this case, after reading https://reviews.llvm.org/D30530, I learned that KASLR is one way that text relocations (i.e. in a read-only section) can happen. Gold and other linkers usually default to allowing this, while lld does not. Thus, we need to change the option here. Perhaps the comment should be:\n\n// Allow text (read-only) relocations, which is the default for gold, but not lld.\n\nPlease also put a reference to the LLVM review in the commit message, so that it is easy to look up why this change was made.",
+      "revId": "752fc687f34d6558bc73d21185983be8ac227b38",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
