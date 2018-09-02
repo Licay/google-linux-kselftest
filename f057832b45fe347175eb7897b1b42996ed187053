@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2a1c2fa5_1fc627da",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 383,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2018-09-02T22:55:48Z",
+      "side": 1,
+      "message": "This should be specified with:\n\n  c_std: \"gnu99\",",
+      "range": {
+        "startLine": 383,
+        "startChar": 0,
+        "endLine": 383,
+        "endChar": 21
+      },
+      "revId": "f057832b45fe347175eb7897b1b42996ed187053",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3d479ac0_b1f152d2",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 387,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2018-09-02T22:55:48Z",
+      "side": 1,
+      "message": "I suspect this needs to be in ldflags, not cflags",
+      "range": {
+        "startLine": 387,
+        "startChar": 0,
+        "endLine": 387,
+        "endChar": 27
+      },
+      "revId": "f057832b45fe347175eb7897b1b42996ed187053",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
