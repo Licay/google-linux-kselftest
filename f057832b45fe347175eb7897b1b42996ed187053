@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "6d2b6a85_86cec3e2",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 383,
+      "author": {
+        "id": 1124693
+      },
+      "writtenOn": "2018-09-02T23:15:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2a1c2fa5_1fc627da",
+      "range": {
+        "startLine": 383,
+        "startChar": 0,
+        "endLine": 383,
+        "endChar": 21
+      },
+      "revId": "f057832b45fe347175eb7897b1b42996ed187053",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3d479ac0_b1f152d2",
         "filename": "Android.bp",
         "patchSetId": 1
@@ -45,6 +69,30 @@
       "revId": "f057832b45fe347175eb7897b1b42996ed187053",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "27f8b26d_30f094da",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 387,
+      "author": {
+        "id": 1124693
+      },
+      "writtenOn": "2018-09-02T23:15:43Z",
+      "side": 1,
+      "message": "That was indeed the problem. Thanks!",
+      "parentUuid": "3d479ac0_b1f152d2",
+      "range": {
+        "startLine": 387,
+        "startChar": 0,
+        "endLine": 387,
+        "endChar": 27
+      },
+      "revId": "f057832b45fe347175eb7897b1b42996ed187053",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
