@@ -22,6 +22,30 @@
       "revId": "249027092d744fdab3cb78ec0745ee9f7c568260",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "00738f13_1e7d965f",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1087625
+      },
+      "writtenOn": "2018-11-01T19:46:18Z",
+      "side": 1,
+      "message": "Good catch, fixed.\n\nThis project sets \"-Wall\" which overrides our global \"-Wno-unused\" flag.",
+      "parentUuid": "1db3a18b_e374f78a",
+      "range": {
+        "startLine": 7,
+        "startChar": 16,
+        "endLine": 7,
+        "endChar": 24
+      },
+      "revId": "249027092d744fdab3cb78ec0745ee9f7c568260",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
