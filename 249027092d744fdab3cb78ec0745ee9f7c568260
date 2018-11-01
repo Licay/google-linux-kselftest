@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1db3a18b_e374f78a",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2018-11-01T06:01:07Z",
+      "side": 1,
+      "message": "Did you mean \"value\" instead? Also, I thought we pass -Wno-unused directly in soong, so I am not sure how/why this is getting clobbered by the time we reach these flags. Is it the presence of -Wall again that resets this?",
+      "range": {
+        "startLine": 7,
+        "startChar": 16,
+        "endLine": 7,
+        "endChar": 24
+      },
+      "revId": "249027092d744fdab3cb78ec0745ee9f7c568260",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
