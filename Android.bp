@@ -321,7 +321,7 @@ cc_test {
     }
 }
 
-// x86 test
+// x86 tests
 cc_test {
     name: "kselftest_x86_tests",
     relative_install_path: "linux-kselftest/x86",
@@ -344,11 +344,31 @@ cc_test {
                 //"tools/testing/selftests/x86/entry_from_vm86.c",
                 "tools/testing/selftests/x86/syscall_arg_fault.c",
                 "tools/testing/selftests/x86/unwind_vdso.c",
-                "tools/testing/selftests/x86/test_FCMOV.c",
-                "tools/testing/selftests/x86/test_FCOMI.c",
-                "tools/testing/selftests/x86/test_FISTTP.c",
                 "tools/testing/selftests/x86/vdso_restorer.c",
             ],
+        },
+    },
+    cflags: [
+        "-O2",
+        "-pthread",
+    ],
+    c_std: "gnu99",
+    defaults: ["kselftest_defaults"],
+}
+
+// x86 tests requiring readonly text relocation
+cc_test {
+    name: "kselftest_x86_tests_textrelro",
+    relative_install_path: "linux-kselftest/x86",
+    srcs: [
+        "tools/testing/selftests/x86/test_FCMOV.c",
+        "tools/testing/selftests/x86/test_FCOMI.c",
+        "tools/testing/selftests/x86/test_FISTTP.c",
+    ],
+    enabled: false,
+    arch: {
+        x86: {
+            enabled: true,
             // Allow text (read-only) relocations, which is the default
             // for ld.bfd, but not lld.
             ldflags: [
