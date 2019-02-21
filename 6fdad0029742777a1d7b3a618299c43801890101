@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e03ee6cb_47f32f02",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 355,
+      "author": {
+        "id": 1114194
+      },
+      "writtenOn": "2019-02-21T17:30:32Z",
+      "side": 1,
+      "message": "I like how the rest of the kernel is gnu89, but selftests are gnu99.",
+      "revId": "6fdad0029742777a1d7b3a618299c43801890101",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
