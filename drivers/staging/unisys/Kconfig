@@ -1,0 +1,18 @@
+<<<<<<< HEAD   (4a58c5 x86 tests: address test failures caused by Text Relocations)
+=======
+#
+# Unisys SPAR driver configuration
+#
+menuconfig UNISYSSPAR
+	bool "Unisys SPAR driver support"
+	---help---
+	Support for the Unisys SPAR drivers
+
+if UNISYSSPAR
+
+source "drivers/staging/unisys/visornic/Kconfig"
+source "drivers/staging/unisys/visorinput/Kconfig"
+source "drivers/staging/unisys/visorhba/Kconfig"
+
+endif # UNISYSSPAR
+>>>>>>> BRANCH (8fe28c Linux 4.20)

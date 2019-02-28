@@ -1,0 +1,10 @@
+<<<<<<< HEAD   (4a58c5 x86 tests: address test failures caused by Text Relocations)
+=======
+What:		/sys/bus/iio/devices/iio:deviceX/in_concentration_VOC_short_raw
+Date:		September 2015
+KernelVersion:	4.3
+Contact:	Matt Ranostay <matt.ranostay@konsulko.com>
+Description:
+		Get the raw calibration VOC value from the sensor.
+		This value has little application outside of calibration.
+>>>>>>> BRANCH (8fe28c Linux 4.20)

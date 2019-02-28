@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (4a58c5 x86 tests: address test failures caused by Text Relocations)
 /*
  *      Real Time Clock Driver Test/Example Program
  *
@@ -415,3 +416,5 @@ done:
 
 	return 0;
 }
+=======
+>>>>>>> BRANCH (8fe28c Linux 4.20)

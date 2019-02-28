@@ -1,0 +1,11 @@
+<<<<<<< HEAD   (4a58c5 x86 tests: address test failures caused by Text Relocations)
+=======
+config RTL8192E
+	tristate "RealTek RTL8192E Wireless LAN NIC driver"
+	depends on PCI && WLAN && RTLLIB
+	depends on m
+	select WIRELESS_EXT
+	select WEXT_PRIV
+	select CRYPTO
+	select FW_LOADER
+>>>>>>> BRANCH (8fe28c Linux 4.20)

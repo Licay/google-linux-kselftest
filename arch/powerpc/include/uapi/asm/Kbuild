@@ -1,0 +1,12 @@
+<<<<<<< HEAD   (4a58c5 x86 tests: address test failures caused by Text Relocations)
+=======
+# UAPI Header export list
+include include/uapi/asm-generic/Kbuild.asm
+
+generic-y += param.h
+generic-y += poll.h
+generic-y += resource.h
+generic-y += sockios.h
+generic-y += statfs.h
+generic-y += siginfo.h
+>>>>>>> BRANCH (8fe28c Linux 4.20)

@@ -1,0 +1,11 @@
+<<<<<<< HEAD   (4a58c5 x86 tests: address test failures caused by Text Relocations)
+=======
+/* SPDX-License-Identifier: GPL-2.0 */
+int omap_sram_init(void);
+
+void omap_map_sram(unsigned long start, unsigned long size,
+			unsigned long skip, int cached);
+void omap_sram_reset(void);
+
+extern void *omap_sram_push(void *funcp, unsigned long size);
+>>>>>>> BRANCH (8fe28c Linux 4.20)

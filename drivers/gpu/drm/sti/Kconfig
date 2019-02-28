@@ -1,0 +1,15 @@
+<<<<<<< HEAD   (4a58c5 x86 tests: address test failures caused by Text Relocations)
+=======
+config DRM_STI
+	tristate "DRM Support for STMicroelectronics SoC stiH4xx Series"
+	depends on OF && DRM && (ARCH_STI || ARCH_MULTIPLATFORM)
+	select RESET_CONTROLLER
+	select DRM_KMS_HELPER
+	select DRM_GEM_CMA_HELPER
+	select DRM_KMS_CMA_HELPER
+	select DRM_PANEL
+	select FW_LOADER
+	select SND_SOC_HDMI_CODEC if SND_SOC
+	help
+	  Choose this option to enable DRM on STM stiH4xx chipset
+>>>>>>> BRANCH (8fe28c Linux 4.20)

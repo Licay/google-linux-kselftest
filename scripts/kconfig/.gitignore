@@ -1,0 +1,16 @@
+<<<<<<< HEAD   (4a58c5 x86 tests: address test failures caused by Text Relocations)
+=======
+#
+# Generated files
+#
+*.moc
+
+#
+# configuration programs
+#
+conf
+mconf
+nconf
+qconf
+gconf
+>>>>>>> BRANCH (8fe28c Linux 4.20)

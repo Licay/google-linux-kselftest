@@ -1,0 +1,11 @@
+<<<<<<< HEAD   (4a58c5 x86 tests: address test failures caused by Text Relocations)
+=======
+#
+# Generated files
+#
+gen_crc32table
+gen_crc64table
+crc32table.h
+crc64table.h
+oid_registry_data.c
+>>>>>>> BRANCH (8fe28c Linux 4.20)

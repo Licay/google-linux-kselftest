@@ -1,0 +1,16 @@
+<<<<<<< HEAD   (4a58c5 x86 tests: address test failures caused by Text Relocations)
+=======
+libperf-y += clone.o
+libperf-y += fcntl.o
+libperf-y += flock.o
+ifeq ($(SRCARCH),$(filter $(SRCARCH),x86))
+libperf-y += ioctl.o
+endif
+libperf-y += kcmp.o
+libperf-y += mount_flags.o
+libperf-y += pkey_alloc.o
+libperf-y += prctl.o
+libperf-y += sockaddr.o
+libperf-y += socket.o
+libperf-y += statx.o
+>>>>>>> BRANCH (8fe28c Linux 4.20)

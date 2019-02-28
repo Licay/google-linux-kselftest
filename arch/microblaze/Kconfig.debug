@@ -1,0 +1,8 @@
+<<<<<<< HEAD   (4a58c5 x86 tests: address test failures caused by Text Relocations)
+=======
+# For a description of the syntax of this configuration file,
+# see Documentation/kbuild/kconfig-language.txt.
+
+config TRACE_IRQFLAGS_SUPPORT
+	def_bool y
+>>>>>>> BRANCH (8fe28c Linux 4.20)

@@ -1,0 +1,19 @@
+<<<<<<< HEAD   (4a58c5 x86 tests: address test failures caused by Text Relocations)
+=======
+WM8580 and WM8581 audio CODEC
+
+This device supports I2C only.
+
+Required properties:
+
+  - compatible : "wlf,wm8580", "wlf,wm8581"
+
+  - reg : the I2C address of the device.
+
+Example:
+
+wm8580: codec@1a {
+	compatible = "wlf,wm8580";
+	reg = <0x1a>;
+};
+>>>>>>> BRANCH (8fe28c Linux 4.20)

@@ -1,0 +1,10 @@
+<<<<<<< HEAD   (4a58c5 x86 tests: address test failures caused by Text Relocations)
+=======
+config INFINIBAND_RDMAVT
+	tristate "RDMA verbs transport library"
+	depends on X86_64 && ARCH_DMA_ADDR_T_64BIT
+	depends on PCI
+	select DMA_VIRT_OPS
+	---help---
+	This is a common software verbs provider for RDMA networks.
+>>>>>>> BRANCH (8fe28c Linux 4.20)

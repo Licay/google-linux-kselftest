@@ -1,0 +1,7 @@
+<<<<<<< HEAD   (4a58c5 x86 tests: address test failures caused by Text Relocations)
+=======
+SYSFS FILES
+
+The sysfs interface has moved to
+Documentation/ABI/stable/sysfs-class-infiniband.
+>>>>>>> BRANCH (8fe28c Linux 4.20)
