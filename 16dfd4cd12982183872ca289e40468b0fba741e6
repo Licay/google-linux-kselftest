@@ -34,6 +34,24 @@
       "revId": "16dfd4cd12982183872ca289e40468b0fba741e6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e86c0200_4cd80a53",
+        "filename": "tools/testing/selftests/x86/test_syscall_vdso.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 135,
+      "author": {
+        "id": 1402878
+      },
+      "writtenOn": "2019-03-01T19:35:40Z",
+      "side": 1,
+      "message": "Sorry. Victim of context switch.",
+      "parentUuid": "a74977fb_2a7e977c",
+      "revId": "16dfd4cd12982183872ca289e40468b0fba741e6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
