@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c714071a_48c86473",
+        "filename": "tools/testing/selftests/x86/test_syscall_vdso.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 135,
+      "author": {
+        "id": 1402878
+      },
+      "writtenOn": "2019-03-01T11:36:00Z",
+      "side": 1,
+      "message": "can we use\n\n #include \"tst_kvercmp.h\"\n if (tst_kvercmp(4, 17, 0) \u003c 0)\n     ...\n\ninstead?",
+      "revId": "16dfd4cd12982183872ca289e40468b0fba741e6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
