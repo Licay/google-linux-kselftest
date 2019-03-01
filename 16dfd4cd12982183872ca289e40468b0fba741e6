@@ -16,6 +16,24 @@
       "revId": "16dfd4cd12982183872ca289e40468b0fba741e6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a74977fb_2a7e977c",
+        "filename": "tools/testing/selftests/x86/test_syscall_vdso.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 135,
+      "author": {
+        "id": 1131915
+      },
+      "writtenOn": "2019-03-01T17:07:16Z",
+      "side": 1,
+      "message": "That\u0027s an LTP header - this is kselftest though",
+      "parentUuid": "c714071a_48c86473",
+      "revId": "16dfd4cd12982183872ca289e40468b0fba741e6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
