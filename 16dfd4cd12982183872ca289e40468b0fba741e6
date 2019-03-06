@@ -52,6 +52,23 @@
       "revId": "16dfd4cd12982183872ca289e40468b0fba741e6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cd42af18_51c99431",
+        "filename": "tools/testing/selftests/x86/test_syscall_vdso.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 194,
+      "author": {
+        "id": 1402878
+      },
+      "writtenOn": "2019-03-06T09:12:16Z",
+      "side": 1,
+      "message": "I would prefer if we could emit a diagnostic when we ignore the test failure. The test is valid and a fix might be backported to a pre 4.17 versions. A warning helps us to find unpatched (or otherwise still broken) kernels.",
+      "revId": "16dfd4cd12982183872ca289e40468b0fba741e6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
