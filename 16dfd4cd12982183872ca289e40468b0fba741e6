@@ -69,6 +69,24 @@
       "revId": "16dfd4cd12982183872ca289e40468b0fba741e6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fa6acde5_45013f45",
+        "filename": "tools/testing/selftests/x86/test_syscall_vdso.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 194,
+      "author": {
+        "id": 1131915
+      },
+      "writtenOn": "2019-03-06T18:56:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "cd42af18_51c99431",
+      "revId": "16dfd4cd12982183872ca289e40468b0fba741e6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
