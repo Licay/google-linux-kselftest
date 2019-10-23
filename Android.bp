@@ -551,6 +551,7 @@ cc_test {
     },
 }
 
+<<<<<<< HEAD   (4c8ccc selftests/x86: Support Atom for syscall_arg_fault test am: 0)
 sh_test {
     name: "kselftest_vm_run_vmtests",
     sub_dir: "linux-kselftest/vm",
@@ -559,6 +560,8 @@ sh_test {
     compile_multilib: "both",
 }
 
+=======
+>>>>>>> BRANCH (1dd80b x86 tests: address test failures caused by Text Relocations)
 // x86 tests
 cc_test {
     name: "kselftest_x86_tests",
