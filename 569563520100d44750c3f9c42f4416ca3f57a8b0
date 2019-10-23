@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "30f2edf8_072f18a0",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1373864
+      },
+      "writtenOn": "2019-10-23T14:07:15Z",
+      "side": 1,
+      "message": "Maybe mention more specifically what in here depend on libdl?",
+      "revId": "569563520100d44750c3f9c42f4416ca3f57a8b0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
