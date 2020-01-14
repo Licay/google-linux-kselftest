@@ -1,0 +1,10 @@
+<<<<<<< HEAD   (1fd93d Merge "kselftest_x86_tests: require libdl.a explicitly" am: )
+=======
+# SPDX-License-Identifier: GPL-2.0-only
+config SERIAL_IPOCTAL
+	tristate "IndustryPack IP-OCTAL uart support"
+	depends on IPACK_BUS && TTY
+	help
+	  This driver supports the IPOCTAL serial port device for the IndustryPack bus.
+	default n
+>>>>>>> BRANCH (219d54 Linux 5.4)

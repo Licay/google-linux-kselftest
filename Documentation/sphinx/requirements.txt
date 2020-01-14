@@ -1,0 +1,6 @@
+<<<<<<< HEAD   (1fd93d Merge "kselftest_x86_tests: require libdl.a explicitly" am: )
+=======
+docutils
+Sphinx==1.7.9
+sphinx_rtd_theme
+>>>>>>> BRANCH (219d54 Linux 5.4)

@@ -1,0 +1,12 @@
+<<<<<<< HEAD   (1fd93d Merge "kselftest_x86_tests: require libdl.a explicitly" am: )
+=======
+# SPDX-License-Identifier: GPL-2.0-only
+config ARCH_PICOXCELL
+	bool "Picochip PicoXcell"
+	depends on ARCH_MULTI_V6
+	select ARM_VIC
+	select DW_APB_TIMER_OF
+	select GPIOLIB
+	select HAVE_TCM
+	select NO_IOPORT_MAP
+>>>>>>> BRANCH (219d54 Linux 5.4)

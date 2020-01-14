@@ -1,0 +1,16 @@
+<<<<<<< HEAD   (1fd93d Merge "kselftest_x86_tests: require libdl.a explicitly" am: )
+=======
+# SPDX-License-Identifier: GPL-2.0
+generated-y += syscall_table_32.h
+generated-y += syscall_table_64.h
+generated-y += syscall_table_c32.h
+generated-y += syscall_table_spu.h
+generic-y += div64.h
+generic-y += export.h
+generic-y += irq_regs.h
+generic-y += local64.h
+generic-y += mcs_spinlock.h
+generic-y += preempt.h
+generic-y += vtime.h
+generic-y += msi.h
+>>>>>>> BRANCH (219d54 Linux 5.4)

@@ -1,0 +1,13 @@
+<<<<<<< HEAD   (1fd93d Merge "kselftest_x86_tests: require libdl.a explicitly" am: )
+=======
+# SPDX-License-Identifier: GPL-2.0-only
+config SND_SPEAR_SOC
+	tristate
+	select SND_SOC_GENERIC_DMAENGINE_PCM
+
+config SND_SPEAR_SPDIF_OUT
+	tristate
+
+config SND_SPEAR_SPDIF_IN
+	tristate
+>>>>>>> BRANCH (219d54 Linux 5.4)

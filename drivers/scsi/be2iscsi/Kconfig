@@ -1,0 +1,14 @@
+<<<<<<< HEAD   (1fd93d Merge "kselftest_x86_tests: require libdl.a explicitly" am: )
+=======
+# SPDX-License-Identifier: GPL-2.0-only
+config BE2ISCSI
+	tristate "Emulex 10Gbps iSCSI - BladeEngine 2"
+	depends on PCI && SCSI && NET
+	select SCSI_ISCSI_ATTRS
+	select ISCSI_BOOT_SYSFS
+	select IRQ_POLL
+
+	help
+	This driver implements the iSCSI functionality for Emulex
+	10Gbps Storage adapter - BladeEngine 2.
+>>>>>>> BRANCH (219d54 Linux 5.4)

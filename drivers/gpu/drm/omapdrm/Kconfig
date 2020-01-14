@@ -1,0 +1,20 @@
+<<<<<<< HEAD   (1fd93d Merge "kselftest_x86_tests: require libdl.a explicitly" am: )
+=======
+# SPDX-License-Identifier: GPL-2.0-only
+config DRM_OMAP
+	tristate "OMAP DRM"
+	depends on DRM
+	depends on ARCH_OMAP2PLUS || ARCH_MULTIPLATFORM
+	select OMAP2_DSS
+	select DRM_KMS_HELPER
+	default n
+	help
+	  DRM display driver for OMAP2/3/4 based boards.
+
+if DRM_OMAP
+
+source "drivers/gpu/drm/omapdrm/dss/Kconfig"
+source "drivers/gpu/drm/omapdrm/displays/Kconfig"
+
+endif
+>>>>>>> BRANCH (219d54 Linux 5.4)

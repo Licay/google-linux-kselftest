@@ -1,0 +1,12 @@
+<<<<<<< HEAD   (1fd93d Merge "kselftest_x86_tests: require libdl.a explicitly" am: )
+=======
+# SPDX-License-Identifier: GPL-2.0
+config SND_BCM2835
+        tristate "BCM2835 Audio"
+        depends on (ARCH_BCM2835 || COMPILE_TEST) && SND
+        select SND_PCM
+        select BCM2835_VCHIQ
+        help
+          Say Y or M if you want to support BCM2835 built in audio
+
+>>>>>>> BRANCH (219d54 Linux 5.4)

@@ -1,0 +1,17 @@
+<<<<<<< HEAD   (1fd93d Merge "kselftest_x86_tests: require libdl.a explicitly" am: )
+=======
+#
+# Generated files
+#
+bin2c
+conmakehash
+kallsyms
+pnmtologo
+unifdef
+recordmcount
+sortextable
+asn1_compiler
+extract-cert
+sign-file
+insert-sys-cert
+>>>>>>> BRANCH (219d54 Linux 5.4)

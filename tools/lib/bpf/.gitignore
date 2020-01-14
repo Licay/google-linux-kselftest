@@ -1,0 +1,8 @@
+<<<<<<< HEAD   (1fd93d Merge "kselftest_x86_tests: require libdl.a explicitly" am: )
+=======
+libbpf_version.h
+libbpf.pc
+FEATURE-DUMP.libbpf
+test_libbpf
+libbpf.so.*
+>>>>>>> BRANCH (219d54 Linux 5.4)

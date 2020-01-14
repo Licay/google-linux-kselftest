@@ -10,9 +10,39 @@
 # Normal rules
 #
 .*
+<<<<<<< HEAD   (1fd93d Merge "kselftest_x86_tests: require libdl.a explicitly" am: )
+=======
+*.a
+*.asn1.[ch]
+*.bin
+*.bz2
+*.c.[012]*.*
+*.dt.yaml
+*.dtb
+*.dtb.S
+*.dwo
+*.elf
+*.gcno
+*.gz
+*.i
+*.ko
+*.lex.c
+*.ll
+*.lst
+*.lz4
+*.lzma
+*.lzo
+*.mod
+*.mod.c
+*.ns_deps
+>>>>>>> BRANCH (219d54 Linux 5.4)
 *.o
 *.o.*
+<<<<<<< HEAD   (1fd93d Merge "kselftest_x86_tests: require libdl.a explicitly" am: )
 *.a
+=======
+*.patch
+>>>>>>> BRANCH (219d54 Linux 5.4)
 *.s
 *.ko
 *.so
@@ -33,10 +63,14 @@
 *.lzo
 *.gcno
 modules.builtin
+<<<<<<< HEAD   (1fd93d Merge "kselftest_x86_tests: require libdl.a explicitly" am: )
 Module.symvers
 *.dwo
 *.su
 *.c.[012]*.*
+=======
+modules.order
+>>>>>>> BRANCH (219d54 Linux 5.4)
 
 #
 # Top-level generic files
@@ -50,6 +84,7 @@ Module.symvers
 /vmlinuz
 /System.map
 /Module.markers
+/modules.builtin.modinfo
 
 #
 # Debian directory (make deb-pkg)
@@ -62,18 +97,32 @@ Module.symvers
 /tar-install/
 
 #
-# git files that we don't want to ignore even if they are dot-files
+# We don't want to ignore the following even if they are dot-files
 #
+!.clang-format
+!.cocciconfig
+!.get_maintainer.ignore
+!.gitattributes
 !.gitignore
 !.mailmap
+<<<<<<< HEAD   (1fd93d Merge "kselftest_x86_tests: require libdl.a explicitly" am: )
 !.cocciconfig
+=======
+>>>>>>> BRANCH (219d54 Linux 5.4)
 
 #
 # Generated include files
 #
+<<<<<<< HEAD   (1fd93d Merge "kselftest_x86_tests: require libdl.a explicitly" am: )
 include/config
 include/generated
 arch/*/include/generated
+=======
+/include/config/
+/include/generated/
+/include/ksym/
+/arch/*/include/generated/
+>>>>>>> BRANCH (219d54 Linux 5.4)
 
 # stgit generated dirs
 patches-*
@@ -108,7 +157,15 @@ signing_key.x509
 x509.genkey
 
 # Kconfig presets
-all.config
+/all.config
+/alldef.config
+/allmod.config
+/allno.config
+/allrandom.config
+/allyes.config
 
 # Kdevelop4
 *.kdev4
+
+# Clang's compilation database file
+/compile_commands.json

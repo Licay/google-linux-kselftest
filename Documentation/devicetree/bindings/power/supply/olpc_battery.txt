@@ -1,0 +1,8 @@
+<<<<<<< HEAD   (1fd93d Merge "kselftest_x86_tests: require libdl.a explicitly" am: )
+=======
+OLPC battery
+~~~~~~~~~~~~
+
+Required properties:
+  - compatible : "olpc,xo1-battery" or "olpc,xo1.5-battery"
+>>>>>>> BRANCH (219d54 Linux 5.4)

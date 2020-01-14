@@ -1,0 +1,12 @@
+<<<<<<< HEAD   (1fd93d Merge "kselftest_x86_tests: require libdl.a explicitly" am: )
+=======
+# SPDX-License-Identifier: GPL-2.0
+config STAGING_BOARD
+	bool "Staging Board Support"
+	depends on OF_ADDRESS && OF_IRQ && CLKDEV_LOOKUP
+	help
+	  Select to enable per-board staging support code.
+
+	  If in doubt, say N here.
+
+>>>>>>> BRANCH (219d54 Linux 5.4)
