@@ -1,0 +1,7 @@
+<<<<<<< HEAD   (bfb7fb Merge kselftest from Linux 5.4)
+=======
+cflags-$(CONFIG_CPU_LOONGSON32)		+= -march=mips32r2 -Wa,--trap
+platform-$(CONFIG_MACH_LOONGSON32)	+= loongson32/
+cflags-$(CONFIG_MACH_LOONGSON32)	+= -I$(srctree)/arch/mips/include/asm/mach-loongson32
+load-$(CONFIG_CPU_LOONGSON32)		+= 0xffffffff80200000
+>>>>>>> BRANCH (d5226f Linux 5.5)

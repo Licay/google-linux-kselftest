@@ -1,0 +1,16 @@
+<<<<<<< HEAD   (bfb7fb Merge kselftest from Linux 5.4)
+=======
+#
+# Generated files
+#
+bin2c
+conmakehash
+kallsyms
+unifdef
+recordmcount
+sortextable
+asn1_compiler
+extract-cert
+sign-file
+insert-sys-cert
+>>>>>>> BRANCH (d5226f Linux 5.5)

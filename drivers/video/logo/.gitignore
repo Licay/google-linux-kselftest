@@ -1,0 +1,11 @@
+<<<<<<< HEAD   (bfb7fb Merge kselftest from Linux 5.4)
+=======
+#
+# Generated files
+#
+*_mono.c
+*_vga16.c
+*_clut224.c
+*_gray256.c
+pnmtologo
+>>>>>>> BRANCH (d5226f Linux 5.5)

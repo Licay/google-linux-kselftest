@@ -1,0 +1,19 @@
+<<<<<<< HEAD   (bfb7fb Merge kselftest from Linux 5.4)
+=======
+// SPDX-License-Identifier: GPL-2.0-only
+
+/dts-v1/;
+
+#include "msm8916-samsung-a2015-common.dtsi"
+
+/ {
+	model = "Samsung Galaxy A5U (EUR)";
+	compatible = "samsung,a5u-eur", "qcom,msm8916";
+};
+
+&pronto {
+	iris {
+		compatible = "qcom,wcn3680";
+	};
+};
+>>>>>>> BRANCH (d5226f Linux 5.5)

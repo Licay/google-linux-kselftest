@@ -1,0 +1,27 @@
+<<<<<<< HEAD   (bfb7fb Merge kselftest from Linux 5.4)
+=======
+.. _rcu_concepts:
+
+============
+RCU concepts
+============
+
+.. toctree::
+   :maxdepth: 3
+
+   rcu
+   listRCU
+   UP
+
+   Design/Memory-Ordering/Tree-RCU-Memory-Ordering
+   Design/Expedited-Grace-Periods/Expedited-Grace-Periods
+   Design/Requirements/Requirements
+   Design/Data-Structures/Data-Structures
+
+.. only:: subproject and html
+
+   Indices
+   =======
+
+   * :ref:`genindex`
+>>>>>>> BRANCH (d5226f Linux 5.5)

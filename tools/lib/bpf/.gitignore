@@ -1,0 +1,11 @@
+<<<<<<< HEAD   (bfb7fb Merge kselftest from Linux 5.4)
+=======
+libbpf_version.h
+libbpf.pc
+FEATURE-DUMP.libbpf
+libbpf.so.*
+TAGS
+tags
+cscope.*
+/bpf_helper_defs.h
+>>>>>>> BRANCH (d5226f Linux 5.5)
