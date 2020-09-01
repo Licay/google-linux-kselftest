@@ -141,6 +141,30 @@
       "revId": "6fdf7c793ee92f680dd9e17ae35ca6bdf9d80927",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f84f4ab3_c624838d",
+        "filename": "tools/testing/selftests/rtc/rtctest.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2020-09-01T16:11:02Z",
+      "side": 1,
+      "message": "I did test this with strcmp(dir-\u003ed_name, \"rtc\"). However the return value is always +/-1. I believe it\u0027s not checking if either of the characters it terminated at is \u0027\\0\u0027.",
+      "parentUuid": "7e343d7c_b456ce9d",
+      "range": {
+        "startLine": 38,
+        "startChar": 0,
+        "endLine": 43,
+        "endChar": 3
+      },
+      "revId": "6fdf7c793ee92f680dd9e17ae35ca6bdf9d80927",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
