@@ -93,6 +93,30 @@
       "revId": "6fdf7c793ee92f680dd9e17ae35ca6bdf9d80927",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b65fd963_e582c734",
+        "filename": "tools/testing/selftests/rtc/rtctest.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2020-09-01T14:59:20Z",
+      "side": 1,
+      "message": "Removed the len check since strncmp stops at the first mismatch",
+      "parentUuid": "fbfa92ba_4879e868",
+      "range": {
+        "startLine": 38,
+        "startChar": 0,
+        "endLine": 43,
+        "endChar": 3
+      },
+      "revId": "6fdf7c793ee92f680dd9e17ae35ca6bdf9d80927",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
