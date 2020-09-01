@@ -117,6 +117,30 @@
       "revId": "6fdf7c793ee92f680dd9e17ae35ca6bdf9d80927",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7e343d7c_b456ce9d",
+        "filename": "tools/testing/selftests/rtc/rtctest.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1293738
+      },
+      "writtenOn": "2020-09-01T15:43:31Z",
+      "side": 1,
+      "message": "A typical implementation in C looks like:\n\n\twhile (*s1 \u003d\u003d *s2++)\n\t\tif (*s1++ \u003d\u003d 0)\n\t\t\treturn (0);\n\treturn (*(unsigned char *)s1 - *(unsigned char *)--s2);\n\nSo it will stop whenever *s1 !\u003d *s2, and because these are both nul terminated (dirent guarantees, string literal guarantees) \u00270\u0027 will be !\u003d \u003csomething\u003e, and so you do not need strncmp either.",
+      "parentUuid": "b65fd963_e582c734",
+      "range": {
+        "startLine": 38,
+        "startChar": 0,
+        "endLine": 43,
+        "endChar": 3
+      },
+      "revId": "6fdf7c793ee92f680dd9e17ae35ca6bdf9d80927",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
