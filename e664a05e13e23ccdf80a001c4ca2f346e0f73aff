@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "bf13dc69_487a890a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1205688
+      },
+      "writtenOn": "2020-09-08T05:04:48Z",
+      "side": 1,
+      "message": "verified on both RTC (dolphin) and RTC-less (sequoia) devices.\n\ndolphin:/ # /data/local/tmp/rtctest                                                                                                                                               \n[\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d] Running 1 tests from 2 test cases.\n[ RUN      ] rtc.date_read\nexternal/linux-kselftest/tools/testing/selftests/rtc/rtctest.c:74:rtc.date_read:Current RTC date/time is 01/01/2000 00:06:09.\n[       OK ] rtc.date_read\n[\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d] 1 / 1 tests passed.\n[  PASSED  ]\n\nsequoia:/ # /data/local/tmp/rtctest                                                                                                                                                   \nno RTC present",
+      "revId": "e664a05e13e23ccdf80a001c4ca2f346e0f73aff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
