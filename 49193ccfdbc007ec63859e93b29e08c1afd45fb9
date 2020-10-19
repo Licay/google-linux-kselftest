@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "27a58968_46d9a775",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1244622
+      },
+      "writtenOn": "2020-10-19T23:57:16Z",
+      "side": 1,
+      "message": "Steve, Tri, can you please review and provide your code-review+2? Thanks.",
+      "revId": "49193ccfdbc007ec63859e93b29e08c1afd45fb9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
