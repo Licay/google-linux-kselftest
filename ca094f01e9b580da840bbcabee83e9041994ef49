@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c4d68cc6_9544d5b0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1598726
+      },
+      "writtenOn": "2020-11-24T18:03:05Z",
+      "side": 1,
+      "message": "There may be a fix for this on x86_64 upstream already: https://bugs.linaro.org/show_bug.cgi?id\u003d5479 has some info, which was landed as 6b64a650f0b2 (\"kselftest: Minimise dependency of get_size on C library interfaces\") in the kernel.\n\nIt does look like nobody had run this on x86_64 before, though (as it\u0027s all ARM folks touching it), so this LGTM.",
+      "revId": "ca094f01e9b580da840bbcabee83e9041994ef49",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
