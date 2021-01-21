@@ -14,6 +14,17 @@
 // limitations under the License.
 //
 
+package {
+    default_applicable_licenses: ["external_linux-kselftest_license"],
+}
+
+license {
+    name: "external_linux-kselftest_license",
+    visibility: [":__subpackages__"],
+    license_kinds: ["SPDX-license-identifier-Apache-2.0","SPDX-license-identifier-BSD-2-Clause","SPDX-license-identifier-BSD-3-Clause","SPDX-license-identifier-CC0-1.0","SPDX-license-identifier-GPL","SPDX-license-identifier-GPL-2.0","SPDX-license-identifier-GPL-3.0","SPDX-license-identifier-LGPL","SPDX-license-identifier-LGPL-2.1","SPDX-license-identifier-MIT","SPDX-license-identifier-Unlicense"],
+    license_text: ["NOTICE"],
+}
+
 cc_defaults {
     name: "kselftest_defaults",
     cflags: [
