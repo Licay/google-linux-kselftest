@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e2263b79_3664586b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1258954
+      },
+      "writtenOn": "2021-06-01T16:41:00Z",
+      "side": 1,
+      "message": "Hi Daniel,\n\nWill seems to be OOO. So adding you too for the review. I\u0027m new to selftests in Android. So please take a look and let me know what needs fixing.\n\nThe discussion with Will was to first enable the test in treehugger. Then update the source code to upstream. Then I apply some patches which are still in maintainer\u0027s tree and then also enable the test in VTS.",
+      "revId": "dc14e76b4de36465f036a7cec45211c95e8d6805",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
