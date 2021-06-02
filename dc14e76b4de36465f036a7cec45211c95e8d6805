@@ -16,6 +16,23 @@
       "message": "Hi Daniel,\n\nWill seems to be OOO. So adding you too for the review. I\u0027m new to selftests in Android. So please take a look and let me know what needs fixing.\n\nThe discussion with Will was to first enable the test in treehugger. Then update the source code to upstream. Then I apply some patches which are still in maintainer\u0027s tree and then also enable the test in VTS.",
       "revId": "dc14e76b4de36465f036a7cec45211c95e8d6805",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3f92525e_b0ad0ba9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1258954
+      },
+      "writtenOn": "2021-06-02T14:32:39Z",
+      "side": 1,
+      "message": "The treehugger failure is related to compilation of userfaultfd.c, which seems to be happening *before* applying the patch. I thought that the patch would be applied first.\n\nPlease let me know if the changes in the patch also needs to be part of userfaultfd.c",
+      "revId": "dc14e76b4de36465f036a7cec45211c95e8d6805",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
