@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "eaae7be3_a39c7b61",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1258954
+      },
+      "writtenOn": "2021-06-04T10:20:31Z",
+      "side": 1,
+      "message": "By looking at other tests and their corresponding patches, it was clear that the test source code also needs to have the required changes. So PS3 does that.",
+      "revId": "599ed29be16f2612c1ca1bc2cab1b95e1ae0e6f7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
