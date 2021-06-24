@@ -16,6 +16,23 @@
       "message": "Hi Will,\n\nI observed few issues while running the test on pixel devices. This CL updates the test as well as the patch to address them.\nPlease note that this doesn\u0027t cover the issue faced with db845c device. Unfortunately, debugging that would not be possible without access to that device.",
       "revId": "9b11d1b6ab483cb451b102a30d996dc180330161",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6bf8ee10_9211a0a0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1557540
+      },
+      "writtenOn": "2021-06-24T16:28:23Z",
+      "side": 1,
+      "message": "Is this applicable to upstream?",
+      "revId": "9b11d1b6ab483cb451b102a30d996dc180330161",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
