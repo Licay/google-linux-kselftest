@@ -69,6 +69,24 @@
       "parentUuid": "c3cde9fb_ac710521",
       "revId": "9b11d1b6ab483cb451b102a30d996dc180330161",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "001b555a_054e273f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1258954
+      },
+      "writtenOn": "2021-06-24T20:19:59Z",
+      "side": 1,
+      "message": "Oh that\u0027s what you meant by your first comment? Sorry I misinterpreted it. I thought you meant to ask if the patch in this CL will apply to the test once you update it with upstream.\n\nNo, it\u0027s not applicable to upstream because the the issues are caused by bionic-specific libc changes.",
+      "parentUuid": "4f019fb8_af79c336",
+      "revId": "9b11d1b6ab483cb451b102a30d996dc180330161",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
