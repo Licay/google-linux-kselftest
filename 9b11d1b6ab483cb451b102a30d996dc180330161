@@ -33,6 +33,24 @@
       "message": "Is this applicable to upstream?",
       "revId": "9b11d1b6ab483cb451b102a30d996dc180330161",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c3cde9fb_ac710521",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1258954
+      },
+      "writtenOn": "2021-06-24T16:39:45Z",
+      "side": 1,
+      "message": "Yes, it is. Both the issues that it solves are there in the upstream as well.",
+      "parentUuid": "6bf8ee10_9211a0a0",
+      "revId": "9b11d1b6ab483cb451b102a30d996dc180330161",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
