@@ -104,6 +104,24 @@
       "message": "Is this change needed for S?\n\nCan you explain in a bit more detail why a tagged pointer can\u0027t be used by this test?",
       "revId": "9b11d1b6ab483cb451b102a30d996dc180330161",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2fc345da_f506a750",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1258954
+      },
+      "writtenOn": "2021-06-25T17:57:30Z",
+      "side": 1,
+      "message": "\u003e Is this change needed for S?\n\nThis is required in the sense that we are trying to get the selftest enabled in VTS and test infra. Without this change the test would most likely fail on ARM targets. For instance, in my local testing the test continuously failed on my pixel device.\n\nIf we decide that it\u0027s too late for enabling selftest for S, then we can skip cherry-picking it, and just fix in aosp.\n\u003e \n\u003e Can you explain in a bit more detail why a tagged pointer can\u0027t be used by this test?\n\nBasically, the userfaultfd ioctl correctly interpreted the tagged pointer for the range which it must fault on. But the fault address returned to the userspace wasn\u0027t tagged. And due to one pointer being tagged and the other not, the pointer arithmetic broke and resulted in failures.\nWhen I switched posix_memalign with mmap, the latter didn\u0027t return tagged pointer and hence the issue didn\u0027t happen.",
+      "parentUuid": "137c43da_56946be6",
+      "revId": "9b11d1b6ab483cb451b102a30d996dc180330161",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
