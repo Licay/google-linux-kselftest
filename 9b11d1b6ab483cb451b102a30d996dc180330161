@@ -87,6 +87,23 @@
       "parentUuid": "4f019fb8_af79c336",
       "revId": "9b11d1b6ab483cb451b102a30d996dc180330161",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "137c43da_56946be6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1293738
+      },
+      "writtenOn": "2021-06-25T17:32:26Z",
+      "side": 1,
+      "message": "Is this change needed for S?\n\nCan you explain in a bit more detail why a tagged pointer can\u0027t be used by this test?",
+      "revId": "9b11d1b6ab483cb451b102a30d996dc180330161",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
