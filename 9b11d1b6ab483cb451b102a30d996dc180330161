@@ -122,6 +122,42 @@
       "parentUuid": "137c43da_56946be6",
       "revId": "9b11d1b6ab483cb451b102a30d996dc180330161",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d8d812fa_8dc283e2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1557540
+      },
+      "writtenOn": "2021-06-28T21:41:27Z",
+      "side": 1,
+      "message": "okay thanks.",
+      "parentUuid": "001b555a_054e273f",
+      "revId": "9b11d1b6ab483cb451b102a30d996dc180330161",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "334f2030_1be1d229",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1557540
+      },
+      "writtenOn": "2021-06-28T21:41:27Z",
+      "side": 1,
+      "message": "Hi Lokesh, shouldn\u0027t the kernel untag the pointer? Why is one tagged and the other not tagged?\n\nReference: https://android-review.googlesource.com/c/kernel/common/+/1132310",
+      "parentUuid": "2fc345da_f506a750",
+      "revId": "9b11d1b6ab483cb451b102a30d996dc180330161",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
