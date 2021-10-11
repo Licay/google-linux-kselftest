@@ -62,9 +62,6 @@ TEST_F(rtc, date_read) {
 	int rc;
 	struct rtc_time rtc_tm;
 
-	if (!has_rtc())
-		return;
-
 	/* Read the RTC time/date */
 	rc = ioctl(self->fd, RTC_RD_TIME, &rtc_tm);
 	ASSERT_NE(-1, rc);
@@ -362,10 +359,15 @@ int main(int argc, char **argv)
 		return 1;
 	}
 
+<<<<<<< TARGET BRANCH (a53e04 VTS: kselftest rtctest am: c7ef9c84dc am: 26a17563ca)
 	if (stat(rtc_file, &st) < 0 || !S_ISCHR(st.st_mode)) {
 		printf("no RTC present\n");
 		return 0;
 	}
+=======
+	if (!has_rtc())
+		return 0;
+>>>>>>> SOURCE BRANCH (360505 VTS: kselftest rtctest am: 50b4a0ffbd)
 
 	return test_harness_run(argc, argv);
 }
