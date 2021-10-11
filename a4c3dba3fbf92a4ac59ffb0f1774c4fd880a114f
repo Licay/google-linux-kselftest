@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9654e396_26277827",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2021-10-11T23:08:40Z",
+      "side": 1,
+      "message": "Presubmit verrified +2 on patchset 3. This is same as patchset 5.",
+      "revId": "a4c3dba3fbf92a4ac59ffb0f1774c4fd880a114f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
