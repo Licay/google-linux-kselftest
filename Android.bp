@@ -491,6 +491,10 @@ cc_test {
     nocrt: true,
     // coverage runtime calls atexit, which is unavailable with nocrt.
     native_coverage: false,
+    // FIXME: This test fails to build with LTO
+    lto: {
+        never: true,
+    },
 }
 
 // splice test
