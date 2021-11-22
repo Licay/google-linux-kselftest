@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8cc4e282_e08e7bd0",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1131915
+      },
+      "writtenOn": "2021-11-22T22:13:52Z",
+      "side": 1,
+      "message": "Can you add your signed off by:\nSigned-off-by: Lokesh Gidra \u003clokeshgidra@google.com\u003e",
+      "revId": "babf3563e8a2c09d608af0726abf59eebe14e8d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
