@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c6803492_e6f0ee03",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1131915
+      },
+      "writtenOn": "2022-02-18T22:03:09Z",
+      "side": 1,
+      "message": "There\u0027s a stack of patches for our delta from upstream in android/patches, can you add a patch for this there",
+      "revId": "609442e30858f9c2d380a98c37c630be111c37b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "18248cad_deeb2c1a",
+        "filename": "tools/testing/selftests/kvm/aarch64/pvm_wipe_mem.c",
+        "patchSetId": 3
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1131915
+      },
+      "writtenOn": "2022-02-18T22:03:09Z",
+      "side": 1,
+      "message": "I think this needs a Google copyright (Copyright 2022 Google LLC)",
+      "revId": "609442e30858f9c2d380a98c37c630be111c37b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
