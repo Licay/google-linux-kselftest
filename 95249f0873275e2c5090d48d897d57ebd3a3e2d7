@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "78c2b212_0c1e6a70",
+        "filename": "android/patches/0023-ANDROID-kvm-Test-that-pVM-memory-is-wiped-during-tea.patch",
+        "patchSetId": 1
+      },
+      "lineNbr": 98,
+      "author": {
+        "id": 1572468
+      },
+      "writtenOn": "2022-02-21T15:32:12Z",
+      "side": 1,
+      "message": "it\u0027s likely this will change when we go upstream",
+      "range": {
+        "startLine": 98,
+        "startChar": 9,
+        "endLine": 98,
+        "endChar": 34
+      },
+      "revId": "95249f0873275e2c5090d48d897d57ebd3a3e2d7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
