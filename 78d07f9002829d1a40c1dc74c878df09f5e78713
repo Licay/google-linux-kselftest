@@ -94,6 +94,30 @@
       },
       "revId": "78d07f9002829d1a40c1dc74c878df09f5e78713",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c4b2a097_1d052419",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 358,
+      "author": {
+        "id": 1569742
+      },
+      "writtenOn": "2022-02-23T11:55:31Z",
+      "side": 0,
+      "message": "OK, I can confirm Jiyong\u0027s suggestion fixes the build issue. But while running more tests, I realized that when the test exits with ksft_exit_skip() (because e.g. kvm is not supported on a device), it is flagged as a failure by tradefed and not as a skipped test 😞. I\u0027ll look into this more before pushing anything, so bear with me...",
+      "parentUuid": "9fea5764_37bd7c58",
+      "range": {
+        "startLine": 348,
+        "startChar": 0,
+        "endLine": 358,
+        "endChar": 6
+      },
+      "revId": "78d07f9002829d1a40c1dc74c878df09f5e78713",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
