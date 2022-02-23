@@ -70,6 +70,30 @@
       },
       "revId": "78d07f9002829d1a40c1dc74c878df09f5e78713",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9fea5764_37bd7c58",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 358,
+      "author": {
+        "id": 1569742
+      },
+      "writtenOn": "2022-02-23T10:47:36Z",
+      "side": 0,
+      "message": "\u003e The breakpoints kselftest does not define an x86_64 section. I wonder why that doesn\u0027t have this problem.\n\nBy the look of it, the x86_64 version doesn\u0027t actually build breakpoint_test.c, it only uses the arch-agnostic srcs (namely step_after_suspend_test.c). I\u0027m not sure this is intentional, however. IIUC, we were running that test for x86_64 prior to https://android.googlesource.com/platform/external/linux-kselftest/+/739c390a918655fcfe689e8c1f0737a9f117038d",
+      "parentUuid": "5321a74f_4810c32f",
+      "range": {
+        "startLine": 348,
+        "startChar": 0,
+        "endLine": 358,
+        "endChar": 6
+      },
+      "revId": "78d07f9002829d1a40c1dc74c878df09f5e78713",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
