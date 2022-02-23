@@ -142,6 +142,30 @@
       },
       "revId": "78d07f9002829d1a40c1dc74c878df09f5e78713",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b76bbe79_6ff4b672",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 358,
+      "author": {
+        "id": 1131915
+      },
+      "writtenOn": "2022-02-23T21:20:54Z",
+      "side": 0,
+      "message": "So I relied on my previous broken patch to suggest a broken pattern to you. At least I\u0027m consistent :D .\n\nThanks for adding the kselftest skip code, that (also an issue for LTP) was on the list at b/207175332 and not something I had time to get to yet.",
+      "parentUuid": "8d95d199_f84ba8e3",
+      "range": {
+        "startLine": 348,
+        "startChar": 0,
+        "endLine": 358,
+        "endChar": 6
+      },
+      "revId": "78d07f9002829d1a40c1dc74c878df09f5e78713",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
