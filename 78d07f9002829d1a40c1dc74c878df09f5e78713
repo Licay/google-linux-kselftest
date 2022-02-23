@@ -46,6 +46,30 @@
       },
       "revId": "78d07f9002829d1a40c1dc74c878df09f5e78713",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5321a74f_4810c32f",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 358,
+      "author": {
+        "id": 1569742
+      },
+      "writtenOn": "2022-02-23T10:05:36Z",
+      "side": 0,
+      "message": "Thanks guys, I\u0027ll look into this more now that I understand the issue, and will re-submit patches after build-testing them on arm, arm64 x86 and x64_64.",
+      "parentUuid": "97119891_cb8b9716",
+      "range": {
+        "startLine": 348,
+        "startChar": 0,
+        "endLine": 358,
+        "endChar": 6
+      },
+      "revId": "78d07f9002829d1a40c1dc74c878df09f5e78713",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
