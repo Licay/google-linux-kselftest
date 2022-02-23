@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f9f3caf4_4ca8f305",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1569742
+      },
+      "writtenOn": "2022-02-23T13:35:28Z",
+      "side": 1,
+      "message": "This time around, I tested that:\n - kselftests build successfully for `aosp_{arm,arm64.x86.x86_64}-userdebug` this time around;\n - running `vts_linux_kselftest_arm_64` through tradefed reports the test as \u0027IGNORED\u0027 on a device w/o KVM support, and \u0027PASSED\u0027 w/ pKVM.",
+      "revId": "a9dc703806031c8535c84c9905979f86dfaec1d3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
