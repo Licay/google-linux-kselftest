@@ -22,6 +22,30 @@
       },
       "revId": "78d07f9002829d1a40c1dc74c878df09f5e78713",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "97119891_cb8b9716",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 358,
+      "author": {
+        "id": 1131915
+      },
+      "writtenOn": "2022-02-23T00:55:08Z",
+      "side": 0,
+      "message": "That\u0027s my bad, I suggested this first pattern which I found elsewhere in the tree, or at least something similar. The breakpoints kselftest does not define an x86_64 section. I wonder why that doesn\u0027t have this problem.",
+      "parentUuid": "ddc5543c_d21c1a4c",
+      "range": {
+        "startLine": 348,
+        "startChar": 0,
+        "endLine": 358,
+        "endChar": 6
+      },
+      "revId": "78d07f9002829d1a40c1dc74c878df09f5e78713",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
