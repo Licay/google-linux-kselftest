@@ -118,6 +118,30 @@
       },
       "revId": "78d07f9002829d1a40c1dc74c878df09f5e78713",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8d95d199_f84ba8e3",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 358,
+      "author": {
+        "id": 1569742
+      },
+      "writtenOn": "2022-02-23T13:23:15Z",
+      "side": 0,
+      "message": "OK, I added two more patches to address this: aosp/1997230 and aosp/1996996. Looking good now.",
+      "parentUuid": "c4b2a097_1d052419",
+      "range": {
+        "startLine": 348,
+        "startChar": 0,
+        "endLine": 358,
+        "endChar": 6
+      },
+      "revId": "78d07f9002829d1a40c1dc74c878df09f5e78713",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
