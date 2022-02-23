@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ddc5543c_d21c1a4c",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 358,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2022-02-23T00:45:44Z",
+      "side": 0,
+      "message": "Sorry that I didn\u0027t catch this while reviewing. I think you need to disable this module by default and enable only for arm64. So, ...\n\n```\nenabled: false,\narch: {\n    arm64: {\n        enabled: true,\n        srcs: [...],\n    },\n},\n```",
+      "range": {
+        "startLine": 348,
+        "startChar": 0,
+        "endLine": 358,
+        "endChar": 6
+      },
+      "revId": "78d07f9002829d1a40c1dc74c878df09f5e78713",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
