@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "456df62a_95148cf1",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1131915
+      },
+      "writtenOn": "2022-03-25T18:06:38Z",
+      "side": 1,
+      "message": "Signed-off-by",
+      "revId": "9d6b2a7a6903667f5c1ce209169e56772a99a152",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
