@@ -1,5 +1,29 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "39ff42a5_1e1acb28",
+        "filename": "tools/testing/selftests/filesystems/binderfs/binderfs_test.c",
+        "patchSetId": 4
+      },
+      "lineNbr": 302,
+      "author": {
+        "id": 1869395
+      },
+      "writtenOn": "2022-03-25T22:56:12Z",
+      "side": 1,
+      "message": "Is the skip exit code now supported by our test infra? If so, I think a better alternative is to revert the original fix: aosp/1922582. The upstream test already does a ksft_exit_skip() when the binderfs file system is not available (See line 165).",
+      "range": {
+        "startLine": 302,
+        "startChar": 2,
+        "endLine": 302,
+        "endChar": 16
+      },
+      "revId": "37ebb766e9540e65c3dd2061d576158fb879c462",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ],
   "submitRequirementResults": [
     {
       "submitRequirement": {
