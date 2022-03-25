@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "41fcdd08_ea070e38",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1131915
+      },
+      "writtenOn": "2022-03-25T18:04:41Z",
+      "side": 1,
+      "message": "add Signed-off-by",
+      "revId": "88cf1b7cfa162f6c22f6bcd39985508614b127f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "29aa7532_62981726",
+        "filename": "tools/testing/selftests/filesystems/binderfs/binderfs_test.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 302,
+      "author": {
+        "id": 1131915
+      },
+      "writtenOn": "2022-03-25T18:04:41Z",
+      "side": 1,
+      "message": "Is this message still needed?",
+      "revId": "88cf1b7cfa162f6c22f6bcd39985508614b127f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
