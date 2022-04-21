@@ -348,12 +348,26 @@ cc_test {
 cc_test {
     name: "kselftest_kvm_arm64_tests",
     relative_install_path: "linux-kselftest/kvm/aarch64",
-    local_include_dirs: [ "tools/testing/selftests"],
+    local_include_dirs: [
+        "tools/testing/selftests/kvm/include",
+        "tools/testing/selftests",
+    ],
     enabled: false,
     arch: {
         arm64: {
-            enabled: true,
-            srcs: ["tools/testing/selftests/kvm/aarch64/pvm_wipe_mem.c"],
+            enabled: false,
+            srcs: [
+                "tools/testing/selftests/kvm/aarch64/arch_timer.c",
+                "tools/testing/selftests/kvm/aarch64/debug-exceptions.c",
+                "tools/testing/selftests/kvm/aarch64/get-reg-list.c",
+                "tools/testing/selftests/kvm/aarch64/psci_cpu_on_test.c",
+                "tools/testing/selftests/kvm/aarch64/vgic_init.c",
+                "tools/testing/selftests/kvm/aarch64/vgic_irq.c",
+            ],
+            cflags: [
+                "-fno-stack-protector",
+                "-fno-PIE",
+            ],
         },
     },
     defaults: ["kselftest_defaults"],
@@ -580,11 +594,59 @@ sh_test {
 
 // vdso test
 cc_test {
-    name: "kselftest_vdso_test",
+    name: "kselftest_vdso_abi",
     relative_install_path: "linux-kselftest/vDSO",
     srcs: [
         "tools/testing/selftests/vDSO/parse_vdso.c",
-        "tools/testing/selftests/vDSO/vdso_test.c",
+        "tools/testing/selftests/vDSO/vdso_test_abi.c",
+    ],
+    defaults: ["kselftest_defaults"],
+    test_per_src: false,
+}
+
+cc_test {
+    name: "kselftest_vdso_clock_getres",
+    relative_install_path: "linux-kselftest/vDSO",
+    srcs: [
+        "tools/testing/selftests/vDSO/parse_vdso.c",
+        "tools/testing/selftests/vDSO/vdso_test_clock_getres.c",
+    ],
+    defaults: ["kselftest_defaults"],
+    test_per_src: false,
+}
+
+cc_test {
+    name: "kselftest_vdso_correctness",
+    relative_install_path: "linux-kselftest/vDSO",
+    srcs: [
+        "tools/testing/selftests/vDSO/parse_vdso.c",
+        "tools/testing/selftests/vDSO/vdso_test_correctness.c",
+    ],
+    static_libs: [
+        "libdl",
+    ],
+    defaults: ["kselftest_defaults"],
+    test_per_src: false,
+    enabled: false,
+}
+
+cc_test {
+    name: "kselftest_vdso_getcpu",
+    relative_install_path: "linux-kselftest/vDSO",
+    srcs: [
+        "tools/testing/selftests/vDSO/parse_vdso.c",
+        "tools/testing/selftests/vDSO/vdso_test_getcpu.c",
+    ],
+    defaults: ["kselftest_defaults"],
+    test_per_src: false,
+}
+
+cc_test {
+    name: "kselftest_vdso_gettimeofday_test",
+    relative_install_path: "linux-kselftest/vDSO",
+    srcs: [
+        "tools/testing/selftests/vDSO/parse_vdso.c",
+        "tools/testing/selftests/vDSO/vdso_test_gettimeofday.c",
     ],
     defaults: ["kselftest_defaults"],
     test_per_src: false,
@@ -629,7 +691,7 @@ cc_test {
 sh_test {
     name: "kselftest_vm_run_vmtests",
     sub_dir: "linux-kselftest/vm",
-    src: "tools/testing/selftests/vm/run_vmtests",
+    src: "tools/testing/selftests/vm/run_vmtests.sh",
     filename_from_src: true,
     compile_multilib: "both",
 }
