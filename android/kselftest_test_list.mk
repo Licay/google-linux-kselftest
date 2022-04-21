@@ -51,7 +51,11 @@ kselftest_modules += \
   kselftest_timer_tests_set-timer-lat \
   kselftest_timer_tests_threadtest \
   kselftest_timer_tests_valid-adjtimex \
-  kselftest_vdso_test \
+  kselftest_vdso_abi_vdso_test_abi \
+  kselftest_vdso_clock_getres_vdso_test_clock_getres \
+  kselftest_vdso_correctness_vdso_test_correctness \
+  kselftest_vdso_getcpu_vdso_test_getcpu \
+  kselftest_vdso_gettimeofday_vdso_test_gettimeofday \
   kselftest_vm_tests_mlock2-tests \
   kselftest_vm_tests_on-fault-limit \
   kselftest_vm_tests_userfaultfd \
