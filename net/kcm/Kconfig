@@ -1,0 +1,14 @@
+<<<<<<< HEAD   (70500f Merge "Revert "Skip binderfs tests for kernels without suppo)
+=======
+# SPDX-License-Identifier: GPL-2.0-only
+
+config AF_KCM
+	tristate "KCM sockets"
+	depends on INET
+	select BPF_SYSCALL
+	select STREAM_PARSER
+	help
+	  KCM (Kernel Connection Multiplexor) sockets provide a method
+	  for multiplexing messages of a message based application
+	  protocol over kernel connectons (e.g. TCP connections).
+>>>>>>> BRANCH (f443e3 Linux 5.17)

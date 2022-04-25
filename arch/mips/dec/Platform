@@ -1,0 +1,10 @@
+<<<<<<< HEAD   (70500f Merge "Revert "Skip binderfs tests for kernels without suppo)
+=======
+#
+# DECstation family
+#
+cflags-$(CONFIG_MACH_DECSTATION)	+= \
+			-I$(srctree)/arch/mips/include/asm/mach-dec
+libs-$(CONFIG_MACH_DECSTATION)		+= arch/mips/dec/prom/
+load-$(CONFIG_MACH_DECSTATION)		+= 0xffffffff80040000
+>>>>>>> BRANCH (f443e3 Linux 5.17)

@@ -1,0 +1,10 @@
+<<<<<<< HEAD   (70500f Merge "Revert "Skip binderfs tests for kernels without suppo)
+=======
+config SF_PDMA
+	tristate "Sifive PDMA controller driver"
+	depends on HAS_IOMEM
+	select DMA_ENGINE
+	select DMA_VIRTUAL_CHANNELS
+	help
+	  Support the SiFive PDMA controller.
+>>>>>>> BRANCH (f443e3 Linux 5.17)

@@ -1,0 +1,16 @@
+<<<<<<< HEAD   (70500f Merge "Revert "Skip binderfs tests for kernels without suppo)
+=======
+// SPDX-License-Identifier: GPL-2.0-only
+/*
+ * Copyright (C) 2011 Texas Instruments Incorporated - https://www.ti.com/
+ */
+
+#include "omap3-beagle-xm.dts"
+
+/ {
+	/* HS USB Port 2 Power enable was inverted with the xM C */
+	hsusb2_power: hsusb2_power_reg {
+		enable-active-high;
+	};
+};
+>>>>>>> BRANCH (f443e3 Linux 5.17)

@@ -1,0 +1,20 @@
+<<<<<<< HEAD   (70500f Merge "Revert "Skip binderfs tests for kernels without suppo)
+=======
+/* SPDX-License-Identifier: GPL-2.0-only */
+/*
+ *  MTK SPI bus driver definitions
+ *
+ * Copyright (c) 2015 MediaTek Inc.
+ * Author: Leilk Liu <leilk.liu@mediatek.com>
+ */
+
+#ifndef ____LINUX_PLATFORM_DATA_SPI_MTK_H
+#define ____LINUX_PLATFORM_DATA_SPI_MTK_H
+
+/* Board specific platform_data */
+struct mtk_chip_config {
+	u32 sample_sel;
+	u32 tick_delay;
+};
+#endif
+>>>>>>> BRANCH (f443e3 Linux 5.17)

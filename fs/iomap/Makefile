@@ -1,0 +1,20 @@
+<<<<<<< HEAD   (70500f Merge "Revert "Skip binderfs tests for kernels without suppo)
+=======
+# SPDX-License-Identifier: GPL-2.0-or-later
+#
+# Copyright (c) 2019 Oracle.
+# All Rights Reserved.
+#
+
+ccflags-y += -I $(srctree)/$(src)		# needed for trace events
+
+obj-$(CONFIG_FS_IOMAP)		+= iomap.o
+
+iomap-y				+= trace.o \
+				   iter.o
+iomap-$(CONFIG_BLOCK)		+= buffered-io.o \
+				   direct-io.o \
+				   fiemap.o \
+				   seek.o
+iomap-$(CONFIG_SWAP)		+= swapfile.o
+>>>>>>> BRANCH (f443e3 Linux 5.17)

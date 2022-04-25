@@ -1,0 +1,13 @@
+<<<<<<< HEAD   (70500f Merge "Revert "Skip binderfs tests for kernels without suppo)
+=======
+===============================
+Generic Block Device Capability
+===============================
+
+This file documents the sysfs file ``block/<disk>/capability``.
+
+``capability`` is a bitfield, printed in hexadecimal, indicating which
+capabilities a specific block device supports:
+
+.. kernel-doc:: include/linux/genhd.h
+>>>>>>> BRANCH (f443e3 Linux 5.17)

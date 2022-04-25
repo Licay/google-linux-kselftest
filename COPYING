@@ -24,6 +24,7 @@
 
 			    Preamble
 
+<<<<<<< HEAD   (70500f Merge "Revert "Skip binderfs tests for kernels without suppo)
   The licenses for most software are designed to take away your
 freedom to share and change it.  By contrast, the GNU General Public
 License is intended to guarantee your freedom to share and change free
@@ -354,3 +355,8 @@ proprietary programs.  If your program is a subroutine library, you may
 consider it more useful to permit linking proprietary applications with the
 library.  If this is what you want to do, use the GNU Library General
 Public License instead of this License.
+=======
+for more details.
+
+All contributions to the Linux Kernel are subject to this COPYING file.
+>>>>>>> BRANCH (f443e3 Linux 5.17)

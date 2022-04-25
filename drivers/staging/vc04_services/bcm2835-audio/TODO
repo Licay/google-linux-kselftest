@@ -1,0 +1,13 @@
+<<<<<<< HEAD   (70500f Merge "Revert "Skip binderfs tests for kernels without suppo)
+=======
+*****************************************************************************
+*                                                                           *
+*                           TODO: BCM2835-AUDIO                             *
+*                                                                           *
+*****************************************************************************
+
+1) Revisit multi-cards options and PCM route mixer control (as per comment
+https://lore.kernel.org/lkml/s5hd0to5598.wl-tiwai@suse.de)
+
+2) Fix the remaining checkpatch.pl errors and warnings.
+>>>>>>> BRANCH (f443e3 Linux 5.17)

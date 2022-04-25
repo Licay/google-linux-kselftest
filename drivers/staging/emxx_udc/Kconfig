@@ -1,0 +1,14 @@
+<<<<<<< HEAD   (70500f Merge "Revert "Skip binderfs tests for kernels without suppo)
+=======
+# SPDX-License-Identifier: GPL-2.0
+config USB_EMXX
+	tristate "EMXX USB Function Device Controller"
+	depends on USB_GADGET && (ARCH_RENESAS || COMPILE_TEST)
+	help
+	   The Emma Mobile series of SoCs from Renesas Electronics and
+	   former NEC Electronics include USB Function hardware.
+
+	   Say "y" to link the driver statically, or "m" to build a
+	   dynamically linked module called "emxx_udc" and force all
+	   gadget drivers to also be dynamically linked.
+>>>>>>> BRANCH (f443e3 Linux 5.17)

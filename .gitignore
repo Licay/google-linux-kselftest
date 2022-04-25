@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-2.0-only
 #
 # NOTE! Don't add files that are generated in specific
 # subdirectories here. Add them in the ".gitignore" file
@@ -10,6 +11,32 @@
 # Normal rules
 #
 .*
+<<<<<<< HEAD   (70500f Merge "Revert "Skip binderfs tests for kernels without suppo)
+=======
+*.a
+*.asn1.[ch]
+*.bin
+*.bz2
+*.c.[012]*.*
+*.dt.yaml
+*.dtb
+*.dtbo
+*.dtb.S
+*.dwo
+*.elf
+*.gcno
+*.gz
+*.i
+*.ko
+*.lex.c
+*.ll
+*.lst
+*.lz4
+*.lzma
+*.lzo
+*.mod
+*.mod.c
+>>>>>>> BRANCH (f443e3 Linux 5.17)
 *.o
 *.o.*
 *.a
@@ -21,14 +48,20 @@
 *.i
 *.lst
 *.symtypes
+<<<<<<< HEAD   (70500f Merge "Revert "Skip binderfs tests for kernels without suppo)
 *.order
 *.elf
 *.bin
+=======
+*.symversions
+*.tab.[ch]
+>>>>>>> BRANCH (f443e3 Linux 5.17)
 *.tar
 *.gz
 *.bz2
 *.lzma
 *.xz
+<<<<<<< HEAD   (70500f Merge "Revert "Skip binderfs tests for kernels without suppo)
 *.lz4
 *.lzo
 *.gcno
@@ -37,19 +70,36 @@ Module.symvers
 *.dwo
 *.su
 *.c.[012]*.*
+=======
+*.zst
+Module.symvers
+modules.order
+>>>>>>> BRANCH (f443e3 Linux 5.17)
 
 #
 # Top-level generic files
 #
-/tags
-/TAGS
 /linux
+/modules-only.symvers
 /vmlinux
 /vmlinux.32
+/vmlinux.map
+/vmlinux.symvers
 /vmlinux-gdb.py
 /vmlinuz
 /System.map
 /Module.markers
+<<<<<<< HEAD   (70500f Merge "Revert "Skip binderfs tests for kernels without suppo)
+=======
+/modules.builtin
+/modules.builtin.modinfo
+/modules.nsdeps
+
+#
+# RPM spec file (make rpm-pkg)
+#
+/*.spec
+>>>>>>> BRANCH (f443e3 Linux 5.17)
 
 #
 # Debian directory (make deb-pkg)
@@ -81,6 +131,10 @@ patches-*
 # quilt's files
 series
 
+# ctags files
+tags
+TAGS
+
 # cscope files
 cscope.*
 ncscope.*
@@ -110,5 +164,17 @@ x509.genkey
 # Kconfig presets
 all.config
 
+# Kconfig savedefconfig output
+/defconfig
+
 # Kdevelop4
 *.kdev4
+<<<<<<< HEAD   (70500f Merge "Revert "Skip binderfs tests for kernels without suppo)
+=======
+
+# Clang's compilation database file
+/compile_commands.json
+
+# Documentation toolchain
+sphinx_*/
+>>>>>>> BRANCH (f443e3 Linux 5.17)
