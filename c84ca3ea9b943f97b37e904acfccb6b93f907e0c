@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b3b44653_3dd956be",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1942356
+      },
+      "writtenOn": "2022-04-26T21:27:13Z",
+      "side": 1,
+      "message": "```\n[1/1] seccomp_seccomp_bpf_x86_64#seccomp_seccomp_bpf_x86_64: FAILED (1.520s)\n\nSTACKTRACE:\nbinary returned non-zero. Exit code: 1, stderr: # external/linux-kselftest/tools/testing/selftests/seccomp/seccomp_bpf.c:3658:user_notification_child_pid_ns:Expected unshare(CLONE_NEWUSER | CLONE_NEWPID) (-1) \u003d\u003d 0 (0)\n#      SKIP      kernel missing CLONE_NEWUSER support\n# external/linux-kselftest/tools/testing/selftests/seccomp/seccomp_bpf.c:3726:user_notification_sibling_pid_ns:Expected unshare(CLONE_NEWPID) (-1) \u003d\u003d 0 (0)\n# external/linux-kselftest/tools/testing/selftests/seccomp/seccomp_bpf.c:3711:user_notification_sibling_pid_ns:Expected unshare(CLONE_NEWPID) (-1) \u003d\u003d 0 (0)\n# user_notification_sibling_pid_ns: Test terminated by assertion\n# external/linux-kselftest/tools/testing/selftests/seccomp/seccomp_bpf.c:3769:user_notification_fault_recv:Expected unshare(CLONE_NEWUSER) (-1) \u003d\u003d 0 (0)\n# user_notification_fault_recv: Test terminated by assertion\n, stdout:\n#  RUN           global.user_notification_sibling_pid_ns ...\n#          FAIL  global.user_notification_sibling_pid_ns\nnot ok 37 global.user_notification_sibling_pid_ns\n#  RUN           global.user_notification_fault_recv ...\n#          FAIL  global.user_notification_fault_recv\nnot ok 38 global.user_notification_fault_recv\n# FAILED: 76 / 78 tests passed.\n# Totals: pass:75 fail:2 xfail:0 xpass:0 skip:1 error:0\n```",
+      "revId": "c84ca3ea9b943f97b37e904acfccb6b93f907e0c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
