@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0f609123_3128f119",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1942356
+      },
+      "writtenOn": "2022-04-26T21:26:06Z",
+      "side": 1,
+      "message": "```\n[1/1] futex_functional_run.sh_x86_64#futex_functional_run.sh_x86_64: FAILED (9.569s)\n\nSTACKTRACE:\nbinary returned non-zero. Exit code: 1, stderr: ./run.sh[36]: tput: inaccessible or not found\n./run.sh[36]: tput: inaccessible or not found\n./run.sh[87]: ./futex_wait: inaccessible or not found\n./run.sh[90]: ./futex_requeue: inaccessible or not found\n./run.sh[93]: ./futex_waitv: inaccessible or not found\n, stdout:\nTAP version 13\n1..9\n# futex_wait_timeout: Block on a futex and wait for timeout\n#       Arguments: timeout\u003d100000ns\nok 1 futex_wait relative succeeds\nok 2 futex_wait_bitset realtime succeeds\nok 3 futex_wait_bitset monotonic succeeds\nok 4 futex_wait_requeue_pi realtime succeeds\nok 5 futex_wait_requeue_pi monotonic succeeds\nok 6 futex_lock_pi realtime succeeds\nok 7 futex_lock_pi invalid timeout flag succeeds\nnot ok 8 futex_waitv monotonic returned 38\nnot ok 9 futex_waitv realtime returned 38\n# Totals: pass:7 fail:2 xfail:0 xpass:0 skip:0 error:\n```",
+      "revId": "ef5ea589465b76d5e8e200ea2287f5c1a508a035",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
