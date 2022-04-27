@@ -21,7 +21,9 @@
 run_test()
 {
 	$@
-	if [ $? -ne 0 ]; then
+    ret=$?
+	if [ $ret -ne 0 ] && [ $ret -ne 4 ]; then  # KSFT_SKIP=4
+        echo "Failed with $ret"
 		rc=1
 	fi
 }
