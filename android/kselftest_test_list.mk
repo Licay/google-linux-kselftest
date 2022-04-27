@@ -21,13 +21,16 @@ kselftest_modules += \
   kselftest_efivarfs_tests_create-read \
   kselftest_efivarfs_tests_open-unlink \
   kselftest_exec_test_execveat \
-  kselftest_futex_tests_futex_requeue_pi \
   kselftest_futex_tests_futex_requeue_pi_mismatched_ops \
   kselftest_futex_tests_futex_requeue_pi_signal_restart \
+  kselftest_futex_tests_futex_requeue_pi \
+  kselftest_futex_tests_futex_requeue \
   kselftest_futex_tests_futex_wait_private_mapped_file \
   kselftest_futex_tests_futex_wait_timeout \
   kselftest_futex_tests_futex_wait_uninitialized_heap \
   kselftest_futex_tests_futex_wait_wouldblock \
+  kselftest_futex_tests_futex_wait \
+  kselftest_futex_tests_futex_waitv \
   kselftest_intel_pstate_tests_aperf \
   kselftest_intel_pstate_tests_msr \
   kselftest_kcmp_tests_kcmp_test \
