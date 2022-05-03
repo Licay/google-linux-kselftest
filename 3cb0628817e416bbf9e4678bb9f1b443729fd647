@@ -16,6 +16,24 @@
       "message": "```\n[1/1] vm_userfaultfd_anon_x86_64#vm_userfaultfd_anon_x86_64: FAILED (164ms)\n\nSTACKTRACE:\nbinary returned non-zero. Exit code: 1, stderr: ERROR: userfaultfd syscall failed with errno: 0\n (errno\u003d0, line\u003d387)\n, stdout:\n[1/1] vm_userfaultfd_shmem_x86_64#vm_userfaultfd_shmem_x86_64: FAILED (146ms)\n\nSTACKTRACE:\nbinary returned non-zero. Exit code: 1, stderr: ERROR: userfaultfd syscall failed with errno: 0\n (errno\u003d0, line\u003d387)\n, stdout:\n```",
       "revId": "3cb0628817e416bbf9e4678bb9f1b443729fd647",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "03efe3b9_d512b5f1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1942356
+      },
+      "writtenOn": "2022-05-03T23:12:59Z",
+      "side": 1,
+      "message": "`err` exits with 1.  Change the message to `printf` instead.",
+      "parentUuid": "b46336d3_9fd0648f",
+      "revId": "3cb0628817e416bbf9e4678bb9f1b443729fd647",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
