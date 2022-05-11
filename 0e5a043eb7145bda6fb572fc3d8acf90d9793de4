@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0510f962_ce75c45c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1258954
+      },
+      "writtenOn": "2022-05-11T18:10:17Z",
+      "side": 1,
+      "message": "I believe you need to incorporate these changes in the patch as well. So that the next time the test is updated from upstream kernel, we can patch it again.",
+      "revId": "0e5a043eb7145bda6fb572fc3d8acf90d9793de4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
