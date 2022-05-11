@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "29c94fe8_f9c51b0c",
+        "filename": "tools/testing/selftests/net/psock_tpacket.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 368,
+      "author": {
+        "id": 1131915
+      },
+      "writtenOn": "2022-05-11T22:42:51Z",
+      "side": 1,
+      "message": "nit, this used to be NULL?",
+      "range": {
+        "startLine": 368,
+        "startChar": 9,
+        "endLine": 368,
+        "endChar": 10
+      },
+      "revId": "79a0f96c292b78fa80f1897e5f80ebb6ca79e6ca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
