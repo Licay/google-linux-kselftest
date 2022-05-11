@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c3591e8c_cc2e5c2c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1258954
+      },
+      "writtenOn": "2022-05-11T18:10:44Z",
+      "side": 1,
+      "message": "I think the corresponding patch also needs to be updated with these changes.",
+      "revId": "f256b65692936a2d56cf59db1d6df560551357b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
