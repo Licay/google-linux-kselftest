@@ -16,6 +16,24 @@
       "message": "I think the corresponding patch also needs to be updated with these changes.",
       "revId": "f256b65692936a2d56cf59db1d6df560551357b2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "67c41645_2dfaeffc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1942356
+      },
+      "writtenOn": "2022-05-11T23:50:48Z",
+      "side": 1,
+      "message": "Yeah, I currently have this and the next CL in two patch files here aosp/2076842 but will squash them before merging.",
+      "parentUuid": "c3591e8c_cc2e5c2c",
+      "revId": "f256b65692936a2d56cf59db1d6df560551357b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
