@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "80c83dd5_485f0370",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1869395
+      },
+      "writtenOn": "2022-05-12T04:48:52Z",
+      "side": 1,
+      "message": "thanks Edward, does this mean we are updating the kselftest? nice!\nqq: are we no longer doing the *.patch files for this?\nLGTM",
+      "revId": "d9a579d044ff80cf7717f5afb8020c26defcc237",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "21d3bebd_811b7201",
+        "filename": "tools/testing/selftests/filesystems/binderfs/binderfs_test.c",
+        "patchSetId": 7
+      },
+      "lineNbr": 293,
+      "author": {
+        "id": 1869395
+      },
+      "writtenOn": "2022-05-12T04:48:52Z",
+      "side": 1,
+      "message": "nit: kernel coding style requires opening brace to be at a new line",
+      "range": {
+        "startLine": 293,
+        "startChar": 25,
+        "endLine": 293,
+        "endChar": 26
+      },
+      "revId": "d9a579d044ff80cf7717f5afb8020c26defcc237",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
