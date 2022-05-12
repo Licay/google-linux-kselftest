@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "536e046c_c9a30850",
+        "filename": "tools/testing/selftests/seccomp/seccomp_bpf.c",
+        "patchSetId": 6
+      },
+      "lineNbr": 2053,
+      "author": {
+        "id": 1131915
+      },
+      "writtenOn": "2022-05-12T00:16:49Z",
+      "side": 1,
+      "message": "nit, this line seems malformatted. recommend continuing the block commenting below for lines 2054/2055",
+      "revId": "c329657c40e4c8db47a81c2e0fdcf3a94b950dc1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
