@@ -20,6 +20,24 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "a3a6d43d_abfbaedc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1942356
+      },
+      "writtenOn": "2022-05-12T05:11:36Z",
+      "side": 1,
+      "message": "The patch files are all under aosp/2076842, I\u0027ll squash these CLs before merging.  It\u0027s just a little easier to review this way I think (and I can dump all the patches in one go with format-patch)",
+      "parentUuid": "80c83dd5_485f0370",
+      "revId": "d9a579d044ff80cf7717f5afb8020c26defcc237",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "21d3bebd_811b7201",
         "filename": "tools/testing/selftests/filesystems/binderfs/binderfs_test.c",
         "patchSetId": 7
