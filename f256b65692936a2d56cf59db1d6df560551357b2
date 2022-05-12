@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "24452d88_ee953185",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1942356
+      },
+      "writtenOn": "2022-05-12T01:03:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "955b1952_38cf3104",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 2
+      },
+      "revId": "f256b65692936a2d56cf59db1d6df560551357b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d67942ba_08e35f04",
@@ -37,6 +61,30 @@
       "writtenOn": "2022-05-12T00:20:18Z",
       "side": 1,
       "message": "replace with \"the test passes\" or similar",
+      "range": {
+        "startLine": 22,
+        "startChar": 46,
+        "endLine": 23,
+        "endChar": 13
+      },
+      "revId": "f256b65692936a2d56cf59db1d6df560551357b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "aa93b7ac_770e41e1",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1942356
+      },
+      "writtenOn": "2022-05-12T01:03:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d67942ba_08e35f04",
       "range": {
         "startLine": 22,
         "startChar": 46,
