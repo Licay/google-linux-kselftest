@@ -1,6 +1,52 @@
 {
   "comments": [
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "955b1952_38cf3104",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1131915
+      },
+      "writtenOn": "2022-05-12T00:20:18Z",
+      "side": 1,
+      "message": "Good to avoid first person references in commit text if possible. You can just change this to \"The local variables steps and signalled...\".",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 2
+      },
+      "revId": "f256b65692936a2d56cf59db1d6df560551357b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d67942ba_08e35f04",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1131915
+      },
+      "writtenOn": "2022-05-12T00:20:18Z",
+      "side": 1,
+      "message": "replace with \"the test passes\" or similar",
+      "range": {
+        "startLine": 22,
+        "startChar": 46,
+        "endLine": 23,
+        "endChar": 13
+      },
+      "revId": "f256b65692936a2d56cf59db1d6df560551357b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "c3591e8c_cc2e5c2c",
