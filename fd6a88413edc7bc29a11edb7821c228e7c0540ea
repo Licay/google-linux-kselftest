@@ -16,6 +16,24 @@
       "message": "can you remove these commented out entries",
       "revId": "fd6a88413edc7bc29a11edb7821c228e7c0540ea",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "52b8c51e_027391d4",
+        "filename": "Android.bp",
+        "patchSetId": 13
+      },
+      "lineNbr": 364,
+      "author": {
+        "id": 1942356
+      },
+      "writtenOn": "2022-05-25T22:13:21Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c056579f_54c18cf0",
+      "revId": "fd6a88413edc7bc29a11edb7821c228e7c0540ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
