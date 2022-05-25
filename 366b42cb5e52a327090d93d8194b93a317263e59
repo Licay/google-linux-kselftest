@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2b4df250_a2bab2fe",
+        "filename": "android/patches/0020-seccomp_bpf-long-int-as-fallback-kill-value.patch",
+        "patchSetId": 2
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1131915
+      },
+      "writtenOn": "2022-05-25T21:49:25Z",
+      "side": 1,
+      "message": "this commit text was updated in aosp/2082178, I\u0027d update this here also to avoid the uncertainty",
+      "revId": "366b42cb5e52a327090d93d8194b93a317263e59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
