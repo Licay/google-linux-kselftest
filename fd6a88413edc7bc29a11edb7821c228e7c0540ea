@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c056579f_54c18cf0",
+        "filename": "Android.bp",
+        "patchSetId": 13
+      },
+      "lineNbr": 364,
+      "author": {
+        "id": 1131915
+      },
+      "writtenOn": "2022-05-25T21:44:19Z",
+      "side": 1,
+      "message": "can you remove these commented out entries",
+      "revId": "fd6a88413edc7bc29a11edb7821c228e7c0540ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
