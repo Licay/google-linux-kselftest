@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "70f6fe3b_63596fc0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1131915
+      },
+      "writtenOn": "2022-06-22T18:42:24Z",
+      "side": 1,
+      "message": "It looks like futex_wait and futex_waitv will be disabled with this change - are the changes to those files still required?",
+      "revId": "b1315517d0d2144b395f581f7ed138122bc6e66e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b9fbd3f4_c47169ae",
+        "filename": "tools/testing/selftests/futex/functional/run.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1131915
+      },
+      "writtenOn": "2022-06-22T18:42:24Z",
+      "side": 1,
+      "message": "are these whitespace changes intentional/needed",
+      "revId": "b1315517d0d2144b395f581f7ed138122bc6e66e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "70445934_a4ab37d9",
+        "filename": "tools/testing/selftests/futex/functional/run.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 88,
+      "author": {
+        "id": 1131915
+      },
+      "writtenOn": "2022-06-22T18:42:24Z",
+      "side": 1,
+      "message": "can you add a bug tag here and below",
+      "revId": "b1315517d0d2144b395f581f7ed138122bc6e66e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
