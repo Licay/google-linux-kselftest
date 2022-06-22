@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f398b01d_a6860c1e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1942356
+      },
+      "writtenOn": "2022-06-22T19:21:30Z",
+      "side": 1,
+      "message": "Should I revert futex_wait and futex_waitv to upstream?  There was a patch I had made on them with the kselftest update that is going to leave them in a broken state without these changes.",
+      "parentUuid": "70f6fe3b_63596fc0",
+      "revId": "b1315517d0d2144b395f581f7ed138122bc6e66e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b9fbd3f4_c47169ae",
@@ -31,6 +49,24 @@
       "writtenOn": "2022-06-22T18:42:24Z",
       "side": 1,
       "message": "are these whitespace changes intentional/needed",
+      "revId": "b1315517d0d2144b395f581f7ed138122bc6e66e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "96bd81c8_ad77c07f",
+        "filename": "tools/testing/selftests/futex/functional/run.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1942356
+      },
+      "writtenOn": "2022-06-22T19:21:30Z",
+      "side": 1,
+      "message": "Yeah, it had mixed tabs and spaces before; it\u0027s changed to spaces only now.",
+      "parentUuid": "b9fbd3f4_c47169ae",
       "revId": "b1315517d0d2144b395f581f7ed138122bc6e66e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
