@@ -71,6 +71,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8b553a3d_0a73b650",
+        "filename": "tools/testing/selftests/futex/functional/run.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1942356
+      },
+      "writtenOn": "2022-06-22T21:35:23Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "96bd81c8_ad77c07f",
+      "revId": "b1315517d0d2144b395f581f7ed138122bc6e66e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "70445934_a4ab37d9",
