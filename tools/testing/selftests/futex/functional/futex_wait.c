@@ -96,8 +96,10 @@ int main(int argc, char *argv[])
 	/* Testing an anon page shared memory */
 	shm_id = shmget(IPC_PRIVATE, 4096, IPC_CREAT | 0666);
 	if (shm_id < 0) {
-		if (errno == ENOSYS)
-			exit(KSFT_SKIP);
+		if (errno == ENOSYS) {
+			ksft_test_result_skip("shmget not available");
+			goto skip;
+		}
 		perror("shmget");
 		exit(1);
 	}
@@ -168,6 +170,7 @@ int main(int argc, char *argv[])
 	remove(SHM_PATH);
 	close(fd);
 
+skip:
 	ksft_print_cnts();
 	return ret;
 }

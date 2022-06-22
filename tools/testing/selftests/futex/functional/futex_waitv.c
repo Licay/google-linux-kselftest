@@ -119,6 +119,10 @@ int main(int argc, char *argv[])
 		int shm_id = shmget(IPC_PRIVATE, 4096, IPC_CREAT | 0666);
 
 		if (shm_id < 0) {
+			if (errno == ENOSYS) {
+				ksft_test_result_skip("shmget not available");
+				goto skip;
+			}
 			perror("shmget");
 			exit(1);
 		}
@@ -237,6 +241,7 @@ int main(int argc, char *argv[])
 		ksft_test_result_pass("futex_waitv invalid clockid\n");
 	}
 
+skip:
 	ksft_print_cnts();
 	return ret;
 }

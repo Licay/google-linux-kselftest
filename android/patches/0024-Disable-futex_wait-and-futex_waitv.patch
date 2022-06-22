@@ -1,0 +1,114 @@
+From 994d0aea5bf90de93774a639ed07ca70167616d4 Mon Sep 17 00:00:00 2001
+From: Edward Liaw <edliaw@google.com>
+Date: Wed, 22 Jun 2022 00:37:08 +0000
+Subject: [PATCH] Disable futex_wait and futex_waitv
+
+Both tests depend on System V shared memory functions which is
+disallowed on Android.  futex_waitv is implemented in 5.16 so it is
+currently not available on Android as well.
+
+Bug: 234151152
+Test: atest vts_linux_kselftest_x86_64:futex_functional_run.sh_x86_64#futex_functional_run.sh_x86_64
+Test: atest vts_linux_kselftest_x86_32:futex_functional_run.sh_x86_32#futex_functional_run.sh_x86_32
+Change-Id: Ia6a170bb1b69fdd5da5014d4727a0485ecbf82bb
+Signed-off-by: Edward Liaw <edliaw@google.com>
+---
+ .../selftests/futex/functional/futex_wait.c   |  7 +++++--
+ .../selftests/futex/functional/futex_waitv.c  |  5 +++++
+ .../testing/selftests/futex/functional/run.sh | 20 +++++++++++--------
+ 3 files changed, 22 insertions(+), 10 deletions(-)
+
+diff --git a/tools/testing/selftests/futex/functional/futex_wait.c b/tools/testing/selftests/futex/functional/futex_wait.c
+index 9bf695431e7aa..cfa3bf3a88a07 100644
+--- a/tools/testing/selftests/futex/functional/futex_wait.c
++++ b/tools/testing/selftests/futex/functional/futex_wait.c
+@@ -96,8 +96,10 @@ int main(int argc, char *argv[])
+ 	/* Testing an anon page shared memory */
+ 	shm_id = shmget(IPC_PRIVATE, 4096, IPC_CREAT | 0666);
+ 	if (shm_id < 0) {
+-		if (errno == ENOSYS)
+-			exit(KSFT_SKIP);
++		if (errno == ENOSYS) {
++			ksft_test_result_skip("shmget not available");
++			goto skip;
++		}
+ 		perror("shmget");
+ 		exit(1);
+ 	}
+@@ -168,6 +170,7 @@ int main(int argc, char *argv[])
+ 	remove(SHM_PATH);
+ 	close(fd);
+ 
++skip:
+ 	ksft_print_cnts();
+ 	return ret;
+ }
+diff --git a/tools/testing/selftests/futex/functional/futex_waitv.c b/tools/testing/selftests/futex/functional/futex_waitv.c
+index aafc6a4f25b5d..79439a3b24381 100644
+--- a/tools/testing/selftests/futex/functional/futex_waitv.c
++++ b/tools/testing/selftests/futex/functional/futex_waitv.c
+@@ -119,6 +119,10 @@ int main(int argc, char *argv[])
+ 		int shm_id = shmget(IPC_PRIVATE, 4096, IPC_CREAT | 0666);
+ 
+ 		if (shm_id < 0) {
++			if (errno == ENOSYS) {
++				ksft_test_result_skip("shmget not available");
++				goto skip;
++			}
+ 			perror("shmget");
+ 			exit(1);
+ 		}
+@@ -237,6 +241,7 @@ int main(int argc, char *argv[])
+ 		ksft_test_result_pass("futex_waitv invalid clockid\n");
+ 	}
+ 
++skip:
+ 	ksft_print_cnts();
+ 	return ret;
+ }
+diff --git a/tools/testing/selftests/futex/functional/run.sh b/tools/testing/selftests/futex/functional/run.sh
+index 9b2dbb88c5f1e..8b9142ae4ba30 100755
+--- a/tools/testing/selftests/futex/functional/run.sh
++++ b/tools/testing/selftests/futex/functional/run.sh
+@@ -20,12 +20,12 @@
+ 
+ run_test()
+ {
+-	$@
++    $@
+     ret=$?
+-	if [ $ret -ne 0 ] && [ $ret -ne 4 ]; then  # KSFT_SKIP=4
++    if [ $ret -ne 0 ] && [ $ret -ne 4 ]; then  # KSFT_SKIP=4
+         echo "Failed with $ret"
+-		rc=1
+-	fi
++        rc=1
++    fi
+ }
+ 
+ # Test for a color capable console
+@@ -85,13 +85,17 @@ echo
+ run_test ./futex_wait_uninitialized_heap $COLOR
+ run_test ./futex_wait_private_mapped_file $COLOR
+ 
+-echo
+-run_test ./futex_wait $COLOR
++# b/234151152
++# Disable because system v shared memory not available
++#echo
++#run_test ./futex_wait $COLOR
+ 
+ echo
+ run_test ./futex_requeue $COLOR
+ 
+-echo
+-run_test ./futex_waitv $COLOR
++# b/234151152
++# Disable because system v shared memory not available
++#echo
++#run_test ./futex_waitv $COLOR
+ 
+ exit $rc
+-- 
+2.37.0.rc0.104.g0611611a94-goog
+
