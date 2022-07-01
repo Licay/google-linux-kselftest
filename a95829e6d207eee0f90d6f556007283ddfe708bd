@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d3ba5409_4cc008b5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1942356
+      },
+      "writtenOn": "2022-07-01T19:55:50Z",
+      "side": 1,
+      "message": "Reverted patched code to upstream, then disabled the sections that were using futex_waitv.",
+      "revId": "a95829e6d207eee0f90d6f556007283ddfe708bd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
