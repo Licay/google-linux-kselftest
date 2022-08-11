@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2a123f37_9448961f",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2022-08-11T09:12:06Z",
+      "side": 1,
+      "message": "This binary gets built with `-ffreestanding` according to its actual Makefile. We should maybe just modify its rule in Android.bp to use that flag instead.",
+      "revId": "00b5ccf669d0c06ba8452c0152c43ef0490697d3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
