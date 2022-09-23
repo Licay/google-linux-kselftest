@@ -51,6 +51,24 @@
       "parentUuid": "8fa03667_39e42103",
       "revId": "d92eb6358216b563a414df1a333a95df303cbec5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "840b4c5e_f1056aa7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1082649
+      },
+      "writtenOn": "2022-09-23T18:20:27Z",
+      "side": 1,
+      "message": "Yeah, may as well if we\u0027re expecting arm64 to continue to behave as before.\n\nI am fine either way, though. As I said in the bug, this selftest is extremely corner-case and depends on behaviors that don\u0027t need to stay unchanged.",
+      "parentUuid": "16e52a41_e01996dc",
+      "revId": "d92eb6358216b563a414df1a333a95df303cbec5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
