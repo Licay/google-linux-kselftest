@@ -16,6 +16,23 @@
       "message": "LGTM. After reading through the bug, and specifically noting Kees comment about that this may be suitable to disable on Android, I find this change OK.\nI am only giving +1 due to the complexity, looking to others to give OK as well.",
       "revId": "d92eb6358216b563a414df1a333a95df303cbec5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8fa03667_39e42103",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1572468
+      },
+      "writtenOn": "2022-09-23T08:22:12Z",
+      "side": 1,
+      "message": "Does this also disable the 64-bit version of the test?",
+      "revId": "d92eb6358216b563a414df1a333a95df303cbec5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
