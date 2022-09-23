@@ -33,6 +33,24 @@
       "message": "Does this also disable the 64-bit version of the test?",
       "revId": "d92eb6358216b563a414df1a333a95df303cbec5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "16e52a41_e01996dc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1942356
+      },
+      "writtenOn": "2022-09-23T17:27:47Z",
+      "side": 1,
+      "message": "Yeah it does.  Should I check for `__arm__` instead?",
+      "parentUuid": "8fa03667_39e42103",
+      "revId": "d92eb6358216b563a414df1a333a95df303cbec5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
