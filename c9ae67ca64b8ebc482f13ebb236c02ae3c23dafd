@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c9318dbd_493e6ff1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2022-10-28T19:37:07Z",
+      "side": 1,
+      "message": "it looks like this still needs to be fixed upstream first: https://github.com/torvalds/linux/tree/master/tools/testing/selftests/vDSO\n\nis there a reason you\u0027re not making similar changes to the other tests in this directory? (specifically, i don\u0027t understand why external/linux-kselftest/tools/testing/selftests/vDSO/vdso_test_getcpu.c doesn\u0027t need a similar fix?)",
+      "revId": "c9ae67ca64b8ebc482f13ebb236c02ae3c23dafd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
