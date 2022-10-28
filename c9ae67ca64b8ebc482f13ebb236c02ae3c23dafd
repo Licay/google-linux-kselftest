@@ -16,6 +16,24 @@
       "message": "it looks like this still needs to be fixed upstream first: https://github.com/torvalds/linux/tree/master/tools/testing/selftests/vDSO\n\nis there a reason you\u0027re not making similar changes to the other tests in this directory? (specifically, i don\u0027t understand why external/linux-kselftest/tools/testing/selftests/vDSO/vdso_test_getcpu.c doesn\u0027t need a similar fix?)",
       "revId": "c9ae67ca64b8ebc482f13ebb236c02ae3c23dafd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3f8e63af_54aa4759",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1081758
+      },
+      "writtenOn": "2022-10-28T22:56:57Z",
+      "side": 1,
+      "message": "This patch fix VTS vDSO_kselftest_vdso_test_riscv_64 failed.\n[21/21] vDSO_kselftest_vdso_test_riscv_64#vDSO_kselftest_vdso_test_riscv_64 FAILURE: binary returned non-zero. Exit code: 4, stderr: , stdout: Could not find __vdso_gettimeofday\n\nPlease reference these commit.\n[1]\nhttps://cs.android.com/android/platform/superproject/+/master:external/ltp/libs/libltpvdso/vdso_helpers.c;drc\u003d2d33624f916c407f4504253f6feebbd7e5e0ea3e;l\u003d58\ncommit 37a8a4bfa61c9cb3b3f2c0eca515b75360259949\nAuthor: Viresh Kumar \u003cviresh.kumar@linaro.org\u003e\nDate:   Fri Jun 26 10:22:08 2020 +0530\n\n    syscalls/clock_gettime: Add test to check bug during successive readings\n    \n    An issue was reported recently where a bug was found during successive\n    reading of 64 bit time on arm32 platforms. Add a test for that.\n    \n    https://github.com/richfelker/musl-cross-make/issues/96\n    \n    Signed-off-by: Viresh Kumar \u003cviresh.kumar@linaro.org\u003e\n    Acked-by: Arnd Bergmann \u003carnd@arndb.de\u003e\n    Reviewed-by: Cyril Hrubis \u003cchrubis@suse.cz\u003e\n\n[2]    \nhttps://cs.android.com/android/kernel/superproject/+/common-android-mainline:common/arch/riscv/kernel/vdso/vdso.lds.S;drc\u003ddffe11e280a42c2501e5b0cdebd85a77f539bb05;l\u003d68\ncommit 28dfbe6ed483e8a589cce88095d7787d61bf9c16\nAuthor: Andrew Waterman \u003candrew@sifive.com\u003e\nDate:   Mon Oct 23 15:42:14 2017 -0700\n\n    RISC-V: Add VDSO entries for clock_get/gettimeofday/getcpu\n    \n    For now these are just placeholders that execute the syscall.  We will\n    later optimize them to avoid kernel crossings, but we\u0027d like to have the\n    VDSO entries from the first released kernel version to make the ABI\n    simpler.\n    \n    Signed-off-by: Andrew Waterman \u003candrew@sifive.com\u003e\n    Signed-off-by: Palmer Dabbelt \u003cpalmer@sifive.com\u003e",
+      "parentUuid": "c9318dbd_493e6ff1",
+      "revId": "c9ae67ca64b8ebc482f13ebb236c02ae3c23dafd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
