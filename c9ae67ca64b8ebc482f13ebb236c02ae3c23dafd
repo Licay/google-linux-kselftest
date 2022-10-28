@@ -34,6 +34,24 @@
       "parentUuid": "c9318dbd_493e6ff1",
       "revId": "c9ae67ca64b8ebc482f13ebb236c02ae3c23dafd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "48d05531_d41cf575",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2022-10-28T23:05:36Z",
+      "side": 1,
+      "message": "yes, but the contents of external/linux-kselftest are from the upstream linux kernel tree. we won\u0027t make changes directly here. we need to fix things upstream, and then we can cherrypick from upstream.",
+      "parentUuid": "3f8e63af_54aa4759",
+      "revId": "c9ae67ca64b8ebc482f13ebb236c02ae3c23dafd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
