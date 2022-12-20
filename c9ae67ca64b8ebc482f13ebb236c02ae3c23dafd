@@ -88,6 +88,24 @@
       "parentUuid": "5e5dd0e7_9688ba66",
       "revId": "c9ae67ca64b8ebc482f13ebb236c02ae3c23dafd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e7164068_9c476ef2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1081758
+      },
+      "writtenOn": "2022-12-20T03:46:06Z",
+      "side": 1,
+      "message": "commit d942f231afc037490538cea67bb0c667e6d12214\nAuthor: Guo Ren \u003cguoren@kernel.org\u003e\nDate:   Thu Nov 3 04:04:51 2022 -0400\n\n    selftests/vDSO: Add riscv getcpu \u0026 gettimeofday test\n    \n    Enable vDSO getcpu \u0026 gettimeofday test for riscv. But only riscv64\n    supports __vdso_gettimeofday and riscv32 is under development.\n    \n    VERSION\n    {\n            LINUX_4.15 {\n            global:\n                    __vdso_rt_sigreturn;\n                    __vdso_gettimeofday;\n                    __vdso_clock_gettime;\n                    __vdso_clock_getres;\n                    __vdso_getcpu;\n                    __vdso_flush_icache;\n            local: *;\n            };\n    }\n    \n    Co-developed-by: haocheng.zy \u003chaocheng.zy@linux.alibaba.com\u003e\n    Signed-off-by: haocheng.zy \u003chaocheng.zy@linux.alibaba.com\u003e\n    Suggested-by: Mao Han \u003chan_mao@linux.alibaba.com\u003e\n    Reviewed-by: Shuah Khan \u003cskhan@linuxfoundation.org\u003e\n    Signed-off-by: Guo Ren \u003cguoren@linux.alibaba.com\u003e\n    Signed-off-by: Guo Ren \u003cguoren@kernel.org\u003e\n    Cc: Paul Walmsley \u003cpaul.walmsley@sifive.com\u003e\n    Cc: Palmer Dabbelt \u003cpalmer@dabbelt.com\u003e\n    Cc: Elliott Hughes \u003cenh@google.com\u003e\n    Signed-off-by: Shuah Khan \u003cskhan@linuxfoundation.org\u003e",
+      "parentUuid": "80b6609f_0483ebb2",
+      "revId": "c9ae67ca64b8ebc482f13ebb236c02ae3c23dafd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
