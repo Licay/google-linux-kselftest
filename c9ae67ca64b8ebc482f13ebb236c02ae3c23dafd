@@ -106,6 +106,24 @@
       "parentUuid": "80b6609f_0483ebb2",
       "revId": "c9ae67ca64b8ebc482f13ebb236c02ae3c23dafd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9b6e2b26_62b33b4c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1081758
+      },
+      "writtenOn": "2022-12-20T03:54:49Z",
+      "side": 1,
+      "message": "commit d942f231afc037490538cea67bb0c667e6d12214 is in kernel master branch",
+      "parentUuid": "e7164068_9c476ef2",
+      "revId": "c9ae67ca64b8ebc482f13ebb236c02ae3c23dafd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
