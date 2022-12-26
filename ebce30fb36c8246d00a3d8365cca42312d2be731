@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "05ba2b7a_f94c06f8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1959117
+      },
+      "writtenOn": "2022-12-26T18:48:23Z",
+      "side": 1,
+      "message": "LGTM, all bugs indicated in TEST_MAPPING are still open",
+      "revId": "ebce30fb36c8246d00a3d8365cca42312d2be731",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
