@@ -52,6 +52,24 @@
       "parentUuid": "89c23858_bb78d24b",
       "revId": "757c736ac285ff812ae07f7f788c41717059b279",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3c047141_9184deda",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2023-01-30T21:12:27Z",
+      "side": 1,
+      "message": "\u003e several tests are not written to be backwards compatible when we pull in upstream, so we\u0027re working towards building it in the kernel branch instead\n\noh, interesting... (and sounds like a great idea!) is there a bug for that? (or a rough timeframe? i guess my real question is \"should i send you a cherrypick for just that one upstream patch, or should i just wait for this whole project to go away?\"...)",
+      "parentUuid": "7c05c176_080ab380",
+      "revId": "757c736ac285ff812ae07f7f788c41717059b279",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
