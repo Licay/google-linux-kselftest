@@ -70,6 +70,24 @@
       "parentUuid": "7c05c176_080ab380",
       "revId": "757c736ac285ff812ae07f7f788c41717059b279",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "acad59be_bc367143",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1942356
+      },
+      "writtenOn": "2023-01-30T21:31:40Z",
+      "side": 1,
+      "message": "We\u0027re aiming for Q2 right now but are still scoping it out as an OKR so I don\u0027t have a bug open yet.  A cherrypick for that one patch would be good.",
+      "parentUuid": "3c047141_9184deda",
+      "revId": "757c736ac285ff812ae07f7f788c41717059b279",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
