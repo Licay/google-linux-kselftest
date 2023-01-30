@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "80be1c52_6e404801",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2023-01-30T18:39:38Z",
+      "side": 1,
+      "message": "edliaw: what\u0027s the process to sync external/linux-kselftest with upstream? (what\u0027s the schedule for doing so?) seems like you don\u0027t use https://android.googlesource.com/platform/tools/external_updater/+/refs/heads/master/README.md ?",
+      "revId": "757c736ac285ff812ae07f7f788c41717059b279",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
