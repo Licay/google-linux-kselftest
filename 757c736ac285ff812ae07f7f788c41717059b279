@@ -34,6 +34,24 @@
       "parentUuid": "80be1c52_6e404801",
       "revId": "757c736ac285ff812ae07f7f788c41717059b279",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7c05c176_080ab380",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1942356
+      },
+      "writtenOn": "2023-01-30T21:07:52Z",
+      "side": 1,
+      "message": "I followed go/kselftest#updating-kselftest when I updated it from upstream.  It wasn\u0027t on a consistent schedule b/189333904 and several tests are not written to be backwards compatible when we pull in upstream, so we\u0027re working towards building it in the kernel branch instead.",
+      "parentUuid": "89c23858_bb78d24b",
+      "revId": "757c736ac285ff812ae07f7f788c41717059b279",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
