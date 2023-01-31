@@ -88,6 +88,24 @@
       "parentUuid": "3c047141_9184deda",
       "revId": "757c736ac285ff812ae07f7f788c41717059b279",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f03d9964_2884e76c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2023-01-31T01:14:50Z",
+      "side": 1,
+      "message": "thanks, done: https://android-review.googlesource.com/c/platform/external/linux-kselftest/+/2410892",
+      "parentUuid": "acad59be_bc367143",
+      "revId": "757c736ac285ff812ae07f7f788c41717059b279",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
