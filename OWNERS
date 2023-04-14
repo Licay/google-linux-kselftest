@@ -1,2 +1,9 @@
 drosen@google.com
+<<<<<<< TARGET BRANCH (14cefb Fixing segfault crash in x86_64 get_size testcase)
 willmcvicker@google.com
+=======
+edliaw@google.com
+willmcvicker@google.com
+bettyzhou@google.com
+joefradley@google.com
+>>>>>>> SOURCE BRANCH (33f3c3 BACKPORT: kselftests: Add owners)
