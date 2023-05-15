@@ -16,6 +16,24 @@
       "message": "I can\u0027t +2",
       "revId": "3b5fe67f50f3178fd30cd12f0e4b6aa79eb14289",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8a7d5376_7d44efbd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1942356
+      },
+      "writtenOn": "2023-05-15T16:22:56Z",
+      "side": 1,
+      "message": "LGTM.  Did you want to enable this test in VTS (configured here https://source.corp.google.com/aosp-master/test/vts-testcase/kernel/linux_kselftest/testcases/)?",
+      "parentUuid": "6eab9665_592d1ba3",
+      "revId": "3b5fe67f50f3178fd30cd12f0e4b6aa79eb14289",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
