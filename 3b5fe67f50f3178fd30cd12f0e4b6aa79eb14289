@@ -34,6 +34,24 @@
       "parentUuid": "6eab9665_592d1ba3",
       "revId": "3b5fe67f50f3178fd30cd12f0e4b6aa79eb14289",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1e61c867_52b0c659",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1019013
+      },
+      "writtenOn": "2023-05-16T00:04:52Z",
+      "side": 1,
+      "message": "I\u0027d like to, but not yet.\n\nI haven\u0027t written NFC HAL layer for it to communicate with the module, so I\u0027m unsure whether it\u0027s ready to run VTS. I\u0027ll enable it after I\u0027m confident. Will it be OK?",
+      "parentUuid": "8a7d5376_7d44efbd",
+      "revId": "3b5fe67f50f3178fd30cd12f0e4b6aa79eb14289",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
