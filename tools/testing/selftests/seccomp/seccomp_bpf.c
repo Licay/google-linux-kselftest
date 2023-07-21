@@ -319,9 +319,9 @@ TEST(kcmp)
 	int ret;
 
 	ret = __filecmp(getpid(), getpid(), 1, 1);
-	EXPECT_EQ(ret, 0);
 	if (ret != 0 && errno == ENOSYS)
 		SKIP(return, "Kernel does not support kcmp() (missing CONFIG_KCMP?)");
+	EXPECT_EQ(ret, 0);
 }
 
 TEST(mode_strict_support)
