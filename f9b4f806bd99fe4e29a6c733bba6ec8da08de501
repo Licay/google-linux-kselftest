@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f3dd7f9c_260051b7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1942356
+      },
+      "writtenOn": "2023-07-24T16:28:30Z",
+      "side": 1,
+      "message": "I verified on my end that as long as the skip condition is met and SKIP is called, EXPECT_EQ will not return 1, so this cl should be unnecessary.",
+      "revId": "f9b4f806bd99fe4e29a6c733bba6ec8da08de501",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
