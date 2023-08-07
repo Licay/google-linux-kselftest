@@ -16,8 +16,8 @@ kselftest_modules += \
   kselftest_breakpoints_tests_breakpoint_test \
   kselftest_breakpoints_tests_breakpoint_test_arm64 \
   kselftest_breakpoints_tests_step_after_suspend_test \
-  kselftest_capabilities_test_test_execve \
-  kselftest_capabilities_test_validate_cap \
+  kselftest_capabilities_validate_cap \
+  kselftest_capabilities_test_execve \
   kselftest_efivarfs_tests_create-read \
   kselftest_efivarfs_tests_open-unlink \
   kselftest_exec_test_execveat \
@@ -59,11 +59,13 @@ kselftest_modules += \
   kselftest_vdso_test_correctness \
   kselftest_vdso_test_getcpu \
   kselftest_vdso_test_gettimeofday \
+  kselftest_vm_tests_mlock-random-test \
   kselftest_vm_tests_mlock2-tests \
   kselftest_vm_tests_on-fault-limit \
   kselftest_vm_tests_mremap_dontunmap \
   kselftest_vm_tests_mremap_test \
   kselftest_vm_tests_userfaultfd \
+  kselftest_vm_tests_thuge-gen \
   kselftest_vm64_tests_virtual_address_range \
   kselftest_x86_ptrace_syscall \
   kselftest_x86_check_initial_reg_state \
