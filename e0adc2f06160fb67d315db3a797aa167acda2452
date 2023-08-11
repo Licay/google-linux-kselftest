@@ -16,6 +16,29 @@
       "message": "Add to here:\n\nfilegroup {\n    name: \"kselftest_test_config_template\",\n    srcs: [\n        \"kselftest_test_config_template.xml\",\n    ],\n}\n\n// Run all Kselftests in as one module\nsh_test {\n    name: \"vts_linux_kselftest\",\n    src: \"empty.sh\",\n    filename: \"empty.sh\",\n    test_suites: [\n        \"general-tests\",\n        \"vts\",\n    ],\n    test_config_template: \":kselftest_test_config_template\",\n    data: [\n        \":kselftest_binderfs_tests\",\n        \":kselftest_efivarfs_tests\",\n        \"tools/testing/selftests/cpu-hotplug/cpu-on-off-test.sh\",\n        \"tools/testing/selftests/efivarfs/efivarfs.sh\",\n        \"tools/testing/selftests/exec/execveat.sh\",\n        \"tools/testing/selftests/firmware/fw_fallback.sh\",\n        \"tools/testing/selftests/splice/default_file_splice_read.sh\",\n    ],\n    compile_multilib: \"both\",\n}\n\nThe kselftest_test_config_template.xml would be something look like:\n\n\u003cconfiguration description\u003d\"Runs vts_kernel_kselftest_tests\"\u003e\n    \u003coption name\u003d\"test-suite-tag\" value\u003d\"vts\" /\u003e\n    \u003coption name\u003d\"config-descriptor:metadata\" key\u003d\"component\" value\u003d\"kselftests\" /\u003e\n\n    \u003ctarget_preparer class\u003d\"com.android.tradefed.targetprep.RootTargetPreparer\" /\u003e\n    \u003ctarget_preparer class\u003d\"com.android.tradefed.targetprep.StopServicesSetup\" /\u003e\n\n    \u003ctarget_preparer class\u003d\"com.android.tradefed.targetprep.PushFilePreparer\"\u003e\n        \u003coption name\u003d\"cleanup\" value\u003d\"false\" /\u003e\n        \u003coption name\u003d\"push-file\" key\u003d\"{MODULE}\" value\u003d\"/data/local/tmp/{MODULE}\" /\u003e\n        \u003coption name\u003d\"push-file\" key\u003d\"default_file_splice_read.sh\" value\u003d\"/data/local/tmp/{MODULE}/default_file_splice_read.sh\" /\u003e\n    \u003c/target_preparer\u003e\n\n    \u003ctest class\u003d\"com.android.tradefed.testtype.binary.KernelTargetTest\" \u003e\n        \u003coption name\u003d\"exit-code-skip\" value\u003d\"4\" /\u003e\n        \u003coption name\u003d\"skip-binary-check\" value\u003d\"true\" /\u003e\n        \u003coption name\u003d\"test-command-line\" key\u003d\"{MODULE}_default_file_splice_read\" value\u003d\"cd /data/local/tmp/{MODULE}; ./default_file_splice_read.sh\" /\u003e\n    \u003c/test\u003e\n\u003c/configuration\u003e",
       "revId": "e0adc2f06160fb67d315db3a797aa167acda2452",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "45e53a6e_5c24aad2",
+        "filename": "Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 116,
+      "author": {
+        "id": 1123518
+      },
+      "writtenOn": "2023-08-11T19:47:17Z",
+      "side": 1,
+      "message": "please change to vts_linux_kselftest, so that the partial download will be able to identify it as required artifacts easily.",
+      "range": {
+        "startLine": 116,
+        "startChar": 28,
+        "endLine": 116,
+        "endChar": 43
+      },
+      "revId": "e0adc2f06160fb67d315db3a797aa167acda2452",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
