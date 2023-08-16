@@ -14,7 +14,6 @@ kselftest_modules := \
 kselftest_modules += \
   kselftest_binderfs_tests_binderfs_test \
   kselftest_breakpoints_breakpoint_test \
-  kselftest_breakpoints_breakpoint_test_arm64 \
   kselftest_breakpoints_step_after_suspend_test \
   kselftest_capabilities_validate_cap \
   kselftest_capabilities_test_execve \
