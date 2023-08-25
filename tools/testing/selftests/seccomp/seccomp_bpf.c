@@ -48,6 +48,7 @@
 #include <sys/ioctl.h>
 #include <linux/kcmp.h>
 #include <sys/resource.h>
+#include <sys/system_properties.h>
 
 #include <unistd.h>
 #include <sys/syscall.h>
@@ -314,6 +315,17 @@ static int __filecmp(pid_t pid1, pid_t pid2, int fd1, int fd2)
 	}						\
 	_ret; })
 
+/*SKIP when translated*/
+bool is_translated() {
+#if defined(__arm__)
+  const prop_info* pi = __system_property_find("ro.dalvik.vm.isa.arm");
+  return pi != NULL;
+#else
+	return false;
+#endif
+}
+#define SKIP_TRANSLATE  if(is_translated()) SKIP(return, "Emulated ABI not fully support this")
+
 TEST(kcmp)
 {
 	int ret;
@@ -441,6 +453,7 @@ TEST(filter_size_limits)
 	ASSERT_EQ(0, ret) {
 		TH_LOG("Installing %d insn filter wasn't allowed", prog.len);
 	}
+	SKIP_TRANSLATE;
 }
 
 TEST(filter_chain_limits)
@@ -499,10 +512,10 @@ TEST(mode_filter_cannot_move_to_strict)
 
 	ret = prctl(PR_SET_SECCOMP, SECCOMP_MODE_FILTER, &prog, 0, 0);
 	ASSERT_EQ(0, ret);
-
 	ret = prctl(PR_SET_SECCOMP, SECCOMP_MODE_STRICT, NULL, 0, 0);
 	EXPECT_EQ(-1, ret);
 	EXPECT_EQ(EINVAL, errno);
+	SKIP_TRANSLATE;
 }
 
 
@@ -630,6 +643,7 @@ TEST_SIGNAL(unknown_ret_is_kill_above_allow, SIGSYS)
 	EXPECT_EQ(0, syscall(__NR_getpid)) {
 		TH_LOG("getpid() shouldn't ever return");
 	}
+	SKIP_TRANSLATE;
 }
 
 TEST_SIGNAL(KILL_all, SIGSYS)
@@ -910,6 +924,7 @@ TEST(KILL_unknown)
 		TH_LOG("Unknown SECCOMP_RET is only killing the thread?");
 	}
 	ASSERT_EQ(SIGSYS, WTERMSIG(status));
+	SKIP_TRANSLATE;
 }
 
 /* TODO(wad) add 64-bit versus 32-bit arg tests. */
@@ -1002,6 +1017,7 @@ TEST(ERRNO_capped)
 	EXPECT_EQ(parent, syscall(__NR_getppid));
 	EXPECT_EQ(-1, read(0, NULL, 0));
 	EXPECT_EQ(4095, errno);
+	SKIP_TRANSLATE;
 }
 
 /*
@@ -1033,6 +1049,7 @@ TEST(ERRNO_order)
 	EXPECT_EQ(parent, syscall(__NR_getppid));
 	EXPECT_EQ(-1, read(0, NULL, 0));
 	EXPECT_EQ(12, errno);
+	SKIP_TRANSLATE;
 }
 
 FIXTURE(TRAP) {
@@ -1699,6 +1716,7 @@ TEST_F(TRACE_poke, read_has_side_effects)
 	ret = read(-1, NULL, 0);
 	EXPECT_EQ(-1, ret);
 	EXPECT_EQ(0x1001, self->poked);
+	SKIP_TRANSLATE;
 }
 
 TEST_F(TRACE_poke, getpid_runs_normally)
@@ -2198,6 +2216,7 @@ TEST_F(TRACE_syscall, syscall_allowed)
 	/* getppid works as expected (no changes). */
 	EXPECT_EQ(self->parent, syscall(__NR_getppid));
 	EXPECT_NE(self->mypid, syscall(__NR_getppid));
+	SKIP_TRANSLATE;
 }
 
 TEST_F(TRACE_syscall, syscall_redirected)
@@ -2205,18 +2224,21 @@ TEST_F(TRACE_syscall, syscall_redirected)
 	/* getpid has been redirected to getppid as expected. */
 	EXPECT_EQ(self->parent, syscall(__NR_getpid));
 	EXPECT_NE(self->mypid, syscall(__NR_getpid));
+	SKIP_TRANSLATE;
 }
 
 TEST_F(TRACE_syscall, syscall_errno)
 {
 	/* Tracer should skip the open syscall, resulting in ESRCH. */
 	EXPECT_SYSCALL_RETURN(-ESRCH, syscall(__NR_openat));
+	SKIP_TRANSLATE;
 }
 
 TEST_F(TRACE_syscall, syscall_faked)
 {
 	/* Tracer skips the gettid syscall and store altered return value. */
 	EXPECT_SYSCALL_RETURN(45000, syscall(__NR_gettid));
+	SKIP_TRANSLATE;
 }
 
 TEST_F_SIGNAL(TRACE_syscall, kill_immediate, SIGSYS)
@@ -2240,6 +2262,7 @@ TEST_F_SIGNAL(TRACE_syscall, kill_immediate, SIGSYS)
 
 	/* This should immediately die with SIGSYS, regardless of tracer. */
 	EXPECT_EQ(-1, syscall(__NR_mknodat, -1, NULL, 0, 0));
+	SKIP_TRANSLATE;
 }
 
 TEST_F(TRACE_syscall, skip_after)
@@ -2265,6 +2288,7 @@ TEST_F(TRACE_syscall, skip_after)
 	errno = 0;
 	EXPECT_EQ(-1, syscall(__NR_getpid));
 	EXPECT_EQ(EPERM, errno);
+	SKIP_TRANSLATE;
 }
 
 TEST_F_SIGNAL(TRACE_syscall, kill_after, SIGSYS)
@@ -2288,6 +2312,7 @@ TEST_F_SIGNAL(TRACE_syscall, kill_after, SIGSYS)
 
 	/* Tracer will redirect getpid to getppid, and we should die. */
 	EXPECT_NE(self->mypid, syscall(__NR_getpid));
+	SKIP_TRANSLATE;
 }
 
 TEST(seccomp_syscall)
@@ -2334,12 +2359,12 @@ TEST(seccomp_syscall)
 	EXPECT_EQ(EFAULT, errno) {
 		TH_LOG("Did not reject NULL filter!");
 	}
-
 	ret = seccomp(SECCOMP_SET_MODE_FILTER, 0, &prog);
 	EXPECT_EQ(0, errno) {
 		TH_LOG("Kernel does not support SECCOMP_SET_MODE_FILTER: %s",
 			strerror(errno));
 	}
+	SKIP_TRANSLATE;
 }
 
 TEST(seccomp_syscall_mode_lock)
@@ -2376,6 +2401,7 @@ TEST(seccomp_syscall_mode_lock)
 	EXPECT_EQ(EINVAL, errno) {
 		TH_LOG("Switched to mode strict!");
 	}
+	SKIP_TRANSLATE;
 }
 
 /*
@@ -2502,6 +2528,7 @@ TEST(TSYNC_first)
 	EXPECT_EQ(0, ret) {
 		TH_LOG("Could not install initial filter with TSYNC!");
 	}
+	SKIP_TRANSLATE;
 }
 
 #define TSYNC_SIBLINGS 2
@@ -2745,6 +2772,7 @@ TEST_F(TSYNC, two_siblings_with_ancestor)
 	EXPECT_EQ(0x0, (long)status);
 	PTHREAD_JOIN(self->sibling[1].tid, &status);
 	EXPECT_EQ(0x0, (long)status);
+	SKIP_TRANSLATE;
 }
 
 TEST_F(TSYNC, two_sibling_want_nnp)
@@ -2811,6 +2839,7 @@ TEST_F(TSYNC, two_siblings_with_no_filter)
 	EXPECT_EQ(0x0, (long)status);
 	PTHREAD_JOIN(self->sibling[1].tid, &status);
 	EXPECT_EQ(0x0, (long)status);
+	SKIP_TRANSLATE;
 }
 
 TEST_F(TSYNC, two_siblings_with_one_divergence)
@@ -2856,6 +2885,7 @@ TEST_F(TSYNC, two_siblings_with_one_divergence)
 	EXPECT_EQ(SIBLING_EXIT_UNKILLED, (long)status);
 	PTHREAD_JOIN(self->sibling[1].tid, &status);
 	EXPECT_EQ(SIBLING_EXIT_UNKILLED, (long)status);
+	SKIP_TRANSLATE;
 }
 
 /*
@@ -2915,6 +2945,7 @@ TEST_F(TSYNC, two_siblings_with_one_divergence_no_tid_in_err)
 
 TEST_F(TSYNC, two_siblings_not_under_filter)
 {
+	SKIP_TRANSLATE;
 	long ret, sib;
 	void *status;
 	struct timespec delay = { .tv_nsec = 100000000 };
@@ -3001,6 +3032,7 @@ TEST_F(TSYNC, two_siblings_not_under_filter)
 	ret = seccomp(SECCOMP_SET_MODE_FILTER, SECCOMP_FILTER_FLAG_TSYNC,
 		      &self->apply_prog);
 	ASSERT_EQ(0, ret);  /* just us chickens */
+	SKIP_TRANSLATE;
 }
 
 /* Make sure restarted syscalls are seen directly as "restart_syscall". */
@@ -3178,10 +3210,12 @@ TEST(syscall_restart)
 	ASSERT_EQ(child_pid, waitpid(child_pid, &status, 0));
 	if (WIFSIGNALED(status) || WEXITSTATUS(status))
 		_metadata->passed = 0;
+	SKIP_TRANSLATE;
 }
 
 TEST_SIGNAL(filter_flag_log, SIGSYS)
 {
+	SKIP_TRANSLATE;
 	struct sock_filter allow_filter[] = {
 		BPF_STMT(BPF_RET|BPF_K, SECCOMP_RET_ALLOW),
 	};
