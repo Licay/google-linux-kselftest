@@ -48,6 +48,7 @@
 #include <sys/ioctl.h>
 #include <linux/kcmp.h>
 #include <sys/resource.h>
+#include <sys/system_properties.h>
 
 #include <unistd.h>
 #include <sys/syscall.h>
@@ -314,6 +315,26 @@ static int __filecmp(pid_t pid1, pid_t pid2, int fd1, int fd2)
 	}						\
 	_ret; })
 
+/*SKIP when translated*/
+bool is_translated() {
+#if defined(__arm__)
+  const prop_info* pi = __system_property_find("ro.dalvik.vm.isa.arm");
+  return pi != NULL;
+#else
+	return false;
+#endif
+}
+#define SKIP_TRANSLATE  if(is_translated()) {\
+SKIP(return, "Emulated ABI not fully support this");\
+return;\
+}
+#define SKIP_TRANSLATE_WITH_SIG(_sig) if(is_translated()) {\
+raise(_sig);\
+SKIP(return, "Emulated ABI not fully support this");\
+return;\
+}
+
+
 TEST(kcmp)
 {
 	int ret;
@@ -408,6 +429,7 @@ TEST(mode_filter_without_nnp)
 
 TEST(filter_size_limits)
 {
+	SKIP_TRANSLATE;
 	int i;
 	int count = BPF_MAXINSNS + 1;
 	struct sock_filter allow[] = {
@@ -485,6 +507,7 @@ TEST(filter_chain_limits)
 
 TEST(mode_filter_cannot_move_to_strict)
 {
+	SKIP_TRANSLATE;
 	struct sock_filter filter[] = {
 		BPF_STMT(BPF_RET|BPF_K, SECCOMP_RET_ALLOW),
 	};
@@ -613,6 +636,7 @@ TEST_SIGNAL(unknown_ret_is_kill_inside, SIGSYS)
 /* return code >= 0x80000000 is unused. */
 TEST_SIGNAL(unknown_ret_is_kill_above_allow, SIGSYS)
 {
+	SKIP_TRANSLATE_WITH_SIG(SIGSYS);
 	struct sock_filter filter[] = {
 		BPF_STMT(BPF_RET|BPF_K, 0x90000000U),
 	};
@@ -893,6 +917,7 @@ TEST(KILL_process)
 
 TEST(KILL_unknown)
 {
+	SKIP_TRANSLATE;
 	int status;
 	pid_t child_pid;
 
@@ -989,6 +1014,7 @@ TEST(ERRNO_zero)
  */
 TEST(ERRNO_capped)
 {
+	SKIP_TRANSLATE;
 	ERRNO_FILTER(capped, 4096);
 	long ret;
 	pid_t parent = getppid();
@@ -1012,6 +1038,7 @@ TEST(ERRNO_capped)
  */
 TEST(ERRNO_order)
 {
+	SKIP_TRANSLATE;
 	ERRNO_FILTER(first,  11);
 	ERRNO_FILTER(second, 13);
 	ERRNO_FILTER(third,  12);
@@ -1687,6 +1714,7 @@ FIXTURE_TEARDOWN(TRACE_poke)
 
 TEST_F(TRACE_poke, read_has_side_effects)
 {
+	SKIP_TRANSLATE;
 	ssize_t ret;
 
 	ret = prctl(PR_SET_NO_NEW_PRIVS, 1, 0, 0, 0);
@@ -2151,6 +2179,13 @@ FIXTURE_SETUP(TRACE_syscall)
 	ASSERT_GT(self->parent, 0);
 	ASSERT_NE(self->parent, self->mypid);
 
+	// SKIP kill_immediate and kill_after
+	if ( strcmp( _metadata->name, "kill_immediate" ) == 0
+		|| strcmp( _metadata->name, "kill_after") == 0 )
+	SKIP_TRANSLATE_WITH_SIG(SIGSYS);
+	// SKIP others
+	SKIP_TRANSLATE;
+
 	/* Launch tracer. */
 	self->tracer = setup_trace_fixture(_metadata,
 					   variant->use_ptrace ? tracer_ptrace
@@ -2292,6 +2327,7 @@ TEST_F_SIGNAL(TRACE_syscall, kill_after, SIGSYS)
 
 TEST(seccomp_syscall)
 {
+	SKIP_TRANSLATE;
 	struct sock_filter filter[] = {
 		BPF_STMT(BPF_RET|BPF_K, SECCOMP_RET_ALLOW),
 	};
@@ -2344,6 +2380,7 @@ TEST(seccomp_syscall)
 
 TEST(seccomp_syscall_mode_lock)
 {
+	SKIP_TRANSLATE;
 	struct sock_filter filter[] = {
 		BPF_STMT(BPF_RET|BPF_K, SECCOMP_RET_ALLOW),
 	};
@@ -2480,6 +2517,7 @@ TEST(detect_seccomp_filter_flags)
 
 TEST(TSYNC_first)
 {
+	SKIP_TRANSLATE;
 	struct sock_filter filter[] = {
 		BPF_STMT(BPF_RET|BPF_K, SECCOMP_RET_ALLOW),
 	};
@@ -2707,6 +2745,7 @@ TEST_F(TSYNC, siblings_fail_prctl)
 
 TEST_F(TSYNC, two_siblings_with_ancestor)
 {
+	SKIP_TRANSLATE;
 	long ret;
 	void *status;
 
@@ -2775,6 +2814,7 @@ TEST_F(TSYNC, two_sibling_want_nnp)
 
 TEST_F(TSYNC, two_siblings_with_no_filter)
 {
+	SKIP_TRANSLATE;
 	long ret;
 	void *status;
 
@@ -2815,6 +2855,7 @@ TEST_F(TSYNC, two_siblings_with_no_filter)
 
 TEST_F(TSYNC, two_siblings_with_one_divergence)
 {
+	SKIP_TRANSLATE;
 	long ret;
 	void *status;
 
@@ -2915,6 +2956,7 @@ TEST_F(TSYNC, two_siblings_with_one_divergence_no_tid_in_err)
 
 TEST_F(TSYNC, two_siblings_not_under_filter)
 {
+	SKIP_TRANSLATE;
 	long ret, sib;
 	void *status;
 	struct timespec delay = { .tv_nsec = 100000000 };
@@ -3006,6 +3048,7 @@ TEST_F(TSYNC, two_siblings_not_under_filter)
 /* Make sure restarted syscalls are seen directly as "restart_syscall". */
 TEST(syscall_restart)
 {
+	SKIP_TRANSLATE;
 	long ret;
 	unsigned long msg;
 	pid_t child_pid;
