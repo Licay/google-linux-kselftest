@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ec2ddca6_c1f8adde",
+        "filename": "Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 337,
+      "author": {
+        "id": 1990655
+      },
+      "writtenOn": "2023-08-31T23:49:19Z",
+      "side": 1,
+      "message": "FYI. This looks like a good step. I also meet the same issue trying to do bazel build: I need to split those tests.",
+      "range": {
+        "startLine": 337,
+        "startChar": 11,
+        "endLine": 337,
+        "endChar": 64
+      },
+      "revId": "2ac5a148acadf2a48af8786efd88d17b9905e881",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
