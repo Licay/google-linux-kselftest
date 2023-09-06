@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "01aabd16_8eff3de7",
+        "filename": "tools/testing/selftests/seccomp/seccomp_bpf.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 2187,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2023-09-06T17:11:23Z",
+      "side": 1,
+      "message": "is there any value to doing this, versus just SKIP_TRANSLATE at the top of this test? i don\u0027t think you\u0027re testing anything useful anyway if you skip here?",
+      "range": {
+        "startLine": 2182,
+        "startChar": 1,
+        "endLine": 2187,
+        "endChar": 16
+      },
+      "revId": "f2a3d9b306c12b216646a38180336ced4d3ea383",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
