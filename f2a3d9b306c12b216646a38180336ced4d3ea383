@@ -22,6 +22,30 @@
       },
       "revId": "f2a3d9b306c12b216646a38180336ced4d3ea383",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cb2a8a7f_b6208e16",
+        "filename": "tools/testing/selftests/seccomp/seccomp_bpf.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 2187,
+      "author": {
+        "id": 1451443
+      },
+      "writtenOn": "2023-09-08T02:20:45Z",
+      "side": 1,
+      "message": "From: Gnosis Wu\n\nThis part will expand to all \"TRACE_syscall\" test, so skip script here will skip these test wilt SECCOMP_RET_TRACE testcases",
+      "parentUuid": "01aabd16_8eff3de7",
+      "range": {
+        "startLine": 2182,
+        "startChar": 1,
+        "endLine": 2187,
+        "endChar": 16
+      },
+      "revId": "f2a3d9b306c12b216646a38180336ced4d3ea383",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
