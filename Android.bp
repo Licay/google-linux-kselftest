@@ -59,350 +59,6 @@ license {
     ],
 }
 
-sh_test {
-    name: "vts_linux_kselftest_arm_64",
-    src: "android/empty.sh",
-    test_suites: [
-        "general-tests",
-        "vts"
-    ],
-    data: [
-        ":kselftest_binderfs_tests_binderfs_test",
-        ":kselftest_capabilities_test_execve",
-        ":kselftest_capabilities_validate_cap",
-        ":kselftest_futex_tests_futex_requeue_pi_mismatched_ops",
-        ":kselftest_futex_tests_futex_requeue_pi_signal_restart",
-        ":kselftest_futex_tests_futex_requeue_pi",
-        ":kselftest_futex_tests_futex_requeue",
-        ":kselftest_futex_tests_futex_wait_private_mapped_file",
-        ":kselftest_futex_tests_futex_wait_timeout",
-        ":kselftest_futex_tests_futex_wait_uninitialized_heap",
-        ":kselftest_futex_tests_futex_wait_wouldblock",
-        ":kselftest_futex_tests_futex_wait",
-        ":kselftest_futex_tests_futex_waitv",
-        ":kselftest_futex_functional_run.sh",
-        ":kselftest_kcmp_tests_kcmp_test",
-        ":kselftest_net_tests_socket",
-        ":kselftest_net_tests_psock_fanout",
-        ":kselftest_net_tests_psock_tpacket",
-        ":kselftest_net_tests_reuseport_dualstack",
-        ":kselftest_net_tests_reuseaddr_conflict",
-        ":kselftest_net_test_bpf",
-        ":kselftest_ptrace_tests_peeksiginfo",
-        ":kselftest_rtc_tests_rtctest",
-        ":kselftest_seccomp_tests_seccomp_bpf",
-        ":kselftest_size_test_get_size",
-        ":kselftest_splice_test_default_file_splice_read",
-        ":kselftest_splice_default_file_splice_read.sh",
-        ":kselftest_timer_tests_inconsistency-check",
-        ":kselftest_timer_tests_nanosleep",
-        ":kselftest_timer_tests_nsleep-lat",
-        ":kselftest_timer_tests_posix_timers",
-        ":kselftest_timer_tests_raw_skew",
-        ":kselftest_timer_tests_set-tai",
-        ":kselftest_timer_tests_set-timer-lat",
-        ":kselftest_timer_tests_threadtest",
-        ":kselftest_timer_tests_valid-adjtimex",
-        ":kselftest_vm_tests_compaction_test",
-        ":kselftest_vm_tests_hugepage-mmap",
-        ":kselftest_vm_tests_hugepage-shm",
-        ":kselftest_vm_tests_map_hugetlb",
-        ":kselftest_vm_tests_mlock-random-test",
-        ":kselftest_vm_tests_mlock2-tests",
-        ":kselftest_vm_tests_on-fault-limit",
-        ":kselftest_vm_tests_mremap_dontunmap",
-        ":kselftest_vm_tests_mremap_test",
-        ":kselftest_vm_tests_userfaultfd",
-        ":kselftest_vm_tests_thuge-gen",
-        ":kselftest_vm_tests_transhuge-stress",
-        ":kselftest_vm_run_vmtests",
-        ":kselftest_breakpoints_breakpoint_test",
-        ":kselftest_kvm_arm64_tests_pvm_wipe_mem",
-        ":kselftest_vdso_test_abi",
-        ":kselftest_vdso_test_clock_getres",
-        ":kselftest_vdso_test_getcpu",
-        ":kselftest_vdso_test_gettimeofday",
-    ],
-    enabled: false,
-    arch: {
-        arm64: {
-            enabled: true,
-        },
-    },
-    test_config_template: "android/vts_linux_kselftest_arm_64.xml",
-}
-
-sh_test {
-    name: "vts_linux_kselftest_arm_32",
-    src: "android/empty.sh",
-    test_suites: [
-        "general-tests",
-        "vts"
-    ],
-    data: [
-        ":kselftest_binderfs_tests_binderfs_test",
-        ":kselftest_capabilities_test_execve",
-        ":kselftest_capabilities_validate_cap",
-        ":kselftest_futex_tests_futex_requeue_pi_mismatched_ops",
-        ":kselftest_futex_tests_futex_requeue_pi_signal_restart",
-        ":kselftest_futex_tests_futex_requeue_pi",
-        ":kselftest_futex_tests_futex_requeue",
-        ":kselftest_futex_tests_futex_wait_private_mapped_file",
-        ":kselftest_futex_tests_futex_wait_timeout",
-        ":kselftest_futex_tests_futex_wait_uninitialized_heap",
-        ":kselftest_futex_tests_futex_wait_wouldblock",
-        ":kselftest_futex_tests_futex_wait",
-        ":kselftest_futex_tests_futex_waitv",
-        ":kselftest_futex_functional_run.sh",
-        ":kselftest_kcmp_tests_kcmp_test",
-        ":kselftest_net_tests_socket",
-        ":kselftest_net_tests_psock_fanout",
-        ":kselftest_net_tests_psock_tpacket",
-        ":kselftest_net_tests_reuseport_dualstack",
-        ":kselftest_net_tests_reuseaddr_conflict",
-        ":kselftest_net_test_bpf",
-        ":kselftest_ptrace_tests_peeksiginfo",
-        ":kselftest_rtc_tests_rtctest",
-        ":kselftest_seccomp_tests_seccomp_bpf",
-        ":kselftest_size_test_get_size",
-        ":kselftest_splice_test_default_file_splice_read",
-        ":kselftest_splice_default_file_splice_read.sh",
-        ":kselftest_timer_tests_inconsistency-check",
-        ":kselftest_timer_tests_nanosleep",
-        ":kselftest_timer_tests_nsleep-lat",
-        ":kselftest_timer_tests_posix_timers",
-        ":kselftest_timer_tests_raw_skew",
-        ":kselftest_timer_tests_set-tai",
-        ":kselftest_timer_tests_set-timer-lat",
-        ":kselftest_timer_tests_threadtest",
-        ":kselftest_timer_tests_valid-adjtimex",
-        ":kselftest_vm_tests_compaction_test",
-        ":kselftest_vm_tests_hugepage-mmap",
-        ":kselftest_vm_tests_hugepage-shm",
-        ":kselftest_vm_tests_map_hugetlb",
-        ":kselftest_vm_tests_mlock-random-test",
-        ":kselftest_vm_tests_mlock2-tests",
-        ":kselftest_vm_tests_on-fault-limit",
-        ":kselftest_vm_tests_mremap_dontunmap",
-        ":kselftest_vm_tests_mremap_test",
-        ":kselftest_vm_tests_userfaultfd",
-        ":kselftest_vm_tests_thuge-gen",
-        ":kselftest_vm_tests_transhuge-stress",
-        ":kselftest_vm_run_vmtests",
-    ],
-    compile_multilib: "32",
-    enabled: false,
-    arch: {
-        arm: {
-            enabled: true,
-        },
-    },
-    test_config_template: "android/vts_linux_kselftest_arm_32.xml",
-}
-
-sh_test {
-    name: "vts_linux_kselftest_x86_64",
-    src: "android/empty.sh",
-    test_suites: [
-        "general-tests",
-        "vts"
-    ],
-    data: [
-        ":kselftest_binderfs_tests_binderfs_test",
-        ":kselftest_capabilities_test_execve",
-        ":kselftest_capabilities_validate_cap",
-        ":kselftest_futex_tests_futex_requeue_pi_mismatched_ops",
-        ":kselftest_futex_tests_futex_requeue_pi_signal_restart",
-        ":kselftest_futex_tests_futex_requeue_pi",
-        ":kselftest_futex_tests_futex_requeue",
-        ":kselftest_futex_tests_futex_wait_private_mapped_file",
-        ":kselftest_futex_tests_futex_wait_timeout",
-        ":kselftest_futex_tests_futex_wait_uninitialized_heap",
-        ":kselftest_futex_tests_futex_wait_wouldblock",
-        ":kselftest_futex_tests_futex_wait",
-        ":kselftest_futex_tests_futex_waitv",
-        ":kselftest_futex_functional_run.sh",
-        ":kselftest_kcmp_tests_kcmp_test",
-        ":kselftest_net_tests_socket",
-        ":kselftest_net_tests_psock_fanout",
-        ":kselftest_net_tests_psock_tpacket",
-        ":kselftest_net_tests_reuseport_dualstack",
-        ":kselftest_net_tests_reuseaddr_conflict",
-        ":kselftest_net_test_bpf",
-        ":kselftest_ptrace_tests_peeksiginfo",
-        ":kselftest_rtc_tests_rtctest",
-        ":kselftest_seccomp_tests_seccomp_bpf",
-        ":kselftest_size_test_get_size",
-        ":kselftest_splice_test_default_file_splice_read",
-        ":kselftest_splice_default_file_splice_read.sh",
-        ":kselftest_timer_tests_inconsistency-check",
-        ":kselftest_timer_tests_nanosleep",
-        ":kselftest_timer_tests_nsleep-lat",
-        ":kselftest_timer_tests_posix_timers",
-        ":kselftest_timer_tests_raw_skew",
-        ":kselftest_timer_tests_set-tai",
-        ":kselftest_timer_tests_set-timer-lat",
-        ":kselftest_timer_tests_threadtest",
-        ":kselftest_timer_tests_valid-adjtimex",
-        ":kselftest_vm_tests_compaction_test",
-        ":kselftest_vm_tests_hugepage-mmap",
-        ":kselftest_vm_tests_hugepage-shm",
-        ":kselftest_vm_tests_map_hugetlb",
-        ":kselftest_vm_tests_mlock-random-test",
-        ":kselftest_vm_tests_mlock2-tests",
-        ":kselftest_vm_tests_on-fault-limit",
-        ":kselftest_vm_tests_mremap_dontunmap",
-        ":kselftest_vm_tests_mremap_test",
-        ":kselftest_vm_tests_userfaultfd",
-        ":kselftest_vm_tests_thuge-gen",
-        ":kselftest_vm_tests_transhuge-stress",
-        ":kselftest_vm_run_vmtests",
-        ":kselftest_vdso_test_abi",
-        ":kselftest_vdso_test_clock_getres",
-        ":kselftest_vdso_test_getcpu",
-        ":kselftest_vdso_test_gettimeofday",
-        ":kselftest_x86_tests_single_step_syscall",
-        ":kselftest_x86_tests_syscall_nt",
-        ":kselftest_x86_ptrace_syscall",
-        ":kselftest_x86_tests_test_mremap_vdso",
-        ":kselftest_x86_check_initial_reg_state",
-        ":kselftest_x86_tests_ldt_gdt",
-    ],
-    enabled: false,
-    arch: {
-        x86_64: {
-            enabled: true,
-        },
-    },
-    test_config_template: "android/vts_linux_kselftest_x86_64.xml",
-}
-
-sh_test {
-    name: "vts_linux_kselftest_x86_32",
-    src: "android/empty.sh",
-    test_suites: [
-        "general-tests",
-        "vts"
-    ],
-    data: [
-        ":kselftest_binderfs_tests_binderfs_test",
-        ":kselftest_capabilities_test_execve",
-        ":kselftest_capabilities_validate_cap",
-        ":kselftest_futex_tests_futex_requeue_pi_mismatched_ops",
-        ":kselftest_futex_tests_futex_requeue_pi_signal_restart",
-        ":kselftest_futex_tests_futex_requeue_pi",
-        ":kselftest_futex_tests_futex_requeue",
-        ":kselftest_futex_tests_futex_wait_private_mapped_file",
-        ":kselftest_futex_tests_futex_wait_timeout",
-        ":kselftest_futex_tests_futex_wait_uninitialized_heap",
-        ":kselftest_futex_tests_futex_wait_wouldblock",
-        ":kselftest_futex_tests_futex_wait",
-        ":kselftest_futex_tests_futex_waitv",
-        ":kselftest_futex_functional_run.sh",
-        ":kselftest_kcmp_tests_kcmp_test",
-        ":kselftest_net_tests_socket",
-        ":kselftest_net_tests_psock_fanout",
-        ":kselftest_net_tests_psock_tpacket",
-        ":kselftest_net_tests_reuseport_dualstack",
-        ":kselftest_net_tests_reuseaddr_conflict",
-        ":kselftest_net_test_bpf",
-        ":kselftest_rtc_tests_rtctest",
-        ":kselftest_seccomp_tests_seccomp_bpf",
-        ":kselftest_size_test_get_size",
-        ":kselftest_splice_test_default_file_splice_read",
-        ":kselftest_splice_default_file_splice_read.sh",
-        ":kselftest_timer_tests_inconsistency-check",
-        ":kselftest_timer_tests_nanosleep",
-        ":kselftest_timer_tests_nsleep-lat",
-        ":kselftest_timer_tests_posix_timers",
-        ":kselftest_timer_tests_raw_skew",
-        ":kselftest_timer_tests_set-tai",
-        ":kselftest_timer_tests_set-timer-lat",
-        ":kselftest_timer_tests_threadtest",
-        ":kselftest_timer_tests_valid-adjtimex",
-        ":kselftest_vm_tests_compaction_test",
-        ":kselftest_vm_tests_hugepage-mmap",
-        ":kselftest_vm_tests_hugepage-shm",
-        ":kselftest_vm_tests_map_hugetlb",
-        ":kselftest_vm_tests_mlock-random-test",
-        ":kselftest_vm_tests_mlock2-tests",
-        ":kselftest_vm_tests_on-fault-limit",
-        ":kselftest_vm_tests_mremap_dontunmap",
-        ":kselftest_vm_tests_mremap_test",
-        ":kselftest_vm_tests_userfaultfd",
-        ":kselftest_vm_tests_thuge-gen",
-        ":kselftest_vm_tests_transhuge-stress",
-        ":kselftest_vm_run_vmtests",
-        ":kselftest_x86_tests_single_step_syscall",
-        ":kselftest_x86_test_sysret_ss_attrs",
-        ":kselftest_x86_tests_syscall_nt",
-        ":kselftest_x86_ptrace_syscall",
-        ":kselftest_x86_tests_test_mremap_vdso",
-        ":kselftest_x86_check_initial_reg_state",
-        ":kselftest_x86_tests_ldt_gdt",
-        ":kselftest_x86_tests_syscall_arg_fault",
-        ":kselftest_x86_test_syscall_vdso",
-        ":kselftest_x86_tests_unwind_vdso",
-        ":kselftest_x86_tests_test_FCMOV",
-        ":kselftest_x86_tests_test_FCOMI",
-        ":kselftest_x86_tests_test_FISTTP",
-        ":kselftest_x86_tests_vdso_restorer",
-    ],
-    compile_multilib: "32",
-    enabled: false,
-    arch: {
-        x86: {
-            enabled: true,
-        },
-    },
-    test_config_template: "android/vts_linux_kselftest_x86_32.xml",
-}
-
-sh_test {
-    name: "vts_linux_kselftest_riscv_64",
-    src: "android/empty.sh",
-    test_suites: [
-        "general-tests",
-        "vts"
-    ],
-    data: [
-        ":kselftest_capabilities_test_execve",
-        ":kselftest_capabilities_validate_cap",
-        ":kselftest_futex_tests_futex_requeue_pi_mismatched_ops",
-        ":kselftest_kcmp_tests_kcmp_test",
-        ":kselftest_net_tests_socket",
-        ":kselftest_net_tests_psock_fanout",
-        ":kselftest_net_tests_psock_tpacket",
-        ":kselftest_net_tests_reuseport_dualstack",
-        ":kselftest_net_tests_reuseaddr_conflict",
-        ":kselftest_net_test_bpf",
-        ":kselftest_ptrace_tests_peeksiginfo",
-        ":kselftest_rtc_tests_rtctest",
-        ":kselftest_seccomp_tests_seccomp_bpf",
-        ":kselftest_size_test_get_size",
-        ":kselftest_splice_test_default_file_splice_read",
-        ":kselftest_splice_default_file_splice_read.sh",
-        ":kselftest_timer_tests_inconsistency-check",
-        ":kselftest_timer_tests_nanosleep",
-        ":kselftest_timer_tests_nsleep-lat",
-        ":kselftest_timer_tests_posix_timers",
-        ":kselftest_timer_tests_raw_skew",
-        ":kselftest_timer_tests_set-tai",
-        ":kselftest_timer_tests_set-timer-lat",
-        ":kselftest_timer_tests_threadtest",
-        ":kselftest_timer_tests_valid-adjtimex",
-        ":kselftest_vdso_test_abi",
-    ],
-    enabled: false,
-    arch: {
-        riscv64: {
-            enabled: true,
-        },
-    },
-    test_config_template: "android/vts_linux_kselftest_riscv_64.xml",
-}
-
-
 filegroup {
     name: "kselftest_template",
     srcs: [
@@ -440,7 +96,7 @@ cc_defaults {
     ],
 
     local_include_dirs: ["android/include"],
-    //gtest: false,
+    gtest: false,
     no_named_install_directory: true,
 
     // FIXME: test fails to build with LTO
@@ -454,17 +110,18 @@ cc_defaults {
     name: "kselftest_template_defaults",
     defaults: ["kselftest_defaults"],
     compile_multilib: "both",
-    //test_suites: [
-    //    "general-tests",
-    //    "vts"
-    //],
-    //test_config_template: ":kselftest_template",
+    test_suites: [
+        "general-tests",
+        "vts"
+    ],
+    test_config_template: ":kselftest_template",
 }
 
 // binderfs test
 cc_test {
     name: "kselftest_binderfs_tests_binderfs_test",
-    stem: "binderfs_test",
+    //stem: "binderfs_test",
+    gtest: false,
     relative_install_path: "vts_linux_kselftest/filesystems/binderfs",
     srcs: ["tools/testing/selftests/filesystems/binderfs/binderfs_test.c"],
     defaults: ["kselftest_template_defaults"],
@@ -473,7 +130,7 @@ cc_test {
 // breakpoints test
 cc_test {
     name: "kselftest_breakpoints_step_after_suspend_test",
-    stem: "step_after_suspend_test",
+    //stem: "step_after_suspend_test",
     relative_install_path: "vts_linux_kselftest/breakpoints",
     srcs: [
         "tools/testing/selftests/breakpoints/step_after_suspend_test.c",
@@ -495,7 +152,7 @@ cc_test {
 
 cc_test {
     name: "kselftest_breakpoints_breakpoint_test",
-    stem: "breakpoint_test",
+    //stem: "breakpoint_test",
     relative_install_path: "vts_linux_kselftest/breakpoints",
     defaults: ["kselftest_template_defaults"],
     enabled: false,
@@ -524,7 +181,7 @@ cc_test {
 // capabilities tests
 cc_test {
     name: "kselftest_capabilities_validate_cap",
-    stem: "validate_cap",
+    //stem: "validate_cap",
     relative_install_path: "vts_linux_kselftest/capabilities/bin",
     srcs: [
         "tools/testing/selftests/capabilities/validate_cap.c",
@@ -535,7 +192,7 @@ cc_test {
 
 cc_test {
     name: "kselftest_capabilities_test_execve",
-    stem: "test_execve",
+    //stem: "test_execve",
     relative_install_path: "vts_linux_kselftest/capabilities",
     srcs: [
         "tools/testing/selftests/capabilities/test_execve.c",
@@ -559,7 +216,7 @@ sh_test {
 // Efivarfs test
 cc_test {
     name: "kselftest_efivarfs_open-unlink",
-    stem: "open-unlink",
+    //stem: "open-unlink",
     relative_install_path: "vts_linux_kselftest/efivarfs",
     srcs: [
         "tools/testing/selftests/efivarfs/open-unlink.c",
@@ -569,7 +226,7 @@ cc_test {
 
 cc_test {
     name: "kselftest_efivarfs_create-read",
-    stem: "create-read",
+    //stem: "create-read",
     relative_install_path: "vts_linux_kselftest/efivarfs",
     srcs: [
         "tools/testing/selftests/efivarfs/create-read.c",
@@ -701,7 +358,7 @@ sh_test {
 cc_test {
     name: "kselftest_futex_tests_futex_requeue_pi_mismatched_ops",
     stem: "futex_requeue_pi_mismatched_ops",
-    relative_install_path: "vts_linux_kselftest/futex/functional",
+    relative_install_path: "vts_linux_kselftest/futex/functional/bin",
     srcs: [
         "tools/testing/selftests/futex/functional/futex_requeue_pi_mismatched_ops.c",
     ],
@@ -719,7 +376,7 @@ cc_test {
 cc_test {
     name: "kselftest_futex_tests_futex_requeue_pi_signal_restart",
     stem: "futex_requeue_pi_signal_restart",
-    relative_install_path: "vts_linux_kselftest/futex/functional",
+    relative_install_path: "vts_linux_kselftest/futex/functional/bin",
     srcs: [
         "tools/testing/selftests/futex/functional/futex_requeue_pi_signal_restart.c",
     ],
@@ -737,7 +394,7 @@ cc_test {
 cc_test {
     name: "kselftest_futex_tests_futex_requeue_pi",
     stem: "futex_requeue_pi",
-    relative_install_path: "vts_linux_kselftest/futex/functional",
+    relative_install_path: "vts_linux_kselftest/futex/functional/bin",
     srcs: [
         "tools/testing/selftests/futex/functional/futex_requeue_pi.c",
     ],
@@ -755,7 +412,7 @@ cc_test {
 cc_test {
     name: "kselftest_futex_tests_futex_requeue",
     stem: "futex_requeue",
-    relative_install_path: "vts_linux_kselftest/futex/functional",
+    relative_install_path: "vts_linux_kselftest/futex/functional/bin",
     srcs: [
         "tools/testing/selftests/futex/functional/futex_requeue.c",
     ],
@@ -773,7 +430,7 @@ cc_test {
 cc_test {
     name: "kselftest_futex_tests_futex_wait_private_mapped_file",
     stem: "futex_wait_private_mapped_file",
-    relative_install_path: "vts_linux_kselftest/futex/functional",
+    relative_install_path: "vts_linux_kselftest/futex/functional/bin",
     srcs: [
         "tools/testing/selftests/futex/functional/futex_wait_private_mapped_file.c",
     ],
@@ -791,7 +448,7 @@ cc_test {
 cc_test {
     name: "kselftest_futex_tests_futex_wait_timeout",
     stem: "futex_wait_timeout",
-    relative_install_path: "vts_linux_kselftest/futex/functional",
+    relative_install_path: "vts_linux_kselftest/futex/functional/bin",
     srcs: [
         "tools/testing/selftests/futex/functional/futex_wait_timeout.c",
     ],
@@ -809,7 +466,7 @@ cc_test {
 cc_test {
     name: "kselftest_futex_tests_futex_wait_uninitialized_heap",
     stem: "futex_wait_uninitialized_heap",
-    relative_install_path: "vts_linux_kselftest/futex/functional",
+    relative_install_path: "vts_linux_kselftest/futex/functional/bin",
     srcs: [
         "tools/testing/selftests/futex/functional/futex_wait_uninitialized_heap.c",
     ],
@@ -827,7 +484,7 @@ cc_test {
 cc_test {
     name: "kselftest_futex_tests_futex_wait_wouldblock",
     stem: "futex_wait_wouldblock",
-    relative_install_path: "vts_linux_kselftest/futex/functional",
+    relative_install_path: "vts_linux_kselftest/futex/functional/bin",
     srcs: [
         "tools/testing/selftests/futex/functional/futex_wait_wouldblock.c",
     ],
@@ -845,7 +502,7 @@ cc_test {
 cc_test {
     name: "kselftest_futex_tests_futex_wait",
     stem: "futex_wait",
-    relative_install_path: "vts_linux_kselftest/futex/functional",
+    relative_install_path: "vts_linux_kselftest/futex/functional/bin",
     srcs: [
         "tools/testing/selftests/futex/functional/futex_wait.c",
     ],
@@ -863,7 +520,7 @@ cc_test {
 cc_test {
     name: "kselftest_futex_tests_futex_waitv",
     stem: "futex_waitv",
-    relative_install_path: "vts_linux_kselftest/futex/functional",
+    relative_install_path: "vts_linux_kselftest/futex/functional/bin",
     srcs: [
         "tools/testing/selftests/futex/functional/futex_waitv.c",
     ],
@@ -882,21 +539,21 @@ sh_test {
     name: "kselftest_futex_functional_run.sh",
     sub_dir: "vts_linux_kselftest/futex/functional",
     src: "tools/testing/selftests/futex/functional/run.sh",
-    filename_from_src: true,
+    //filename_from_src: true,
     compile_multilib: "both",
-    //data: [
-    //    ":kselftest_futex_tests_futex_requeue_pi_mismatched_ops",
-    //    ":kselftest_futex_tests_futex_requeue_pi_signal_restart",
-    //    ":kselftest_futex_tests_futex_requeue_pi",
-    //    ":kselftest_futex_tests_futex_requeue",
-    //    ":kselftest_futex_tests_futex_wait_private_mapped_file",
-    //    ":kselftest_futex_tests_futex_wait_timeout",
-    //    ":kselftest_futex_tests_futex_wait_uninitialized_heap",
-    //    ":kselftest_futex_tests_futex_wait_wouldblock",
-    //    ":kselftest_futex_tests_futex_wait",
-    //    ":kselftest_futex_tests_futex_waitv",
-    //],
-    //test_config_template: ":kselftest_template",
+    data: [
+        ":kselftest_futex_tests_futex_requeue_pi_mismatched_ops",
+        ":kselftest_futex_tests_futex_requeue_pi_signal_restart",
+        ":kselftest_futex_tests_futex_requeue_pi",
+        ":kselftest_futex_tests_futex_requeue",
+        ":kselftest_futex_tests_futex_wait_private_mapped_file",
+        ":kselftest_futex_tests_futex_wait_timeout",
+        ":kselftest_futex_tests_futex_wait_uninitialized_heap",
+        ":kselftest_futex_tests_futex_wait_wouldblock",
+        ":kselftest_futex_tests_futex_wait",
+        ":kselftest_futex_tests_futex_waitv",
+    ],
+    test_config_template: ":kselftest_template",
 }
 
 // intel_pstate test
@@ -938,13 +595,13 @@ sh_test {
     //    ":kselftest_intel_pstate_tests_aperf",
     //    ":kselftest_intel_pstate_tests_msr",
     //],
-    test_config_template: ":kselftest_template",
+    //test_config_template: ":kselftest_template",
 }
 
 // Kcmp test
 cc_test {
     name: "kselftest_kcmp_tests_kcmp_test",
-    stem: "kcmp_test",
+    //stem: "kcmp_test",
     relative_install_path: "vts_linux_kselftest/kcmp",
     srcs: ["tools/testing/selftests/kcmp/kcmp_test.c"],
     defaults: ["kselftest_template_defaults"],
@@ -953,7 +610,7 @@ cc_test {
 // KVM test
 cc_test {
     name: "kselftest_kvm_arm64_tests_pvm_wipe_mem",
-    stem: "pvm_wipe_mem",
+    //stem: "pvm_wipe_mem",
     relative_install_path: "vts_linux_kselftest/kvm/aarch64",
     local_include_dirs: [
         "tools/testing/selftests/kvm/include",
@@ -1037,52 +694,52 @@ cc_test {
 // Net test
 cc_test {
     name: "kselftest_net_tests_socket",
-    stem: "socket",
+    //stem: "socket",
     relative_install_path: "vts_linux_kselftest/net",
     cflags: ["-Wno-gnu-variable-sized-type-not-at-end"],
     srcs: [
         "tools/testing/selftests/net/socket.c",
     ],
-    defaults: ["kselftest_defaults"],
+    defaults: ["kselftest_template_defaults"],
     // TODO: test_data: net/test_bpf.sh
 }
 
 cc_test {
     name: "kselftest_net_tests_psock_fanout",
-    stem: "psock_fanout",
+    //stem: "psock_fanout",
     relative_install_path: "vts_linux_kselftest/net",
     srcs: [
         "tools/testing/selftests/net/psock_fanout.c",
     ],
-    defaults: ["kselftest_defaults"],
+    defaults: ["kselftest_template_defaults"],
     // TODO: test_data: net/test_bpf.sh
 }
 
 cc_test {
     name: "kselftest_net_tests_psock_tpacket",
-    stem: "psock_tpacket",
+    //stem: "psock_tpacket",
     relative_install_path: "vts_linux_kselftest/net",
     srcs: [
         "tools/testing/selftests/net/psock_tpacket.c",
     ],
-    defaults: ["kselftest_defaults"],
+    defaults: ["kselftest_template_defaults"],
     // TODO: test_data: net/test_bpf.sh
 }
 
 cc_test {
     name: "kselftest_net_tests_reuseport_dualstack",
-    stem: "reuseport_dualstack",
+    //stem: "reuseport_dualstack",
     relative_install_path: "vts_linux_kselftest/net",
     srcs: [
         "tools/testing/selftests/net/reuseport_dualstack.c",
     ],
-    defaults: ["kselftest_defaults"],
+    defaults: ["kselftest_template_defaults"],
     // TODO: test_data: net/test_bpf.sh
 }
 
 cc_test {
     name: "kselftest_net_tests_reuseaddr_conflict",
-    stem: "reuseaddr_conflict",
+    //stem: "reuseaddr_conflict",
     relative_install_path: "vts_linux_kselftest/net",
     srcs: [
         "tools/testing/selftests/net/reuseaddr_conflict.c",
@@ -1143,7 +800,7 @@ sh_test {
 // Ptrace test
 cc_test {
     name: "kselftest_ptrace_tests_peeksiginfo",
-    stem: "peeksiginfo",
+    //stem: "peeksiginfo",
     relative_install_path: "vts_linux_kselftest/ptrace",
     srcs: ["tools/testing/selftests/ptrace/peeksiginfo.c"],
     defaults: ["kselftest_template_defaults"],
@@ -1152,7 +809,7 @@ cc_test {
 // rtc test
 cc_test {
     name: "kselftest_rtc_tests_rtctest",
-    stem: "rtctest",
+    //stem: "rtctest",
     relative_install_path: "vts_linux_kselftest/rtc",
     srcs: ["tools/testing/selftests/rtc/rtctest.c"],
     defaults: ["kselftest_template_defaults"],
@@ -1161,7 +818,7 @@ cc_test {
 // seccomp test
 cc_test {
     name: "kselftest_seccomp_tests_seccomp_bpf",
-    stem: "seccomp_bpf",
+    //stem: "seccomp_bpf",
     relative_install_path: "vts_linux_kselftest/seccomp",
     srcs: ["tools/testing/selftests/seccomp/seccomp_bpf.c"],
     defaults: ["kselftest_template_defaults"],
@@ -1170,7 +827,7 @@ cc_test {
 // size test
 cc_test {
     name: "kselftest_size_test_get_size",
-    stem: "get_size",
+    //stem: "get_size",
     relative_install_path: "vts_linux_kselftest/size",
     srcs: ["tools/testing/selftests/size/get_size.c"],
     arch: {
@@ -1188,7 +845,7 @@ cc_test {
 cc_test {
     name: "kselftest_splice_test_default_file_splice_read",
     stem: "default_file_splice_read",
-    relative_install_path: "vts_linux_kselftest/splice",
+    relative_install_path: "vts_linux_kselftest/splice/bin",
     srcs: ["tools/testing/selftests/splice/default_file_splice_read.c"],
     defaults: ["kselftest_defaults"],
 }
@@ -1199,10 +856,10 @@ sh_test {
     src: "tools/testing/selftests/splice/default_file_splice_read.sh",
     filename_from_src: true,
     compile_multilib: "both",
-    //data: [
-    //    ":kselftest_splice_test_default_file_splice_read",
-    //],
-    //test_config_template: ":kselftest_template",
+    data: [
+        ":kselftest_splice_test_default_file_splice_read",
+    ],
+    test_config_template: ":kselftest_template",
 }
 
 // Static keys test
@@ -1217,7 +874,7 @@ sh_test {
 // Timer test
 cc_test {
     name: "kselftest_timer_tests_adjtick",
-    stem: "adjtick",
+    //stem: "adjtick",
     relative_install_path: "vts_linux_kselftest/timers",
     srcs: [
         "tools/testing/selftests/timers/adjtick.c",
@@ -1231,7 +888,7 @@ cc_test {
 
 cc_test {
     name: "kselftest_timer_tests_alarmtimer-suspend",
-    stem: "alarmtimer-suspend",
+    //stem: "alarmtimer-suspend",
     relative_install_path: "vts_linux_kselftest/timers",
     srcs: [
         "tools/testing/selftests/timers/alarmtimer-suspend.c",
@@ -1245,7 +902,7 @@ cc_test {
 
 cc_test {
     name: "kselftest_timer_tests_change_skew",
-    stem: "change_skew",
+    //stem: "change_skew",
     relative_install_path: "vts_linux_kselftest/timers",
     srcs: [
         "tools/testing/selftests/timers/change_skew.c",
@@ -1259,7 +916,7 @@ cc_test {
 
 cc_test {
     name: "kselftest_timer_tests_clocksource-switch",
-    stem: "clocksource-switch",
+    //stem: "clocksource-switch",
     relative_install_path: "vts_linux_kselftest/timers",
     srcs: [
         "tools/testing/selftests/timers/clocksource-switch.c",
@@ -1273,7 +930,7 @@ cc_test {
 
 cc_test {
     name: "kselftest_timer_tests_freq-step",
-    stem: "freq-step",
+    //stem: "freq-step",
     relative_install_path: "vts_linux_kselftest/timers",
     srcs: [
         "tools/testing/selftests/timers/freq-step.c",
@@ -1287,7 +944,7 @@ cc_test {
 
 cc_test {
     name: "kselftest_timer_tests_inconsistency-check",
-    stem: "inconsistency-check",
+    //stem: "inconsistency-check",
     relative_install_path: "vts_linux_kselftest/timers",
     srcs: [
         "tools/testing/selftests/timers/inconsistency-check.c",
@@ -1301,7 +958,7 @@ cc_test {
 
 cc_test {
     name: "kselftest_timer_tests_leap-a-day",
-    stem: "leap-a-day",
+    //stem: "leap-a-day",
     relative_install_path: "vts_linux_kselftest/timers",
     srcs: [
         "tools/testing/selftests/timers/leap-a-day.c",
@@ -1315,7 +972,7 @@ cc_test {
 
 cc_test {
     name: "kselftest_timer_tests_leapcrash",
-    stem: "leapcrash",
+    //stem: "leapcrash",
     relative_install_path: "vts_linux_kselftest/timers",
     srcs: [
         "tools/testing/selftests/timers/leapcrash.c",
@@ -1329,7 +986,7 @@ cc_test {
 
 cc_test {
     name: "kselftest_timer_tests_nanosleep",
-    stem: "nanosleep",
+    //stem: "nanosleep",
     relative_install_path: "vts_linux_kselftest/timers",
     srcs: [
         "tools/testing/selftests/timers/nanosleep.c",
@@ -1343,7 +1000,7 @@ cc_test {
 
 cc_test {
     name: "kselftest_timer_tests_nsleep-lat",
-    stem: "nsleep-lat",
+    //stem: "nsleep-lat",
     relative_install_path: "vts_linux_kselftest/timers",
     srcs: [
         "tools/testing/selftests/timers/nsleep-lat.c",
@@ -1357,7 +1014,7 @@ cc_test {
 
 cc_test {
     name: "kselftest_timer_tests_posix_timers",
-    stem: "posix_timers",
+    //stem: "posix_timers",
     relative_install_path: "vts_linux_kselftest/timers",
     srcs: [
         "tools/testing/selftests/timers/posix_timers.c",
@@ -1371,7 +1028,7 @@ cc_test {
 
 cc_test {
     name: "kselftest_timer_tests_raw_skew",
-    stem: "raw_skew",
+    //stem: "raw_skew",
     relative_install_path: "vts_linux_kselftest/timers",
     srcs: [
         "tools/testing/selftests/timers/raw_skew.c",
@@ -1385,7 +1042,7 @@ cc_test {
 
 cc_test {
     name: "kselftest_timer_tests_set-2038",
-    stem: "set-2038",
+    //stem: "set-2038",
     relative_install_path: "vts_linux_kselftest/timers",
     srcs: [
         "tools/testing/selftests/timers/set-2038.c",
@@ -1399,7 +1056,7 @@ cc_test {
 
 cc_test {
     name: "kselftest_timer_tests_set-tai",
-    stem: "set-tai",
+    //stem: "set-tai",
     relative_install_path: "vts_linux_kselftest/timers",
     srcs: [
         "tools/testing/selftests/timers/set-tai.c",
@@ -1413,7 +1070,7 @@ cc_test {
 
 cc_test {
     name: "kselftest_timer_tests_set-timer-lat",
-    stem: "set-timer-lat",
+    //stem: "set-timer-lat",
     relative_install_path: "vts_linux_kselftest/timers",
     srcs: [
         "tools/testing/selftests/timers/set-timer-lat.c",
@@ -1427,7 +1084,7 @@ cc_test {
 
 cc_test {
     name: "kselftest_timer_tests_set-tz",
-    stem: "set-tz",
+    //stem: "set-tz",
     relative_install_path: "vts_linux_kselftest/timers",
     srcs: [
         "tools/testing/selftests/timers/set-tz.c",
@@ -1441,7 +1098,7 @@ cc_test {
 
 cc_test {
     name: "kselftest_timer_tests_skew_consistency",
-    stem: "skew_consistency",
+    //stem: "skew_consistency",
     relative_install_path: "vts_linux_kselftest/timers",
     srcs: [
         "tools/testing/selftests/timers/skew_consistency.c",
@@ -1455,7 +1112,7 @@ cc_test {
 
 cc_test {
     name: "kselftest_timer_tests_threadtest",
-    stem: "threadtest",
+    //stem: "threadtest",
     relative_install_path: "vts_linux_kselftest/timers",
     srcs: [
         "tools/testing/selftests/timers/threadtest.c",
@@ -1469,7 +1126,7 @@ cc_test {
 
 cc_test {
     name: "kselftest_timer_tests_valid-adjtimex",
-    stem: "valid-adjtimex",
+    //stem: "valid-adjtimex",
     relative_install_path: "vts_linux_kselftest/timers",
     srcs: [
         "tools/testing/selftests/timers/valid-adjtimex.c",
@@ -1548,7 +1205,7 @@ cc_test {
 // Vm test
 cc_test {
     name: "kselftest_vm_tests_compaction_test",
-    stem: "compaction_test",
+    //stem: "compaction_test",
     relative_install_path: "vts_linux_kselftest/vm",
     srcs: [
         "tools/testing/selftests/vm/compaction_test.c",
@@ -1559,7 +1216,7 @@ cc_test {
 
 cc_test {
     name: "kselftest_vm_tests_hugepage-mmap",
-    stem: "hugepage-mmap",
+    //stem: "hugepage-mmap",
     relative_install_path: "vts_linux_kselftest/vm",
     srcs: [
         "tools/testing/selftests/vm/hugepage-mmap.c",
@@ -1570,7 +1227,7 @@ cc_test {
 
 cc_test {
     name: "kselftest_vm_tests_hugepage-shm",
-    stem: "hugepage-shm",
+    //stem: "hugepage-shm",
     relative_install_path: "vts_linux_kselftest/vm",
     srcs: [
         "tools/testing/selftests/vm/hugepage-shm.c",
@@ -1581,7 +1238,7 @@ cc_test {
 
 cc_test {
     name: "kselftest_vm_tests_map_hugetlb",
-    stem: "map_hugetlb",
+    //stem: "map_hugetlb",
     relative_install_path: "vts_linux_kselftest/vm",
     srcs: [
         "tools/testing/selftests/vm/map_hugetlb.c",
@@ -1592,7 +1249,7 @@ cc_test {
 
 cc_test {
     name: "kselftest_vm_tests_mlock-random-test",
-    stem: "mlock-random-test",
+    //stem: "mlock-random-test",
     relative_install_path: "vts_linux_kselftest/vm",
     srcs: [
         "tools/testing/selftests/vm/mlock-random-test.c",
@@ -1603,7 +1260,7 @@ cc_test {
 
 cc_test {
     name: "kselftest_vm_tests_mlock2-tests",
-    stem: "mlock2-tests",
+    //stem: "mlock2-tests",
     relative_install_path: "vts_linux_kselftest/vm",
     srcs: [
         "tools/testing/selftests/vm/mlock2-tests.c",
@@ -1614,7 +1271,7 @@ cc_test {
 
 cc_test {
     name: "kselftest_vm_tests_on-fault-limit",
-    stem: "on-fault-limit",
+    //stem: "on-fault-limit",
     relative_install_path: "vts_linux_kselftest/vm",
     srcs: [
         "tools/testing/selftests/vm/on-fault-limit.c",
@@ -1625,7 +1282,7 @@ cc_test {
 
 cc_test {
     name: "kselftest_vm_tests_mremap_dontunmap",
-    stem: "mremap_dontunmap",
+    //stem: "mremap_dontunmap",
     relative_install_path: "vts_linux_kselftest/vm",
     srcs: [
         "tools/testing/selftests/vm/mremap_dontunmap.c",
@@ -1636,7 +1293,7 @@ cc_test {
 
 cc_test {
     name: "kselftest_vm_tests_mremap_test",
-    stem: "mremap_test",
+    //stem: "mremap_test",
     relative_install_path: "vts_linux_kselftest/vm",
     srcs: [
         "tools/testing/selftests/vm/mremap_test.c",
@@ -1647,7 +1304,7 @@ cc_test {
 
 cc_test {
     name: "kselftest_vm_tests_userfaultfd",
-    stem: "userfaultfd",
+    //stem: "userfaultfd",
     relative_install_path: "vts_linux_kselftest/vm",
     srcs: [
         "tools/testing/selftests/vm/userfaultfd.c",
@@ -1658,7 +1315,7 @@ cc_test {
 
 cc_test {
     name: "kselftest_vm_tests_thuge-gen",
-    stem: "thuge-gen",
+    //stem: "thuge-gen",
     relative_install_path: "vts_linux_kselftest/vm",
     srcs: [
         "tools/testing/selftests/vm/thuge-gen.c",
@@ -1669,7 +1326,7 @@ cc_test {
 
 cc_test {
     name: "kselftest_vm_tests_transhuge-stress",
-    stem: "transhuge-stress",
+    //stem: "transhuge-stress",
     relative_install_path: "vts_linux_kselftest/vm",
     srcs: [
         "tools/testing/selftests/vm/transhuge-stress.c",
@@ -1680,7 +1337,7 @@ cc_test {
 
 cc_test {
     name: "kselftest_vm64_tests",
-    stem: "virtual_address_range",
+    //stem: "virtual_address_range",
     relative_install_path: "vts_linux_kselftest/vm",
     srcs: [
         "tools/testing/selftests/vm/virtual_address_range.c",
@@ -1721,7 +1378,7 @@ sh_test {
 // x86 tests
 cc_test {
     name: "kselftest_x86_tests_single_step_syscall",
-    stem: "single_step_syscall",
+    //stem: "single_step_syscall",
     relative_install_path: "vts_linux_kselftest/x86",
     srcs: [
         "tools/testing/selftests/x86/single_step_syscall.c",
@@ -1749,7 +1406,7 @@ cc_test {
 
 cc_test {
     name: "kselftest_x86_tests_syscall_nt",
-    stem: "syscall_nt",
+    //stem: "syscall_nt",
     relative_install_path: "vts_linux_kselftest/x86",
     srcs: [
         "tools/testing/selftests/x86/syscall_nt.c",
@@ -1777,7 +1434,7 @@ cc_test {
 
 cc_test {
     name: "kselftest_x86_tests_test_mremap_vdso",
-    stem: "test_mremap_vdso",
+    //stem: "test_mremap_vdso",
     relative_install_path: "vts_linux_kselftest/x86",
     srcs: [
         "tools/testing/selftests/x86/test_mremap_vdso.c",
@@ -1805,7 +1462,7 @@ cc_test {
 
 cc_test {
     name: "kselftest_x86_tests_ldt_gdt",
-    stem: "ldt_gdt",
+    //stem: "ldt_gdt",
     relative_install_path: "vts_linux_kselftest/x86",
     srcs: [
         "tools/testing/selftests/x86/ldt_gdt.c",
@@ -1833,7 +1490,7 @@ cc_test {
 
 cc_test {
     name: "kselftest_x86_tests_syscall_arg_fault",
-    stem: "syscall_arg_fault",
+    //stem: "syscall_arg_fault",
     relative_install_path: "vts_linux_kselftest/x86",
     srcs: [
         "tools/testing/selftests/x86/syscall_arg_fault.c",
@@ -1861,7 +1518,7 @@ cc_test {
 
 cc_test {
     name: "kselftest_x86_tests_entry_from_vm86",
-    stem: "entry_from_vm86",
+    //stem: "entry_from_vm86",
     relative_install_path: "vts_linux_kselftest/x86",
     srcs: [
         "tools/testing/selftests/x86/entry_from_vm86.c",
@@ -1881,12 +1538,12 @@ cc_test {
 
 cc_test {
     name: "kselftest_x86_tests_unwind_vdso",
-    stem: "unwind_vdso",
+    //stem: "unwind_vdso",
     relative_install_path: "vts_linux_kselftest/x86",
     srcs: [
         "tools/testing/selftests/x86/unwind_vdso.c",
     ],
-    compile_multilib: "32",
+    //compile_multilib: "32",
     enabled: false,
     arch: {
         x86: {
@@ -1907,7 +1564,7 @@ cc_test {
 
 cc_test {
     name: "kselftest_x86_tests_test_FCMOV",
-    stem: "test_FCMOV",
+    //stem: "test_FCMOV",
     relative_install_path: "vts_linux_kselftest/x86",
     srcs: [
         "tools/testing/selftests/x86/test_FCMOV.c",
@@ -1933,7 +1590,7 @@ cc_test {
 
 cc_test {
     name: "kselftest_x86_tests_test_FCOMI",
-    stem: "test_FCOMI",
+    //stem: "test_FCOMI",
     relative_install_path: "vts_linux_kselftest/x86",
     srcs: [
         "tools/testing/selftests/x86/test_FCOMI.c",
@@ -1959,7 +1616,7 @@ cc_test {
 
 cc_test {
     name: "kselftest_x86_tests_test_FISTTP",
-    stem: "test_FISTTP",
+    //stem: "test_FISTTP",
     relative_install_path: "vts_linux_kselftest/x86",
     srcs: [
         "tools/testing/selftests/x86/test_FISTTP.c",
@@ -1985,7 +1642,7 @@ cc_test {
 
 cc_test {
     name: "kselftest_x86_tests_vdso_restorer",
-    stem: "vdso_restorer",
+    //stem: "vdso_restorer",
     relative_install_path: "vts_linux_kselftest/x86",
     srcs: [
         "tools/testing/selftests/x86/vdso_restorer.c",
@@ -2011,7 +1668,7 @@ cc_test {
 
 cc_test {
     name: "kselftest_x86_check_initial_reg_state",
-    stem: "check_initial_reg_state",
+    //stem: "check_initial_reg_state",
     relative_install_path: "vts_linux_kselftest/x86",
     srcs: [
         "tools/testing/selftests/x86/check_initial_reg_state.c",
@@ -2039,7 +1696,7 @@ cc_test {
 
 cc_test {
     name: "kselftest_x86_ptrace_syscall",
-    stem: "ptrace_syscall",
+    //stem: "ptrace_syscall",
     relative_install_path: "vts_linux_kselftest/x86",
     srcs: [
         "tools/testing/selftests/x86/ptrace_syscall.c",
@@ -2066,7 +1723,7 @@ cc_test {
 
 cc_test {
     name: "kselftest_x86_test_sysret_ss_attrs",
-    stem: "sysret_ss_attrs",
+    //stem: "sysret_ss_attrs",
     relative_install_path: "vts_linux_kselftest/x86",
     srcs: [
         "tools/testing/selftests/x86/sysret_ss_attrs.c",
@@ -2097,7 +1754,7 @@ cc_test {
 
 cc_test {
     name: "kselftest_x86_test_syscall_vdso",
-    stem: "test_syscall_vdso",
+    //stem: "test_syscall_vdso",
     relative_install_path: "vts_linux_kselftest/x86",
     srcs: [
         "tools/testing/selftests/x86/test_syscall_vdso.c",
