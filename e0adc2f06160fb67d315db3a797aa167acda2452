@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "486aa62f_558a7fe8",
+        "filename": "Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 102,
+      "author": {
+        "id": 1942356
+      },
+      "writtenOn": "2023-10-02T23:26:50Z",
+      "side": 1,
+      "message": "Done in aosp/2736933 but blocked by b/301972222",
+      "parentUuid": "a041369e_e7091f68",
+      "revId": "e0adc2f06160fb67d315db3a797aa167acda2452",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "45e53a6e_5c24aad2",
@@ -31,6 +49,30 @@
       "writtenOn": "2023-08-11T19:47:17Z",
       "side": 1,
       "message": "please change to vts_linux_kselftest, so that the partial download will be able to identify it as required artifacts easily.",
+      "range": {
+        "startLine": 116,
+        "startChar": 28,
+        "endLine": 116,
+        "endChar": 43
+      },
+      "revId": "e0adc2f06160fb67d315db3a797aa167acda2452",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ed93f24f_ef59fc39",
+        "filename": "Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 116,
+      "author": {
+        "id": 1942356
+      },
+      "writtenOn": "2023-10-02T23:26:50Z",
+      "side": 1,
+      "message": "Done in aosp/2736933",
+      "parentUuid": "45e53a6e_5c24aad2",
       "range": {
         "startLine": 116,
         "startChar": 28,
