@@ -52,6 +52,24 @@
       "parentUuid": "d6713a3e_3645305f",
       "revId": "b9d53c3eeb152133d52f424b126272806425448a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cdf3c3f6_5cedf972",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 19
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1123518
+      },
+      "writtenOn": "2023-10-03T22:03:56Z",
+      "side": 1,
+      "message": "Will it continue build test artifacts in data directory? If not, the \"adb sync data\" will not work as mentioned in go/kselftest \"Running Kselftest Directly\"",
+      "parentUuid": "32266b0e_06696d72",
+      "revId": "b9d53c3eeb152133d52f424b126272806425448a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
