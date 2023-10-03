@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4b2197f1_21d44a70",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 19
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1123518
+      },
+      "writtenOn": "2023-10-03T00:56:14Z",
+      "side": 1,
+      "message": "This change will not fix the partial download issue. The test binaries are installed in file path vts_linux_kselftest, but the test module names re vts_linux_kselftest_arm_32, vts_linux_kselftest_arm_64, etc. In order for the partial download to work, you need to have the test artifacts in the file path with test module name in the file path.",
+      "revId": "b9d53c3eeb152133d52f424b126272806425448a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
