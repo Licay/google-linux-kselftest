@@ -106,6 +106,24 @@
       "parentUuid": "edc46361_5309a39f",
       "revId": "b9d53c3eeb152133d52f424b126272806425448a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "da140756_676e90eb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 19
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1123518
+      },
+      "writtenOn": "2023-10-03T23:52:58Z",
+      "side": 1,
+      "message": "OK. As long as test-mapping and VTS can run the test modules properly, we are good.",
+      "parentUuid": "984c535d_cb8e6e0a",
+      "revId": "b9d53c3eeb152133d52f424b126272806425448a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
