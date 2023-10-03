@@ -88,6 +88,24 @@
       "parentUuid": "cdf3c3f6_5cedf972",
       "revId": "b9d53c3eeb152133d52f424b126272806425448a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "984c535d_cb8e6e0a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 19
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1942356
+      },
+      "writtenOn": "2023-10-03T22:09:57Z",
+      "side": 1,
+      "message": "Another problem with this approach though, is that the 32 bit tests (x86_32 and arm_32) are currently blocked by b/301972222.  I tried a few different alternatives but this is the closest one to working (and the most similar to how other test modules work)",
+      "parentUuid": "edc46361_5309a39f",
+      "revId": "b9d53c3eeb152133d52f424b126272806425448a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
