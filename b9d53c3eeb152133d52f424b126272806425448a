@@ -70,6 +70,24 @@
       "parentUuid": "32266b0e_06696d72",
       "revId": "b9d53c3eeb152133d52f424b126272806425448a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "edc46361_5309a39f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 19
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1942356
+      },
+      "writtenOn": "2023-10-03T22:07:00Z",
+      "side": 1,
+      "message": "It will, although the files in the data directory currently have a different directory structure due to the `relative_install_path` being set (the binaries will have the same names though).",
+      "parentUuid": "cdf3c3f6_5cedf972",
+      "revId": "b9d53c3eeb152133d52f424b126272806425448a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
