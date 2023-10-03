@@ -34,6 +34,24 @@
       "parentUuid": "4b2197f1_21d44a70",
       "revId": "b9d53c3eeb152133d52f424b126272806425448a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "32266b0e_06696d72",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 19
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1942356
+      },
+      "writtenOn": "2023-10-03T21:45:46Z",
+      "side": 1,
+      "message": "The reason for doing it this way is that I wasn\u0027t able to change the directory that the .config files were being stored in.  They must have the same module name, but that doesn\u0027t work with the different arch configs we have for kselftests.  This way will not preserve the directory structure of the tests but will move them all into the same location to run.",
+      "parentUuid": "d6713a3e_3645305f",
+      "revId": "b9d53c3eeb152133d52f424b126272806425448a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
