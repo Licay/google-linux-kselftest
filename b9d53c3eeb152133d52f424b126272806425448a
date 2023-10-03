@@ -16,6 +16,24 @@
       "message": "This change will not fix the partial download issue. The test binaries are installed in file path vts_linux_kselftest, but the test module names re vts_linux_kselftest_arm_32, vts_linux_kselftest_arm_64, etc. In order for the partial download to work, you need to have the test artifacts in the file path with test module name in the file path.",
       "revId": "b9d53c3eeb152133d52f424b126272806425448a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d6713a3e_3645305f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 19
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1942356
+      },
+      "writtenOn": "2023-10-03T21:39:40Z",
+      "side": 1,
+      "message": "I split the cl and updated the commit message so it would be clearer.  This will put the test artifacts under the test module name (i.e. under vts_linux_kselftest_arm_32).  The directory structure should look like:\n\n```\n.\n└── vts_linux_kselftest_x86_64\n    ├── vts_linux_kselftest_x86_64.config\n    └── x86_64\n       └── \u003ctest binaries\u003e\n```",
+      "parentUuid": "4b2197f1_21d44a70",
+      "revId": "b9d53c3eeb152133d52f424b126272806425448a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
