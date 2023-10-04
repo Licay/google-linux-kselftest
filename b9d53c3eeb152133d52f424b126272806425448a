@@ -124,6 +124,24 @@
       "parentUuid": "984c535d_cb8e6e0a",
       "revId": "b9d53c3eeb152133d52f424b126272806425448a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4c20f063_d1b04d4d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 19
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1942356
+      },
+      "writtenOn": "2023-10-04T23:29:25Z",
+      "side": 1,
+      "message": "Updated the cl to remove android/kselftest_test_list.mk since it will no longer be used after aosp/2736953",
+      "parentUuid": "da140756_676e90eb",
+      "revId": "b9d53c3eeb152133d52f424b126272806425448a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
