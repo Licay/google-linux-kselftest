@@ -1,0 +1,27 @@
+From d59b420402c18d52545aa0041f15b349791c531a Mon Sep 17 00:00:00 2001
+From: Edward Liaw <edliaw@google.com>
+Date: Thu, 5 Oct 2023 18:23:00 +0000
+Subject: [PATCH 10/21] seccomp_bpf: Needs libcap to compile
+
+Signed-off-by: Edward Liaw <edliaw@google.com>
+---
+ Android.bp | 3 +++
+ 1 file changed, 3 insertions(+)
+
+diff --git a/Android.bp b/Android.bp
+index a71c0a6cd0fe..f54fe8a0af6d 100644
+--- a/Android.bp
++++ b/Android.bp
+@@ -1193,6 +1193,9 @@ cc_test {
+     stem: "seccomp_bpf",
+     relative_install_path: "vts_linux_kselftest/seccomp",
+     srcs: ["tools/testing/selftests/seccomp/seccomp_bpf.c"],
++    static_libs: [
++        "libcap",
++    ],
+     defaults: ["kselftest_template_defaults"],
+ }
+ 
+-- 
+2.42.0.609.gbb76f46606-goog
+
