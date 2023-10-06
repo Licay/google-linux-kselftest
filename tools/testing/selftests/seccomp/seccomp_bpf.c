@@ -4650,6 +4650,13 @@ static char get_proc_stat(struct __test_metadata *_metadata, pid_t pid)
 	return status;
 }
 
+/*
+ * b/147676645
+ * SECCOMP_IOCTL_NOTIF_RECV not compatible < 5.0
+ * SECCOMP_IOCTL_NOTIF_SEND not compatible < 5.0
+ * SECCOMP_FILTER_FLAG_NEW_LISTENER not compatible < 5.0
+ */
+#ifndef __ANDROID__
 TEST(user_notification_fifo)
 {
 	struct seccomp_notif_resp resp = {};
@@ -4728,6 +4735,7 @@ restart_wait:
 		EXPECT_EQ(0, WEXITSTATUS(status));
 	}
 }
+#endif
 
 /* get_proc_syscall - Get the syscall in progress for a given pid
  *
@@ -4752,6 +4760,12 @@ static long get_proc_syscall(struct __test_metadata *_metadata, int pid)
 	return ret;
 }
 
+/*
+ * b/147676645
+ * SECCOMP_FILTER_FLAG_NEW_LISTENER not compatible < 5.0
+ * SECCOMP_FILTER_FLAG_WAIT_KILLABLE_RECV not compatible < 5.19
+ */
+#ifndef __ANDROID__
 /* Ensure non-fatal signals prior to receive are unmodified */
 TEST(user_notification_wait_killable_pre_notification)
 {
@@ -4821,7 +4835,16 @@ TEST(user_notification_wait_killable_pre_notification)
 
 	EXPECT_EQ(read(sk_pair[0], &c, 1), 1);
 }
+#endif
 
+/*
+ * b/147676645
+ * SECCOMP_IOCTL_NOTIF_RECV not compatible < 5.0
+ * SECCOMP_IOCTL_NOTIF_SEND not compatible < 5.0
+ * SECCOMP_FILTER_FLAG_NEW_LISTENER not compatible < 5.0
+ * SECCOMP_FILTER_FLAG_WAIT_KILLABLE_RECV not compatible < 5.19
+ */
+#ifndef __ANDROID__
 /* Ensure non-fatal signals after receive are blocked */
 TEST(user_notification_wait_killable)
 {
@@ -4900,7 +4923,15 @@ TEST(user_notification_wait_killable)
 	EXPECT_EQ(true, WIFEXITED(status));
 	EXPECT_EQ(0, WEXITSTATUS(status));
 }
+#endif
 
+/*
+ * b/147676645
+ * SECCOMP_IOCTL_NOTIF_RECV not compatible < 5.0
+ * SECCOMP_FILTER_FLAG_NEW_LISTENER not compatible < 5.0
+ * SECCOMP_FILTER_FLAG_WAIT_KILLABLE_RECV not compatible < 5.19
+ */
+#ifndef __ANDROID__
 /* Ensure fatal signals after receive are not blocked */
 TEST(user_notification_wait_killable_fatal)
 {
@@ -4950,6 +4981,7 @@ TEST(user_notification_wait_killable_fatal)
 	EXPECT_EQ(true, WIFSIGNALED(status));
 	EXPECT_EQ(SIGTERM, WTERMSIG(status));
 }
+#endif
 
 struct tsync_vs_thread_leader_args {
 	pthread_t leader;
