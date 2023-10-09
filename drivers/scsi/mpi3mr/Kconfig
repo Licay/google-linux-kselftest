@@ -1,0 +1,12 @@
+<<<<<<< HEAD   (fbb12f linux-kselftest: Use data field to copy test artifacts am: c)
+=======
+# SPDX-License-Identifier: GPL-2.0-or-later
+
+config SCSI_MPI3MR
+	tristate "Broadcom MPI3 Storage Controller Device Driver"
+	depends on PCI && SCSI
+	select BLK_DEV_BSGLIB
+	select SCSI_SAS_ATTRS
+	help
+	MPI3 based Storage & RAID Controllers Driver.
+>>>>>>> BRANCH (830b3c Linux 6.1)

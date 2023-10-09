@@ -88,7 +88,14 @@ int main(int argc, char **argv)
 		int pid2 = getpid();
 		int ret;
 
+<<<<<<< HEAD   (fbb12f linux-kselftest: Use data field to copy test artifacts am: c)
 		fd2 = open(kpath, O_RDWR);
+=======
+		ksft_print_header();
+		ksft_set_plan(3);
+
+		fd2 = open(kpath, O_RDWR, 0644);
+>>>>>>> BRANCH (830b3c Linux 6.1)
 		if (fd2 < 0) {
 			perror("Can't open file");
 			ksft_exit_fail();
@@ -152,7 +159,6 @@ int main(int argc, char **argv)
 			ksft_inc_pass_cnt();
 		}
 
-		ksft_print_cnts();
 
 		if (ret)
 			ksft_exit_fail();
@@ -162,5 +168,5 @@ int main(int argc, char **argv)
 
 	waitpid(pid2, &status, P_ALL);
 
-	return ksft_exit_pass();
+	return 0;
 }

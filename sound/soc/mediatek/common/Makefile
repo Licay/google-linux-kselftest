@@ -1,0 +1,9 @@
+<<<<<<< HEAD   (fbb12f linux-kselftest: Use data field to copy test artifacts am: c)
+=======
+# SPDX-License-Identifier: GPL-2.0
+# platform driver
+snd-soc-mtk-common-objs := mtk-afe-platform-driver.o mtk-afe-fe-dai.o mtk-dsp-sof-common.o
+obj-$(CONFIG_SND_SOC_MEDIATEK) += snd-soc-mtk-common.o
+
+obj-$(CONFIG_SND_SOC_MTK_BTCVSD) += mtk-btcvsd.o
+>>>>>>> BRANCH (830b3c Linux 6.1)

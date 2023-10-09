@@ -1,0 +1,4 @@
+<<<<<<< HEAD   (fbb12f linux-kselftest: Use data field to copy test artifacts am: c)
+=======
+intel-speed-select-y +=  isst-config.o isst-core.o isst-display.o isst-daemon.o hfi-events.o
+>>>>>>> BRANCH (830b3c Linux 6.1)

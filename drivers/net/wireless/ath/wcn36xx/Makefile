@@ -1,0 +1,14 @@
+<<<<<<< HEAD   (fbb12f linux-kselftest: Use data field to copy test artifacts am: c)
+=======
+# SPDX-License-Identifier: ISC
+obj-$(CONFIG_WCN36XX) := wcn36xx.o
+wcn36xx-y +=   main.o \
+               dxe.o \
+               txrx.o \
+               smd.o \
+               pmc.o \
+               debug.o \
+               firmware.o
+
+wcn36xx-$(CONFIG_NL80211_TESTMODE) += testmode.o
+>>>>>>> BRANCH (830b3c Linux 6.1)

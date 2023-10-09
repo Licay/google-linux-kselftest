@@ -1,0 +1,14 @@
+<<<<<<< HEAD   (fbb12f linux-kselftest: Use data field to copy test artifacts am: c)
+=======
+[
+    {
+        "BriefDescription": "Stalls due to Memory ordering",
+        "Counter": "0,1",
+        "EventCode": "0xC3",
+        "EventName": "MACHINE_CLEARS.MEMORY_ORDERING",
+        "PublicDescription": "This event counts the number of times that pipeline was cleared due to memory ordering issues.",
+        "SampleAfterValue": "200003",
+        "UMask": "0x2"
+    }
+]
+>>>>>>> BRANCH (830b3c Linux 6.1)

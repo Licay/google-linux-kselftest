@@ -1,0 +1,13 @@
+<<<<<<< HEAD   (fbb12f linux-kselftest: Use data field to copy test artifacts am: c)
+=======
+# SPDX-License-Identifier: GPL-2.0
+
+if SOC_SIFIVE
+
+config SIFIVE_CCACHE
+	bool "Sifive Composable Cache controller"
+	help
+	  Support for the composable cache controller on SiFive platforms.
+
+endif
+>>>>>>> BRANCH (830b3c Linux 6.1)

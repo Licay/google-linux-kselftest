@@ -1,0 +1,12 @@
+<<<<<<< HEAD   (fbb12f linux-kselftest: Use data field to copy test artifacts am: c)
+=======
+# SPDX-License-Identifier: GPL-2.0-only
+config USB_S2255
+	tristate "USB Sensoray 2255 video capture device"
+	depends on VIDEO_DEV
+	select VIDEOBUF2_VMALLOC
+	help
+	  Say Y here if you want support for the Sensoray 2255 USB device.
+	  This driver can be compiled as a module, called s2255drv.
+
+>>>>>>> BRANCH (830b3c Linux 6.1)

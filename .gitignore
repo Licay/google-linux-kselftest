@@ -12,7 +12,13 @@
 .*
 *.o
 *.o.*
+<<<<<<< HEAD   (fbb12f linux-kselftest: Use data field to copy test artifacts am: c)
 *.a
+=======
+*.patch
+*.rmeta
+*.rsi
+>>>>>>> BRANCH (830b3c Linux 6.1)
 *.s
 *.ko
 *.so
@@ -25,9 +31,13 @@
 *.elf
 *.bin
 *.tar
+<<<<<<< HEAD   (fbb12f linux-kselftest: Use data field to copy test artifacts am: c)
 *.gz
 *.bz2
 *.lzma
+=======
+*.usyms
+>>>>>>> BRANCH (830b3c Linux 6.1)
 *.xz
 *.lz4
 *.lzo
@@ -66,7 +76,11 @@ Module.symvers
 #
 !.gitignore
 !.mailmap
+<<<<<<< HEAD   (fbb12f linux-kselftest: Use data field to copy test artifacts am: c)
 !.cocciconfig
+=======
+!.rustfmt.toml
+>>>>>>> BRANCH (830b3c Linux 6.1)
 
 #
 # Generated include files
@@ -112,3 +126,15 @@ all.config
 
 # Kdevelop4
 *.kdev4
+<<<<<<< HEAD   (fbb12f linux-kselftest: Use data field to copy test artifacts am: c)
+=======
+
+# Clang's compilation database file
+/compile_commands.json
+
+# Documentation toolchain
+sphinx_*/
+
+# Rust analyzer configuration
+/rust-project.json
+>>>>>>> BRANCH (830b3c Linux 6.1)

@@ -1,0 +1,21 @@
+<<<<<<< HEAD   (fbb12f linux-kselftest: Use data field to copy test artifacts am: c)
+=======
+# SPDX-License-Identifier: GPL-2.0-only
+if MIPS
+source "drivers/platform/mips/Kconfig"
+endif
+
+source "drivers/platform/loongarch/Kconfig"
+
+source "drivers/platform/goldfish/Kconfig"
+
+source "drivers/platform/chrome/Kconfig"
+
+source "drivers/platform/mellanox/Kconfig"
+
+source "drivers/platform/olpc/Kconfig"
+
+source "drivers/platform/surface/Kconfig"
+
+source "drivers/platform/x86/Kconfig"
+>>>>>>> BRANCH (830b3c Linux 6.1)
