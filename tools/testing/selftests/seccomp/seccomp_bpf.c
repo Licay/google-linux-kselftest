@@ -2176,7 +2176,11 @@ FIXTURE_TEARDOWN(TRACE_syscall)
 TEST(negative_ENOSYS)
 {
 #if defined(__arm__)
+<<<<<<< HEAD   (fbb12f linux-kselftest: Use data field to copy test artifacts am: c)
 	SKIP(return, "arm32 does not support calling syscall -1");
+=======
+	SKIP(return, "arm32 does not handle negative syscalls");
+>>>>>>> BRANCH (5ba611 seccomp_bpf: bypass negative_ENOSYS test for arm32)
 #endif
 	/*
 	 * There should be no difference between an "internal" skip
