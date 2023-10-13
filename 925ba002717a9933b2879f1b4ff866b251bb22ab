@@ -16,6 +16,24 @@
       "message": "Are these tests listed somewhere? They could be good candidates to be updated in the future so we can re-enable this warning.",
       "revId": "925ba002717a9933b2879f1b4ff866b251bb22ab",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2d85d6b4_ad374fea",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1942356
+      },
+      "writtenOn": "2023-10-13T20:30:46Z",
+      "side": 1,
+      "message": "Yeah they are these tests: https://android-review.git.corp.google.com/c/platform/external/linux-kselftest/+/2779271/4/android/patches/0021-seccomp_bpf-Disable-incompatible-tests.patch\n\nWhen we switch to building in kernel, this patch should be unnecessary because the tests will build with the compatible kernel branch.",
+      "parentUuid": "cb3001d1_8bddab4e",
+      "revId": "925ba002717a9933b2879f1b4ff866b251bb22ab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
