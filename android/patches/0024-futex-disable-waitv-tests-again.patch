@@ -1,0 +1,107 @@
+From cbe4519d4c16bfd34dc8356951edc739113e1856 Mon Sep 17 00:00:00 2001
+From: Edward Liaw <edliaw@google.com>
+Date: Mon, 16 Oct 2023 18:49:57 +0000
+Subject: [PATCH] futex: disable waitv tests again
+
+Although checking for the ENOSYS error would cause the test to pass, it
+also causes the test to wait for the timeout, which is just too long.
+
+Bug: 234151152
+Test: atest -a vts_linux_kselftest_x86_32:futex_functional_run.sh_x86_32
+Signed-off-by: Edward Liaw <edliaw@google.com>
+---
+ ...0024-futex-disable-waitv-tests-again.patch | 49 +++++++++++++++++++
+ .../futex/functional/futex_wait_timeout.c     |  6 +++
+ 2 files changed, 55 insertions(+)
+ create mode 100644 android/patches/0024-futex-disable-waitv-tests-again.patch
+
+diff --git a/android/patches/0024-futex-disable-waitv-tests-again.patch b/android/patches/0024-futex-disable-waitv-tests-again.patch
+new file mode 100644
+index 000000000000..ae0e3cd1ff3c
+--- /dev/null
++++ b/android/patches/0024-futex-disable-waitv-tests-again.patch
+@@ -0,0 +1,49 @@
++From 792b43f15fe0696c89fca3a1d891ffc58de49b8a Mon Sep 17 00:00:00 2001
++From: Edward Liaw <edliaw@google.com>
++Date: Mon, 16 Oct 2023 18:49:57 +0000
++Subject: [PATCH] futex: disable waitv tests again
++
++Although checking for the ENOSYS error would cause the test to pass, it
++also causes the test to wait for the timeout, which is just too long.
++
++Bug:
++Signed-off-by: Edward Liaw <edliaw@google.com>
++---
++ .../testing/selftests/futex/functional/futex_wait_timeout.c | 6 ++++++
++ 1 file changed, 6 insertions(+)
++
++diff --git a/tools/testing/selftests/futex/functional/futex_wait_timeout.c b/tools/testing/selftests/futex/functional/futex_wait_timeout.c
++index cff38f9de0ca..f184d4f8f549 100644
++--- a/tools/testing/selftests/futex/functional/futex_wait_timeout.c
+++++ b/tools/testing/selftests/futex/functional/futex_wait_timeout.c
++@@ -130,7 +130,11 @@ int main(int argc, char *argv[])
++ 	}
++ 
++ 	ksft_print_header();
+++#ifndef __ANDROID__
++ 	ksft_set_plan(9);
+++#else
+++	ksft_set_plan(7);
+++#endif
++ 	ksft_print_msg("%s: Block on a futex and wait for timeout\n",
++ 	       basename(argv[0]));
++ 	ksft_print_msg("\tArguments: timeout=%ldns\n", timeout_ns);
++@@ -188,6 +192,7 @@ int main(int argc, char *argv[])
++ 	test_timeout(res, &ret, "futex_lock_pi invalid timeout flag", ENOSYS);
++ 
++ 	/* futex_waitv with CLOCK_MONOTONIC */
+++#ifndef __ANDROID__
++ 	if (futex_get_abs_timeout(CLOCK_MONOTONIC, &to, timeout_ns))
++ 		return RET_FAIL;
++ 	res = futex_waitv(&waitv, 1, 0, &to, CLOCK_MONOTONIC);
++@@ -198,6 +203,7 @@ int main(int argc, char *argv[])
++ 		return RET_FAIL;
++ 	res = futex_waitv(&waitv, 1, 0, &to, CLOCK_REALTIME);
++ 	test_timeout(res, &ret, "futex_waitv realtime", ETIMEDOUT);
+++#endif
++ 
++ 	ksft_print_cnts();
++ 	return ret;
++-- 
++2.42.0.655.g421f12c284-goog
++
+diff --git a/tools/testing/selftests/futex/functional/futex_wait_timeout.c b/tools/testing/selftests/futex/functional/futex_wait_timeout.c
+index cff38f9de0ca..f184d4f8f549 100644
+--- a/tools/testing/selftests/futex/functional/futex_wait_timeout.c
++++ b/tools/testing/selftests/futex/functional/futex_wait_timeout.c
+@@ -130,7 +130,11 @@ int main(int argc, char *argv[])
+ 	}
+ 
+ 	ksft_print_header();
++#ifndef __ANDROID__
+ 	ksft_set_plan(9);
++#else
++	ksft_set_plan(7);
++#endif
+ 	ksft_print_msg("%s: Block on a futex and wait for timeout\n",
+ 	       basename(argv[0]));
+ 	ksft_print_msg("\tArguments: timeout=%ldns\n", timeout_ns);
+@@ -188,6 +192,7 @@ int main(int argc, char *argv[])
+ 	test_timeout(res, &ret, "futex_lock_pi invalid timeout flag", ENOSYS);
+ 
+ 	/* futex_waitv with CLOCK_MONOTONIC */
++#ifndef __ANDROID__
+ 	if (futex_get_abs_timeout(CLOCK_MONOTONIC, &to, timeout_ns))
+ 		return RET_FAIL;
+ 	res = futex_waitv(&waitv, 1, 0, &to, CLOCK_MONOTONIC);
+@@ -198,6 +203,7 @@ int main(int argc, char *argv[])
+ 		return RET_FAIL;
+ 	res = futex_waitv(&waitv, 1, 0, &to, CLOCK_REALTIME);
+ 	test_timeout(res, &ret, "futex_waitv realtime", ETIMEDOUT);
++#endif
+ 
+ 	ksft_print_cnts();
+ 	return ret;
+-- 
+2.42.0.655.g421f12c284-goog
+

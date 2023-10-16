@@ -130,7 +130,11 @@ int main(int argc, char *argv[])
 	}
 
 	ksft_print_header();
+#ifndef __ANDROID__
 	ksft_set_plan(9);
+#else
+	ksft_set_plan(7);
+#endif
 	ksft_print_msg("%s: Block on a futex and wait for timeout\n",
 	       basename(argv[0]));
 	ksft_print_msg("\tArguments: timeout=%ldns\n", timeout_ns);
@@ -188,6 +192,7 @@ int main(int argc, char *argv[])
 	test_timeout(res, &ret, "futex_lock_pi invalid timeout flag", ENOSYS);
 
 	/* futex_waitv with CLOCK_MONOTONIC */
+#ifndef __ANDROID__
 	if (futex_get_abs_timeout(CLOCK_MONOTONIC, &to, timeout_ns))
 		return RET_FAIL;
 	res = futex_waitv(&waitv, 1, 0, &to, CLOCK_MONOTONIC);
@@ -198,6 +203,7 @@ int main(int argc, char *argv[])
 		return RET_FAIL;
 	res = futex_waitv(&waitv, 1, 0, &to, CLOCK_REALTIME);
 	test_timeout(res, &ret, "futex_waitv realtime", ETIMEDOUT);
+#endif
 
 	ksft_print_cnts();
 	return ret;
