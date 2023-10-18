@@ -16,6 +16,24 @@
       "message": "This would fix b/305651744 for kernels \u003e\u003d5.1 but will break 4.14 and 4.19.  I don\u0027t see a good way to handle all kernel versions other than disabling the futex_waitv tests entirely.",
       "revId": "1d96d69a206fba7ae7661f9e306ad6e571768daa",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b96e4ced_225423ad",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1942356
+      },
+      "writtenOn": "2023-10-18T22:24:00Z",
+      "side": 1,
+      "message": "Alternatively I could drop the test from VTS, since it is redundant with LTP futex tests https://github.com/linux-test-project/ltp/tree/master/testcases/kernel/syscalls/futex",
+      "parentUuid": "52fe5d72_c2fc7af7",
+      "revId": "1d96d69a206fba7ae7661f9e306ad6e571768daa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
