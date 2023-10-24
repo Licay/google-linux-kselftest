@@ -34,6 +34,24 @@
       "parentUuid": "52fe5d72_c2fc7af7",
       "revId": "1d96d69a206fba7ae7661f9e306ad6e571768daa",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dd5679a6_7fca10ef",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1942356
+      },
+      "writtenOn": "2023-10-24T03:23:05Z",
+      "side": 1,
+      "message": "Added a min-kernel-version field to the tradefed test definition",
+      "parentUuid": "b96e4ced_225423ad",
+      "revId": "1d96d69a206fba7ae7661f9e306ad6e571768daa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
