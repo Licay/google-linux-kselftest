@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d25073af_f64d7728",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1019050
+      },
+      "writtenOn": "2023-11-01T23:05:42Z",
+      "side": 1,
+      "message": "I\u0027m not sure if this is the best way to handle this, but it works.",
+      "revId": "6f52d50ac97322b7e75a9dfc1fcae9f48ecab581",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
