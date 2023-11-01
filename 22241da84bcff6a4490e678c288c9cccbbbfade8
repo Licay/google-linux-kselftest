@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "92b229a0_4a895895",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 344,
+      "author": {
+        "id": 1942356
+      },
+      "writtenOn": "2023-11-01T21:54:44Z",
+      "side": 1,
+      "message": "It should be fixed in aosp/2813418.  The cherrypicker got stuck and didn\u0027t finish cherrypicking that change.  Added it now.",
+      "parentUuid": "0c1b7914_55a3e616",
+      "revId": "22241da84bcff6a4490e678c288c9cccbbbfade8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "2e6e428b_48a7ed01",
@@ -31,6 +49,24 @@
       "writtenOn": "2023-11-01T21:40:55Z",
       "side": 1,
       "message": "Ditto",
+      "revId": "22241da84bcff6a4490e678c288c9cccbbbfade8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a5bbd384_588fe622",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 673,
+      "author": {
+        "id": 1942356
+      },
+      "writtenOn": "2023-11-01T21:54:44Z",
+      "side": 1,
+      "message": "Same as above",
+      "parentUuid": "2e6e428b_48a7ed01",
       "revId": "22241da84bcff6a4490e678c288c9cccbbbfade8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
