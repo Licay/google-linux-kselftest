@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "076a0f7e_14b7fe8e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1942356
+      },
+      "writtenOn": "2023-11-01T23:04:26Z",
+      "side": 1,
+      "message": "Needs to cherry-pick aosp/2697523 first",
+      "revId": "0b4692e7658569aa3a0f2294c51a71de65fefc26",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
