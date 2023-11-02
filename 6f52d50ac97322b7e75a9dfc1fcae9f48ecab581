@@ -39,6 +39,30 @@
       },
       "revId": "6f52d50ac97322b7e75a9dfc1fcae9f48ecab581",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "50417518_3cd84934",
+        "filename": "tools/testing/selftests/vm/userfaultfd.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 433,
+      "author": {
+        "id": 1019050
+      },
+      "writtenOn": "2023-11-02T00:09:44Z",
+      "side": 1,
+      "message": "The get_kernel_version doesn\u0027t exist in the test currently, so it will be a larger change.\n\nIs it okay if I submit this and fix it better in a follow-up? This is causing a bunch of tests to fail right now.",
+      "parentUuid": "34f529c7_6bbdc0ef",
+      "range": {
+        "startLine": 433,
+        "startChar": 2,
+        "endLine": 433,
+        "endChar": 45
+      },
+      "revId": "6f52d50ac97322b7e75a9dfc1fcae9f48ecab581",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
