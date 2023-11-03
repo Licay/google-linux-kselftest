@@ -87,6 +87,24 @@
       "parentUuid": "555da40d_7d913c46",
       "revId": "c3366bdae2b6eef04ebd665a015bc8c237c53247",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "58fc2e32_ff15972e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1045980
+      },
+      "writtenOn": "2023-11-03T20:18:25Z",
+      "side": 1,
+      "message": "Yeah, like\nANDROID: Get kernel version to handle UFFD_POISON.\n\njust so that the next time there\u0027s a conflict when merging from upstream, it\u0027s clear that this is something we added for Android. And so it appears in the one line view.",
+      "parentUuid": "f28dc314_f3bc2398",
+      "revId": "c3366bdae2b6eef04ebd665a015bc8c237c53247",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
