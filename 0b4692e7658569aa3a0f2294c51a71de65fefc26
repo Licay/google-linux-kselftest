@@ -16,6 +16,24 @@
       "message": "Needs to cherry-pick aosp/2697523 first",
       "revId": "0b4692e7658569aa3a0f2294c51a71de65fefc26",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "98b1dd48_f7844c38",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1942356
+      },
+      "writtenOn": "2023-11-15T23:40:32Z",
+      "side": 1,
+      "message": "Blocked by aosp/2816176.  Need soong update in android14-release to build this.",
+      "parentUuid": "076a0f7e_14b7fe8e",
+      "revId": "0b4692e7658569aa3a0f2294c51a71de65fefc26",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
