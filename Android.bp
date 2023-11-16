@@ -1067,9 +1067,14 @@ cc_test {
 
 // Net test
 cc_test {
+<<<<<<< HEAD   (d4debe Merge "android/README.md: Fix paths and commands to build an)
     name: "kselftest_net_tests_socket",
     stem: "socket",
     relative_install_path: "vts_linux_kselftest/net",
+=======
+    name: "kselftest_net_tests",
+    relative_install_path: "linux-kselftest/net",
+>>>>>>> BRANCH (e4f0ba Disable warning for kernel 6.5 update.)
     cflags: ["-Wno-gnu-variable-sized-type-not-at-end"],
     srcs: [
         "tools/testing/selftests/net/socket.c",
