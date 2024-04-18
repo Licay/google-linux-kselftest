@@ -50,6 +50,24 @@
       "message": "given that this project apparently isn\u0027t tracking upstream, i wonder if this should just be hard-coded to the ones that _are_ supported by this version of the code? afaik upstream _added_ code to support the new ioctls, so i\u0027m curious whether this will break when it\u0027s eventually run on a new enough kernel?\n\n(obviously, better would be to track upstream... but upstream -- since it\u0027s _part of the kernel tree -- doesn\u0027t seem to care, so the right solution might actually be to build these tests as part of the kernel build and actually run the _correct_ version for whatever kernel you\u0027re testing? that\u0027s definitely something for edliaw\u0027s team though!)",
       "revId": "564b2cc488a7573926b5afc1fcdf71e964c59bfd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7dfbe0d4_0d1afb97",
+        "filename": "tools/testing/selftests/vm/userfaultfd.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 430,
+      "author": {
+        "id": 1942356
+      },
+      "writtenOn": "2024-04-18T22:45:06Z",
+      "side": 1,
+      "message": "That makes sense, to add in each flag as it is supported.  How about we commit this now and I do that in a follow-up cl?\n\nWe\u0027re working on that from 6.6 and forward (building selftests in the kernel tree).  I\u0027m also currently working on the 6.6 update for selftests... but that doesn\u0027t necessarily fix the problem in platform.",
+      "parentUuid": "42d5436b_78501c9e",
+      "revId": "564b2cc488a7573926b5afc1fcdf71e964c59bfd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
