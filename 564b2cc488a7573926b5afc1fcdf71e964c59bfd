@@ -68,6 +68,24 @@
       "parentUuid": "42d5436b_78501c9e",
       "revId": "564b2cc488a7573926b5afc1fcdf71e964c59bfd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9d75b210_7bd14865",
+        "filename": "tools/testing/selftests/vm/userfaultfd.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 430,
+      "author": {
+        "id": 1019050
+      },
+      "writtenOn": "2024-04-19T00:40:38Z",
+      "side": 1,
+      "message": "Resolving since this will not be fixed in this cl.",
+      "parentUuid": "7dfbe0d4_0d1afb97",
+      "revId": "564b2cc488a7573926b5afc1fcdf71e964c59bfd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
