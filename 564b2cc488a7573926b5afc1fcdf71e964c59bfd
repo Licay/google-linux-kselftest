@@ -70,6 +70,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "1eb4a62a_d68125c7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1019050
+      },
+      "writtenOn": "2024-04-19T22:59:46Z",
+      "side": 1,
+      "message": "These files are part of the linux kernel, so there is no need to detect different kernel versions upstream in that code normally. I think it would be difficult to convince anyone to add checks for kernel versions.\n\nAlso, upstream is a lot different now than this snapshot, so I don\u0027t think you could even get a form of this change done there.",
+      "parentUuid": "61fe2978_fdc8ed79",
+      "revId": "564b2cc488a7573926b5afc1fcdf71e964c59bfd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "42d5436b_78501c9e",
