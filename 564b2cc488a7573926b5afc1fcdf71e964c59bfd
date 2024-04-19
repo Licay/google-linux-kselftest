@@ -88,6 +88,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "dabd5377_7d5f86a8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1945845
+      },
+      "writtenOn": "2024-04-19T23:05:00Z",
+      "side": 1,
+      "message": "I think generally, the story I\u0027ve commonly heard is running newer kselftest tests against older kernels is considered valid. Tests should try to return \"SKIP\" in cases where new features are missing on older kernels. Ideally this is done via probing the feature, but can also be done via kernel version checks (though that can be less ideal should things get backported via -stable).\n\nAnd I\u0027m aware of external groups that do a lot of kernel testing that use newer kselftests when doing their -stable tree testing across the various branches.\n\nI recently went through a similar thing with a newer test that had problems on older kernels, and it resulted in the maintainers fixing the test to check:\nhttps://lore.kernel.org/lkml/CANDhNCqbJHTNcnBj\u003dtwHQqtLjXiGNeGJ8tsbPrhGFq4Qz53c5w@mail.gmail.com/\n\nThat said, this repo is effectively a fork, so I\u0027ll leave it to the fork maintainers on how they want to handle it, but it seems like it might be useful upstream (and those doing wider kernel testing)",
+      "parentUuid": "16c5524f_d0d758c5",
+      "revId": "564b2cc488a7573926b5afc1fcdf71e964c59bfd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "42d5436b_78501c9e",
