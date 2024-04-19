@@ -52,6 +52,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "16c5524f_d0d758c5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-04-19T22:51:19Z",
+      "side": 1,
+      "message": "this project is already massively diverged from upstream (even the filenames have changed!), but i think the bigger problem is that upstream is _part_ of the kernel tree, and only supports the kernel it\u0027s \"in\". you could try talking to them, but it\u0027s possible that you just need to have a copy for every kernel you support, and run the right one...",
+      "parentUuid": "61fe2978_fdc8ed79",
+      "revId": "564b2cc488a7573926b5afc1fcdf71e964c59bfd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "42d5436b_78501c9e",
