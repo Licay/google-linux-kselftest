@@ -287,7 +287,7 @@ sh_test {
         "general-tests",
         "vts"
     ],
-    data: [
+    device_first_data: [
         ":kselftest_binderfs_tests_binderfs_test",
         ":kselftest_capabilities_test_execve",
         ":kselftest_capabilities_validate_cap",
