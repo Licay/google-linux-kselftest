@@ -133,77 +133,6 @@ sh_test {
 }
 
 sh_test {
-    name: "vts_linux_kselftest_arm_32",
-    src: "android/empty.sh",
-    test_suites: [
-        "general-tests",
-        "vts"
-    ],
-    data: [
-        ":kselftest_binderfs_tests_binderfs_test",
-        ":kselftest_capabilities_test_execve",
-        ":kselftest_capabilities_validate_cap",
-        ":kselftest_futex_tests_futex_requeue_pi_mismatched_ops",
-        ":kselftest_futex_tests_futex_requeue_pi_signal_restart",
-        ":kselftest_futex_tests_futex_requeue_pi",
-        ":kselftest_futex_tests_futex_requeue",
-        ":kselftest_futex_tests_futex_wait_private_mapped_file",
-        ":kselftest_futex_tests_futex_wait_timeout",
-        ":kselftest_futex_tests_futex_wait_uninitialized_heap",
-        ":kselftest_futex_tests_futex_wait_wouldblock",
-        ":kselftest_futex_tests_futex_wait",
-        ":kselftest_futex_tests_futex_waitv",
-        ":kselftest_futex_functional_run.sh",
-        ":kselftest_kcmp_tests_kcmp_test",
-        ":kselftest_net_tests_socket",
-        ":kselftest_net_tests_psock_fanout",
-        ":kselftest_net_tests_psock_tpacket",
-        ":kselftest_net_tests_reuseport_dualstack",
-        ":kselftest_net_tests_reuseaddr_conflict",
-        ":kselftest_net_test_bpf",
-        ":kselftest_ptrace_tests_peeksiginfo",
-        ":kselftest_rtc_tests_rtctest",
-        ":kselftest_seccomp_tests_seccomp_bpf",
-        ":kselftest_size_test_get_size",
-        ":kselftest_splice_test_default_file_splice_read",
-        ":kselftest_splice_default_file_splice_read.sh",
-        ":kselftest_timer_tests_inconsistency-check",
-        ":kselftest_timer_tests_nanosleep",
-        ":kselftest_timer_tests_nsleep-lat",
-        ":kselftest_timer_tests_posix_timers",
-        ":kselftest_timer_tests_raw_skew",
-        ":kselftest_timer_tests_set-tai",
-        ":kselftest_timer_tests_set-timer-lat",
-        ":kselftest_timer_tests_threadtest",
-        ":kselftest_timer_tests_valid-adjtimex",
-        ":kselftest_vm_tests_compaction_test",
-        ":kselftest_vm_tests_hugepage-mmap",
-        ":kselftest_vm_tests_hugepage-shm",
-        ":kselftest_vm_tests_map_hugetlb",
-        ":kselftest_vm_tests_mlock-random-test",
-        ":kselftest_vm_tests_mlock2-tests",
-        ":kselftest_vm_tests_on-fault-limit",
-        ":kselftest_vm_tests_mremap_dontunmap",
-        ":kselftest_vm_tests_mremap_test",
-        ":kselftest_vm_tests_userfaultfd",
-        ":kselftest_vm_tests_thuge-gen",
-        ":kselftest_vm_tests_transhuge-stress",
-        ":kselftest_vm_run_vmtests",
-    ],
-    compile_multilib: "32",
-    enabled: false,
-    arch: {
-        arm64: {
-            enabled: true,
-        },
-        arm: {
-            enabled: true,
-        },
-    },
-    test_config_template: "android/vts_linux_kselftest_arm_32.xml",
-}
-
-sh_test {
     name: "vts_linux_kselftest_x86_64",
     src: "android/empty.sh",
     test_suites: [
@@ -287,7 +216,7 @@ sh_test {
         "general-tests",
         "vts"
     ],
-    data: [
+    device_first_data: [
         ":kselftest_binderfs_tests_binderfs_test",
         ":kselftest_capabilities_test_execve",
         ":kselftest_capabilities_validate_cap",
