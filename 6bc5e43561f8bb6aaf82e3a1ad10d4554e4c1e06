@@ -16,6 +16,24 @@
       "message": "Should this also apply to arm_32?",
       "revId": "6bc5e43561f8bb6aaf82e3a1ad10d4554e4c1e06",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "aa9dfe76_f8fb010f",
+        "filename": "Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 193,
+      "author": {
+        "id": 1535516
+      },
+      "writtenOn": "2024-10-23T23:19:32Z",
+      "side": 1,
+      "message": "Sorry, upon closer inspection this change was actually not necessary, I\u0027ve created a revert.",
+      "parentUuid": "9367c9e3_3b0555b2",
+      "revId": "6bc5e43561f8bb6aaf82e3a1ad10d4554e4c1e06",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
