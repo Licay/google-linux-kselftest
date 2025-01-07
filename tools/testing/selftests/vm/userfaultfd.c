@@ -1693,6 +1693,81 @@ static void set_test_type(const char *type)
 	} else {
 		err("Unknown test type: %s", type);
 	}
+<<<<<<< HEAD   (e4f0ba Disable warning for kernel 6.5 update.)
+||||||| BASE
+}
+
+static void parse_test_type_arg(const char *raw_type)
+{
+	char *buf = strdup(raw_type);
+	/* b/234150821
+	 * UFFD_FEATURE_PAGEFAULT_FLAG_WP unsupported in kernel <5.7
+	 */
+#ifdef __ANDROID__
+	uint64_t features = (
+		UFFD_FEATURE_EVENT_FORK |        \
+		UFFD_FEATURE_EVENT_REMAP |       \
+		UFFD_FEATURE_EVENT_REMOVE |      \
+		UFFD_FEATURE_EVENT_UNMAP |       \
+		UFFD_FEATURE_MISSING_HUGETLBFS | \
+		UFFD_FEATURE_MISSING_SHMEM |     \
+		UFFD_FEATURE_SIGBUS |            \
+		UFFD_FEATURE_THREAD_ID |         \
+		UFFD_FEATURE_MINOR_HUGETLBFS |   \
+		UFFD_FEATURE_MINOR_SHMEM);
+#else
+	uint64_t features = UFFD_API_FEATURES;
+#endif
+
+	while (buf) {
+		const char *token = strsep(&buf, ":");
+
+		if (!test_type)
+			set_test_type(token);
+		else if (!strcmp(token, "dev"))
+			test_dev_userfaultfd = true;
+		else if (!strcmp(token, "syscall"))
+			test_dev_userfaultfd = false;
+		else if (!strcmp(token, "collapse"))
+			test_collapse = true;
+		else
+			err("unrecognized test mod '%s'", token);
+	}
+
+	if (!test_type)
+		err("failed to parse test type argument: '%s'", raw_type);
+
+	if (test_collapse && test_type != TEST_SHMEM)
+		err("Unsupported test: %s", raw_type);
+=======
+}
+
+static void parse_test_type_arg(const char *raw_type)
+{
+	char *buf = strdup(raw_type);
+	uint64_t features = UFFD_API_FEATURES;
+
+	while (buf) {
+		const char *token = strsep(&buf, ":");
+
+		if (!test_type)
+			set_test_type(token);
+		else if (!strcmp(token, "dev"))
+			test_dev_userfaultfd = true;
+		else if (!strcmp(token, "syscall"))
+			test_dev_userfaultfd = false;
+		else if (!strcmp(token, "collapse"))
+			test_collapse = true;
+		else
+			err("unrecognized test mod '%s'", token);
+	}
+
+	if (!test_type)
+		err("failed to parse test type argument: '%s'", raw_type);
+
+	if (test_collapse && test_type != TEST_SHMEM)
+		err("Unsupported test: %s", raw_type);
+>>>>>>> CHANGE (cde95c Revert "userfaultfd: don't use unsupported feature")
 
 	if (test_type == TEST_HUGETLB)
 		page_size = default_huge_page_size();
