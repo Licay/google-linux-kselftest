@@ -1652,7 +1652,36 @@ unsigned long default_huge_page_size(void)
 
 static void set_test_type(const char *type)
 {
+<<<<<<< PATCH SET (7ac98c Determine supported features using uffd_get_features)
+	/* b/234150821
+	 * UFFD_FEATURE_PAGEFAULT_FLAG_WP unsupported in kernel <5.7
+	 */
+	uint64_t features;
+
+	if (uffd_get_features(&features))
+		errexit(KSFT_SKIP, "Could not get supported uffd features");
+||||||| BASE
+	/* b/234150821
+	 * UFFD_FEATURE_PAGEFAULT_FLAG_WP unsupported in kernel <5.7
+	 */
+#ifdef __ANDROID__
+	uint64_t features = (
+			   UFFD_FEATURE_EVENT_FORK |		\
+			   UFFD_FEATURE_EVENT_REMAP |		\
+			   UFFD_FEATURE_EVENT_REMOVE |		\
+			   UFFD_FEATURE_EVENT_UNMAP |		\
+			   UFFD_FEATURE_MISSING_HUGETLBFS |	\
+			   UFFD_FEATURE_MISSING_SHMEM |		\
+			   UFFD_FEATURE_SIGBUS |		\
+			   UFFD_FEATURE_THREAD_ID |		\
+			   UFFD_FEATURE_MINOR_HUGETLBFS |	\
+			   UFFD_FEATURE_MINOR_SHMEM);
+#else
 	uint64_t features = UFFD_API_FEATURES;
+#endif
+=======
+	uint64_t features = UFFD_API_FEATURES;
+>>>>>>> BASE      (9452a7 Revert "userfaultfd: don't use unsupported feature")
 
 	if (!strcmp(type, "anon")) {
 		test_type = TEST_ANON;
