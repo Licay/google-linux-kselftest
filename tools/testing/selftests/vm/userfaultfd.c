@@ -1817,6 +1817,7 @@ static void set_test_type(const char *type)
 static void parse_test_type_arg(const char *raw_type)
 {
 	char *buf = strdup(raw_type);
+<<<<<<< HEAD   (a0112a ANDROID: Abort if device or root is lost during test)
 	/* b/234150821
 	 * UFFD_FEATURE_PAGEFAULT_FLAG_WP unsupported in kernel <5.7
 	 */
@@ -1835,6 +1836,14 @@ static void parse_test_type_arg(const char *raw_type)
 #else
 	uint64_t features = UFFD_API_FEATURES;
 #endif
+||||||| BASE
+	uint64_t features = UFFD_API_FEATURES;
+=======
+	uint64_t features;
+
+	if (uffd_get_features(&features))
+		errexit(KSFT_SKIP, "Could not get supported uffd features");
+>>>>>>> CHANGE (7db40d Determine supported features using uffd_get_features)
 
 	while (buf) {
 		const char *token = strsep(&buf, ":");
