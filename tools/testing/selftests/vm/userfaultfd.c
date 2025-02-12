@@ -1655,6 +1655,11 @@ static void set_test_type(const char *type)
 	/* b/234150821
 	 * UFFD_FEATURE_PAGEFAULT_FLAG_WP unsupported in kernel <5.7
 	 */
+
+	/* b/394767773
+	 * UFFD_FEATURE_MINOR_HUGETLBFS and UFFD_FEATURE_MINOR_SHMEM
+	 * will definitely get -EINVAL if arm32
+	 */
 #ifdef __ANDROID__
 	uint64_t features = (
 			   UFFD_FEATURE_EVENT_FORK |		\
@@ -1664,9 +1669,7 @@ static void set_test_type(const char *type)
 			   UFFD_FEATURE_MISSING_HUGETLBFS |	\
 			   UFFD_FEATURE_MISSING_SHMEM |		\
 			   UFFD_FEATURE_SIGBUS |		\
-			   UFFD_FEATURE_THREAD_ID |		\
-			   UFFD_FEATURE_MINOR_HUGETLBFS |	\
-			   UFFD_FEATURE_MINOR_SHMEM);
+			   UFFD_FEATURE_THREAD_ID);
 #else
 	uint64_t features = UFFD_API_FEATURES;
 #endif
