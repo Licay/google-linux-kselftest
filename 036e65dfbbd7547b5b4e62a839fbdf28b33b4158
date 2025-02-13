@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "be19c41a_61c643da",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1942356
+      },
+      "writtenOn": "2025-02-13T23:31:19Z",
+      "side": 1,
+      "message": "Looks like this will run into merge conflicts.  Maybe it would be better to cherrypick aosp/3439665 and aosp/3439666, then move the helper functions from vm_util to userfaultfd in the edit.",
+      "revId": "036e65dfbbd7547b5b4e62a839fbdf28b33b4158",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
