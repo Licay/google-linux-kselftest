@@ -22,6 +22,53 @@
 #include <linux/auxvec.h>
 #include <linux/elf.h>
 
+#if __SIZEOF_LONG__ == 4
+#define ELF_BITS 32
+#else
+#define ELF_BITS 64
+#endif
+
+#if ELF_BITS == 64
+typedef Elf64_Half Elf64_Versym;
+typedef struct elf64_verdef {
+	Elf64_Half vd_version;
+	Elf64_Half vd_flags;
+	Elf64_Half vd_ndx;
+	Elf64_Half vd_cnt;
+	Elf64_Word vd_hash;
+	Elf64_Word vd_aux;
+	Elf64_Word vd_next;
+} Elf64_Verdef;
+typedef struct elf64_verdaux {
+	Elf64_Word vda_name;
+	Elf64_Word vda_next;
+} Elf64_Verdaux;
+#else
+typedef Elf32_Half Elf32_Versym;
+typedef struct elf32_verdef {
+	Elf32_Half vd_version;
+	Elf32_Half vd_flags;
+	Elf32_Half vd_ndx;
+	Elf32_Half vd_cnt;
+	Elf32_Word vd_hash;
+	Elf32_Word vd_aux;
+	Elf32_Word vd_next;
+} Elf32_Verdef;
+typedef struct elf32_verdaux {
+	Elf32_Word vda_name;
+	Elf32_Word vda_next;
+} Elf32_Verdaux;
+#endif
+
+#ifndef DT_GNU_HASH
+#define DT_GNU_HASH 0x6ffffef5
+#endif
+
+#ifndef VER_FLG_BASE
+#define VER_FLG_BASE 0x1
+#endif
+
+
 #include "parse_vdso.h"
 
 /* And here's the code. */
