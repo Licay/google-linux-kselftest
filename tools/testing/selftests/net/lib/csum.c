@@ -91,7 +91,7 @@
 #include <sys/types.h>
 #include <unistd.h>
 
-#include "kselftest.h"
+#include "../../kselftest.h"
 
 static bool cfg_bad_csum;
 static int cfg_family = PF_INET6;

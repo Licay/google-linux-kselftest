@@ -13,7 +13,7 @@
 
 #include "kvm_util.h"
 #include "vmx.h"
-#include "kselftest.h"
+#include "../../../kselftest.h"
 
 /* L2 is scaled up (from L1's perspective) by this factor */
 #define L2_SCALE_FACTOR 4ULL

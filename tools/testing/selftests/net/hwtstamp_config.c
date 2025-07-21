@@ -16,7 +16,7 @@
 #include <linux/net_tstamp.h>
 #include <linux/sockios.h>
 
-#include "kselftest.h"
+#include "../kselftest.h"
 
 static int
 lookup_value(const char **names, int size, const char *name)

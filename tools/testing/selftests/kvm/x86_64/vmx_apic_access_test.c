@@ -26,7 +26,7 @@
 #include <string.h>
 #include <sys/ioctl.h>
 
-#include "kselftest.h"
+#include "../../../kselftest.h"
 
 static void l2_guest_code(void)
 {

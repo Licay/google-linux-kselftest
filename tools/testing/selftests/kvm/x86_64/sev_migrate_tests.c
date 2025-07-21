@@ -11,7 +11,7 @@
 #include "kvm_util.h"
 #include "processor.h"
 #include "svm_util.h"
-#include "kselftest.h"
+#include "../../../kselftest.h"
 
 #define SEV_POLICY_ES 0b100
 

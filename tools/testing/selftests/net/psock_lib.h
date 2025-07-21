@@ -14,7 +14,7 @@
 #include <arpa/inet.h>
 #include <unistd.h>
 
-#include "kselftest.h"
+#include "../kselftest.h"
 
 #define DATA_LEN			100
 #define DATA_CHAR			'a'
