@@ -7,7 +7,7 @@
 #include <string.h>
 #include <sys/ioctl.h>
 
-#include "kselftest.h"
+#include "../../../kselftest.h"
 
 #define ARBITRARY_IO_PORT 0x2000
 

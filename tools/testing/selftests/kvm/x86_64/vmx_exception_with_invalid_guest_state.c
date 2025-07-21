@@ -8,7 +8,7 @@
 #include <sys/ioctl.h>
 #include <sys/time.h>
 
-#include "kselftest.h"
+#include "../../../kselftest.h"
 
 static void guest_ud_handler(struct ex_regs *regs)
 {

@@ -16,7 +16,7 @@
 #include <string.h>
 #include <sys/ioctl.h>
 
-#include "kselftest.h"
+#include "../../../kselftest.h"
 
 enum {
 	PORT_L0_EXIT = 0x2000,
