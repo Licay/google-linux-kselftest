@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "74f3b40e_a841095b",
+        "filename": "tools/testing/selftests/kvm/x86_64/sev_migrate_tests.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-07-22T15:06:03Z",
+      "side": 1,
+      "message": "this seems unlikely to be right. why doesn\u0027t this change do what the commit message says, and actually change the compiler\u0027s include path?",
+      "revId": "6b72fc6d68947a832907ef671a9ebec199a50d3c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
