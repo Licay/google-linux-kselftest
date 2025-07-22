@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f1f7cfe6_e2f739e9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-07-22T12:54:31Z",
+      "side": 1,
+      "message": "if we\u0027re going to make this change a _second_ time, it\u0027s probably time we upstreamed the real fix... if this said `/bin/sh` it would work on all linuxes and on android. and it\u0027s not like \"exit\" is a bash-only feature...",
+      "revId": "4568b493f9b327435207c451117c1b62b987faf0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
