@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5aff1537_76c6a1c2",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-07-22T15:06:37Z",
+      "side": 1,
+      "message": "this is a kernel config option, right? so it seems like upstream should probably support kernels that have it disabled...",
+      "revId": "7e37f14359e5728c6ab9651af6af281d6e01607e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
