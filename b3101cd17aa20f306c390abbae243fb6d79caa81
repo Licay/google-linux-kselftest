@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fbad0ece_8b0f788c",
+        "filename": "tools/testing/selftests/vDSO/parse_vdso.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-07-22T12:57:13Z",
+      "side": 1,
+      "message": "again, fix upstream or work around in the .bp file...",
+      "revId": "b3101cd17aa20f306c390abbae243fb6d79caa81",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
