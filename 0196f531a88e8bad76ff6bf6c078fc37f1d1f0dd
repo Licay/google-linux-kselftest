@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3e83a1b1_39faff15",
+        "filename": "tools/testing/selftests/seccomp/seccomp_bpf.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-07-22T12:56:42Z",
+      "side": 1,
+      "message": "this seems like it should either be upstreamed or at least defined to a no-op by a `-D` in the .bp file...",
+      "revId": "0196f531a88e8bad76ff6bf6c078fc37f1d1f0dd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "75ce020e_101b7a0b",
+        "filename": "tools/testing/selftests/seccomp/seccomp_bpf.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 3317,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-07-22T12:56:42Z",
+      "side": 1,
+      "message": "do you still support kernels this old?",
+      "revId": "0196f531a88e8bad76ff6bf6c078fc37f1d1f0dd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
