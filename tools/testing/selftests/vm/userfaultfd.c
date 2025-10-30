@@ -1792,6 +1792,7 @@ unsigned long default_huge_page_size(void)
 
 static void set_test_type(const char *type)
 {
+        static uint32_t kernel_version = 0;
 	if (!strcmp(type, "anon")) {
 		test_type = TEST_ANON;
 		uffd_test_ops = &anon_uffd_test_ops;
@@ -1807,10 +1808,18 @@ static void set_test_type(const char *type)
 		/* Minor faults require shared hugetlb; only enable here. */
 		test_uffdio_minor = true;
 	} else if (!strcmp(type, "shmem")) {
-		map_shared = true;
-		test_type = TEST_SHMEM;
-		uffd_test_ops = &shmem_uffd_test_ops;
-		test_uffdio_minor = true;
+        	if (kernel_version == 0) {
+		   kernel_version = get_kernel_version();
+        	}
+        	if (kernel_version > KERNEL_VERSION(6, 1, 0)) {
+		  map_shared = true;
+		  test_type = TEST_SHMEM;
+		  uffd_test_ops = &shmem_uffd_test_ops;
+		  test_uffdio_minor = true;
+        	} else {
+                  printf("kernel doesn't support vm_userfaultfd_shmem_arm_64\n");
+                  exit(KSFT_SKIP);  
+                }
 	}
 }
 
