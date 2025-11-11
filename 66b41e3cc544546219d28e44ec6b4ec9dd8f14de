@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1cd06904_2460592d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1123518
+      },
+      "writtenOn": "2025-11-11T04:07:11Z",
+      "side": 1,
+      "message": "This change should be submitted upstream in linux kernel",
+      "revId": "66b41e3cc544546219d28e44ec6b4ec9dd8f14de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
