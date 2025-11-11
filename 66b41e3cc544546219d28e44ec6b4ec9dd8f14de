@@ -16,6 +16,23 @@
       "message": "This change should be submitted upstream in linux kernel",
       "revId": "66b41e3cc544546219d28e44ec6b4ec9dd8f14de",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7f368d5f_56044a7a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4079418
+      },
+      "writtenOn": "2025-11-11T15:11:25Z",
+      "side": 1,
+      "message": "There is a mismatch between the kernel version mentioned in the commit description and the version used in the code. The commit message states that the test case should be ignored for kernel versions below 5.16, but the code checks for versions greater than 6.1.0.\n\nAdditionally, for assistance with uploading this change to the upstream Linux kernel, please contact wakel@",
+      "revId": "66b41e3cc544546219d28e44ec6b4ec9dd8f14de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
