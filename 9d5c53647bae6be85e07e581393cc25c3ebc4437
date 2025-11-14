@@ -69,6 +69,24 @@
       "parentUuid": "221382cb_7b3292c2",
       "revId": "9d5c53647bae6be85e07e581393cc25c3ebc4437",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4633d9c5_74690c55",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1984380
+      },
+      "writtenOn": "2025-11-14T11:03:48Z",
+      "side": 1,
+      "message": "We don\u0027t have permissions to raise to \"android-latest-release\" \nERROR: (Could not perform action: Branch refs/heads/android-latest-release does not exist.)\n\nAny way these changes need to be raised part of Linux kernel branches. Can you please review and give +1. This helps to expedite process for Linux kernel upstream with this ref Gerrit.\n\nThank you",
+      "parentUuid": "f21a7762_b8951009",
+      "revId": "9d5c53647bae6be85e07e581393cc25c3ebc4437",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
