@@ -33,6 +33,24 @@
       "message": "There is a mismatch between the kernel version mentioned in the commit description and the version used in the code. The commit message states that the test case should be ignored for kernel versions below 5.16, but the code checks for versions greater than 6.1.0.\n\nAdditionally, for assistance with uploading this change to the upstream Linux kernel, please contact wakel@",
       "revId": "66b41e3cc544546219d28e44ec6b4ec9dd8f14de",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "aad5a950_7eac02fa",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1984380
+      },
+      "writtenOn": "2025-11-14T07:09:16Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "7f368d5f_56044a7a",
+      "revId": "66b41e3cc544546219d28e44ec6b4ec9dd8f14de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }

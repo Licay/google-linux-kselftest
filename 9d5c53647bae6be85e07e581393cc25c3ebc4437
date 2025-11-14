@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c684df9c_740c80ed",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1984380
+      },
+      "writtenOn": "2025-11-14T07:09:16Z",
+      "side": 1,
+      "message": "1. Aligned code and commit message as per the comment. We now skip the test cases if kernel version is \u003c 6.1.0\n2. For assistance to upstream change to Linux kernel, we had created GBUG https://partnerissuetracker.corp.google.com/issues/460622482. Please share the guidelines accordinly.\n\nThank you.",
+      "revId": "9d5c53647bae6be85e07e581393cc25c3ebc4437",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
