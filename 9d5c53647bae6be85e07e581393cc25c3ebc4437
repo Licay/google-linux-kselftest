@@ -87,6 +87,24 @@
       "parentUuid": "f21a7762_b8951009",
       "revId": "9d5c53647bae6be85e07e581393cc25c3ebc4437",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3243796e_7ecefad8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4079418
+      },
+      "writtenOn": "2025-11-14T13:03:44Z",
+      "side": 1,
+      "message": "I can approve this change, but this is a turndown branch, so it will have no practical effect. \nAlso, the upstream VM project has been deprecated, so I don\u0027t think this can be pushed to the upstream Linux kernel.",
+      "parentUuid": "4633d9c5_74690c55",
+      "revId": "9d5c53647bae6be85e07e581393cc25c3ebc4437",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
