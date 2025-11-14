@@ -16,6 +16,23 @@
       "message": "1. Aligned code and commit message as per the comment. We now skip the test cases if kernel version is \u003c 6.1.0\n2. For assistance to upstream change to Linux kernel, we had created GBUG https://partnerissuetracker.corp.google.com/issues/460622482. Please share the guidelines accordinly.\n\nThank you.",
       "revId": "9d5c53647bae6be85e07e581393cc25c3ebc4437",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c6808bce_647f3378",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4079418
+      },
+      "writtenOn": "2025-11-14T08:05:06Z",
+      "side": 1,
+      "message": "I have some new information that suggests this may be a turndown branch that is no longer being actively developed. \n\nhttps://source.android.com/docs/setup/about/faqs?hl\u003dzh-tw#android-latest-release\nPlease let me know if you would like to continue running tests on this branch",
+      "revId": "9d5c53647bae6be85e07e581393cc25c3ebc4437",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
