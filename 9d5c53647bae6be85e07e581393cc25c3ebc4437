@@ -105,6 +105,24 @@
       "parentUuid": "4633d9c5_74690c55",
       "revId": "9d5c53647bae6be85e07e581393cc25c3ebc4437",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b9809874_8dd03c2a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4079418
+      },
+      "writtenOn": "2025-11-17T02:34:26Z",
+      "side": 1,
+      "message": "Well I\u0027m surprised that android-latest-release branch cannot download\nHave you already tried \n```\nrepo init --partial-clone --no-use-superproject -b android-latest-release -u https://android.googlesource.com/platform/manifest\n```\nIt might be a bug if you cannot download it",
+      "parentUuid": "3243796e_7ecefad8",
+      "revId": "9d5c53647bae6be85e07e581393cc25c3ebc4437",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
