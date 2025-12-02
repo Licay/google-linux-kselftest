@@ -16,6 +16,23 @@
       "message": "Cherry-pick (Manual) of https://android-review.googlesource.com/c/platform/external/linux-kselftest/+/3827483",
       "revId": "ee76c3ed4544c68ff199175463c46cecb205e2b3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cd90ecc4_90e03d4d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4079418
+      },
+      "writtenOn": "2025-12-02T08:17:57Z",
+      "side": 1,
+      "message": "Please add these in your description.\n\nSigned-off-by: [Your name]\nTest: [How to test it]",
+      "revId": "ee76c3ed4544c68ff199175463c46cecb205e2b3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
