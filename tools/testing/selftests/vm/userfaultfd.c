@@ -1714,6 +1714,7 @@ int uffd_get_features(uint64_t *features)
 static void set_test_type(const char *type)
 {
 	uint64_t features;
+	static uint32_t kernel_version = 0;
 
 	if (uffd_get_features(&features))
 		errexit(KSFT_SKIP, "Could not get supported uffd features");
@@ -1733,6 +1734,13 @@ static void set_test_type(const char *type)
 		/* Minor faults require shared hugetlb; only enable here. */
 		test_uffdio_minor = true;
 	} else if (!strcmp(type, "shmem")) {
+        	if (kernel_version == 0) {
+		   kernel_version = get_kernel_version();
+        	}
+        	if (kernel_version < KERNEL_VERSION(6, 1, 0)) {
+		   printf("vm_userfaultfd_shmem_arm_64 requires kernel version 6.1.0\n");
+		   exit(KSFT_SKIP);
+                }
 		map_shared = true;
 		test_type = TEST_SHMEM;
 		uffd_test_ops = &shmem_uffd_test_ops;
