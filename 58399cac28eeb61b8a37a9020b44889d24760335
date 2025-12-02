@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1592d9aa_7a4fae35",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1984380
+      },
+      "writtenOn": "2025-12-02T09:18:38Z",
+      "side": 1,
+      "message": "Updated Test and Signed-off-by at commit message",
+      "revId": "58399cac28eeb61b8a37a9020b44889d24760335",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
