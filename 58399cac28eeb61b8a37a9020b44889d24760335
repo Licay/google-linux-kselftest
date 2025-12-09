@@ -33,6 +33,24 @@
       "message": "@quic_kreddyv@quicinc.com\n\nLooks like android 14 doesn\u0027t support get_kernel_version() and KERNEL_VERSION()\n\nISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n                   kernel_version \u003d get_kernel_version();\n                                    ^\nexternal/linux-kselftest/tools/testing/selftests/vm/userfaultfd.c:1740:31: error: call to undeclared function \u0027KERNEL_VERSION\u0027; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n                if (kernel_version \u003c KERNEL_VERSION(6, 1, 0)) {\n                                     ^\n2 errors generated.",
       "revId": "58399cac28eeb61b8a37a9020b44889d24760335",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "69c7381a_5722fa7e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4079418
+      },
+      "writtenOn": "2025-12-09T12:21:40Z",
+      "side": 1,
+      "message": "If you really need to push it to android 14 branch, you can refer to tools/testing/selftests/net/psock_tpacket.c +836\nwhich define its own get_kernel_version function directly within the file",
+      "parentUuid": "1c7c1e92_2b0cdb0d",
+      "revId": "58399cac28eeb61b8a37a9020b44889d24760335",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
